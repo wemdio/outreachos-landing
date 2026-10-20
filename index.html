@@ -1340,8 +1340,9 @@
 
 <script>
 /* Contact modal ("Обсудить задачу"): open on .js-contact-open, validate, best-effort
-   POST the lead to /api/demo-lead (source=hero), then show a success state. The
-   triggers keep a real href fallback, so without JS the link still goes somewhere. */
+   POST the lead to /api/demo-lead (source=hero) with its attribution (utm_*, referrer,
+   landing, ts) and page language, then show a success state. The triggers keep a real
+   href fallback, so without JS the link still goes somewhere. */
 (function () {
   var API = 'https://app.outreachos.pro/api/demo-lead';
   var modal = document.getElementById('contactModal');
@@ -1359,6 +1360,90 @@
   var consentI = document.getElementById('dlgConsent');
   var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
   var lastFocus = null;
+
+  // Откуда пришёл посетитель — эти поля уходят вместе с заявкой. /api/demo-lead пишет их в
+  // demo_leads.utm и показывает в Telegram («📈 UTM», «Пришёл с», «Страница входа»).
+  // Запись вкладки (sessionStorage oos_attribution): utm_* из адреса, внешний referrer (не
+  // outreachos.pro и не app.outreachos.pro) и адрес входа. Заход только с referrer'ом не
+  // стирает метки вкладки. Если во вкладке меток нет или cookie oos_utm новее (её пишет
+  // скрипт в <head> при каждом заходе с utm_*, живёт 30 дней), метки берутся из cookie
+  // вместе со временем того захода (ts) — в Telegram видно, что они от прошлого захода.
+  // Сбои здесь не ломают ни страницу, ни форму: заявка уйдёт и без меток.
+  var leadAttribution = (function () {
+    var UTM_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
+    var STORE_KEY = 'oos_attribution';
+    var COOKIE_NAME = 'oos_utm';
+    // Те же схемы referrer'а, что принимает /api/demo-lead (android-app:// — переход из приложения).
+    var REFERRER_PROTOCOLS = ['http:', 'https:', 'android-app:', 'ios-app:'];
+    var ISO_TS = /^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(\.\d{1,3})?Z$/;
+    function clean(value, max) {
+      return Array.from(String(value || '').replace(/[\u0000-\u001f\u007f-\u009f]/g, '').trim()).slice(0, max).join('').trim();
+    }
+    function hasUtm(record) {
+      return !!record && UTM_KEYS.some(function (k) { return typeof record[k] === 'string' && record[k] !== ''; });
+    }
+    function time(record) {
+      var t = record && typeof record.ts === 'string' && ISO_TS.test(record.ts) ? Date.parse(record.ts) : NaN;
+      return isNaN(t) ? null : t;
+    }
+    function outsideReferrer() {
+      try {
+        if (!document.referrer) return '';
+        var url = new URL(document.referrer);
+        if (REFERRER_PROTOCOLS.indexOf(url.protocol) === -1 || /(^|\.)outreachos\.pro$/.test(url.hostname) || url.hostname === location.hostname) return '';
+        return clean(document.referrer, 500);
+      } catch (e) { return ''; }
+    }
+    function fromThisLoad() {
+      var record = {};
+      var params = new URLSearchParams(location.search);
+      UTM_KEYS.forEach(function (k) { var v = clean(params.get(k), 200); if (v) record[k] = v; });
+      var referrer = outsideReferrer();
+      if (referrer) record.referrer = referrer;
+      if (!hasUtm(record) && !referrer) return null;
+      record.landing = clean(location.origin + location.pathname + location.search, 500);
+      record.ts = new Date().toISOString();
+      return record;
+    }
+    // utm_* и ts из cookie oos_utm; null, если её нет или в ней нет меток либо времени захода.
+    function readCookie() {
+      var prefix = COOKIE_NAME + '=';
+      var entry = document.cookie.split(/;\s*/).filter(function (c) { return c.indexOf(prefix) === 0; })[0];
+      if (!entry) return null;
+      var stored = JSON.parse(decodeURIComponent(entry.slice(prefix.length)));
+      if (!stored || typeof stored !== 'object') return null;
+      var record = {};
+      UTM_KEYS.forEach(function (k) { var v = clean(typeof stored[k] === 'string' ? stored[k] : '', 200); if (v) record[k] = v; });
+      record.ts = stored.ts;
+      return hasUtm(record) && time(record) !== null ? record : null;
+    }
+
+    var visit = null;
+    try {
+      try { visit = JSON.parse(sessionStorage.getItem(STORE_KEY) || 'null'); } catch (e) { /* storage blocked or corrupted */ }
+      if (!visit || typeof visit !== 'object') visit = null;
+      var current = fromThisLoad();
+      if (current && (hasUtm(current) || !hasUtm(visit))) {
+        visit = current;
+        try { sessionStorage.setItem(STORE_KEY, JSON.stringify(current)); } catch (e) { /* kept for this page only */ }
+      }
+    } catch (e) { visit = null; }
+
+    // Поля атрибуции для заявки; {} — заявка уходит без меток.
+    return function () {
+      var fields = {};
+      try {
+        var cookie = null;
+        try { cookie = readCookie(); } catch (e) { /* cookie blocked or broken — no fallback */ }
+        var own = hasUtm(visit) ? visit : null;
+        var utm = own && !(cookie && time(cookie) > (time(own) || 0)) ? own : cookie;
+        if (utm) UTM_KEYS.forEach(function (k) { if (typeof utm[k] === 'string' && utm[k]) fields[k] = utm[k]; });
+        if (utm && utm === cookie) fields.ts = cookie.ts;
+        if (visit) ['referrer', 'landing'].forEach(function (k) { if (typeof visit[k] === 'string' && visit[k]) fields[k] = visit[k]; });
+      } catch (e) { fields = {}; }
+      return fields;
+    };
+  })();
 
   function onKey(e) { if (e.key === 'Escape') closeModal(); }
   function openModal(e) {
@@ -1404,6 +1489,12 @@
     if (phone) data.set('phone', phone);
     if (telegram) data.set('telegram', telegram);
     if (message) data.set('message', message);
+    var attribution = leadAttribution();
+    Object.keys(attribution).forEach(function (k) { data.set(k, attribution[k]); });
+    // Язык, на котором человек видел страницу (i18n.js ставит его в <html lang>): в Telegram
+    // он виден как «🌐 Язык страницы», чтобы ответить на нём. /api/demo-lead хранит только en и ru.
+    var pageLang = (document.documentElement.lang || '').toLowerCase();
+    if (pageLang === 'en' || pageLang === 'ru') data.set('lang', pageLang);
 
     var done = false;
     function finish() { if (done) return; done = true; form.style.display = 'none'; success.style.display = 'block'; }
