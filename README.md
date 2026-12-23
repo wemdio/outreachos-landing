@@ -31,6 +31,8 @@ llms.txt              # сводка сайта для AI-агентов/LLM (с
 robots.txt            # директивы для краулеров (+ ссылка на sitemap)
 sitemap.xml           # карта сайта: главная и /vozmozhnosti/. После правки страницы меняй lastmod
 c407c08191093a58c1d29eb5a5244fa0.txt # открытый ключ IndexNow, не удалять (см. «После публикации»)
+yandex_55089128c9c1b580.html # подтверждение прав в Яндекс Вебмастере, не удалять
+google15853a5a901275b8.html  # подтверждение прав в Google Search Console, не удалять
 og-beta.jpg           # OG-превью беты 1200×630 (JPEG — рендерится в Telegram, в отличие от WebP)
 og-cover.jpg          # OG-превью прежней главной, 1200×630
 favicon.ico           # фавикон (16/32/48)
