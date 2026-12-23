@@ -1598,6 +1598,22 @@ footer a:hover { color: var(--paper); }
   const done = $('#done');
   const pause = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
+  // Сколько секунд прошло от открытия страницы до отправки: поле open_seconds. Меньше пяти —
+  // портал помечает заявку «Спам», человек так быстро форму не заполнит. Начало отсчёта хранит
+  // вкладка: после обновления страницы поля уже заполнены, и живой человек отправляет их сразу.
+  // Хранилище закрыто — поле пустое, такую заявку портал принимает как обычную.
+  const openSeconds = (() => {
+    const KEY = 'oos_opened_at';
+    let openedAt;
+    try {
+      openedAt = Number(sessionStorage.getItem(KEY)) || Date.now() - performance.now();
+      sessionStorage.setItem(KEY, String(openedAt));
+    } catch (e) { return () => ''; }
+    return () => String(Math.floor(Math.max(Date.now() - openedAt, performance.now()) / 1000));
+  })();
+  // Форму отправили мимо обработчика ниже (form.submit()): поля собирает сам браузер.
+  form.addEventListener('formdata', (event) => event.formData.set('open_seconds', openSeconds()));
+
   const handleOf = (raw) => {
     const text = raw.trim().replace(/^(?:https?:\/\/)?(?:www\.)?(?:t|telegram)\.me\//i, '').replace(/[/?#].*$/, '').trim();
     if (/^@?[a-z0-9_]{4,32}$/i.test(text) && /[a-z]/i.test(text)) return '@' + text.replace(/^@/, '');
@@ -1711,7 +1727,7 @@ footer a:hover { color: var(--paper); }
     const site = siteOf(about);
     const data = new URLSearchParams({
       source: 'beta', lang: 'ru', name: telegram, telegram, email: form.elements.email.value.trim(),
-      message: `Заявка на бета-тест OutreachOS.\nСайт или продукт: ${about}`,
+      message: `Заявка на бета-тест OutreachOS.\nСайт или продукт: ${about}`, open_seconds: openSeconds(),
     });
     if (site) data.set('company', site);
     Object.entries(leadAttribution()).forEach(([k, v]) => data.set(k, v));
