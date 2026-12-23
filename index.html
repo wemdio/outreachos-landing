@@ -1,43 +1,39 @@
 <!doctype html>
 <html lang="ru">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Сервис холодных email-рассылок для B2B — outreachOS</title>
-<meta name="description" content="Сервис холодных email-рассылок для B2B: парсинг контактов, валидация и прогрев почт, запуск кампаний, ответы и встречи. Опыт тысяч кампаний встроен в инструменты." />
-<link rel="canonical" href="https://outreachos.pro/" />
-<link rel="alternate" hreflang="ru" href="https://outreachos.pro/?lang=ru" />
-<link rel="alternate" hreflang="en" href="https://outreachos.pro/?lang=en" />
-<link rel="alternate" hreflang="es" href="https://outreachos.pro/?lang=es" />
-<link rel="alternate" hreflang="x-default" href="https://outreachos.pro/" />
-<!-- Preload LCP hero image (responsive) so it starts immediately and isn't starved by the font requests. -->
-<link rel="preload" as="image" href="hero-d1-1200.webp" imagesrcset="hero-d1-768.webp 768w, hero-d1-1200.webp 1200w, hero-d1-1600.webp 1600w" imagesizes="(max-width: 1100px) 90vw, 540px" fetchpriority="high" />
-<!-- Open Graph / Twitter — link previews (Telegram, соцсети). Без них превью «голое». -->
-<meta property="og:type" content="website" />
-<meta property="og:site_name" content="outreachOS" />
-<meta property="og:locale" content="ru_RU" />
-<meta property="og:url" content="https://outreachos.pro/" />
-<meta property="og:title" content="Сервис холодных email-рассылок для B2B — outreachOS" />
-<meta property="og:description" content="Холодные email-рассылки для B2B под ключ: парсинг контактов, прогрев почт, кампании, ответы и встречи." />
-<meta property="og:image" content="https://outreachos.pro/og-cover.jpg" />
-<meta property="og:image:type" content="image/jpeg" />
-<meta property="og:image:width" content="1200" />
-<meta property="og:image:height" content="630" />
-<meta property="og:image:alt" content="outreachOS — источники контактов, конструктор баз, кампании, ответы и встречи" />
-<meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Сервис холодных email-рассылок для B2B — outreachOS" />
-<meta name="twitter:description" content="Холодные email-рассылки для B2B под ключ: парсинг контактов, прогрев почт, кампании, ответы и встречи." />
-<meta name="twitter:image" content="https://outreachos.pro/og-cover.jpg" />
-<meta name="twitter:image:alt" content="outreachOS — источники контактов, конструктор баз, кампании, ответы и встречи" />
-<meta name="color-scheme" content="dark" />
-<meta name="theme-color" content="#050403" />
-<!-- Иконки сайта -->
-<link rel="icon" href="/favicon.ico" sizes="any" />
-<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-<link rel="manifest" href="/site.webmanifest" />
-<!-- Яндекс.Вебмастер: после подтверждения прав заменить эту строку на <meta name="yandex-verification" content="ВАШ_КОД" /> -->
-<!-- Микроразметка Schema.org: Organization + WebSite + SoftwareApplication -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Бета-тест OutreachOS: до 100 000 бесплатных отправок</title>
+<meta name="description" content="Дай ссылку на свой сайт: OutreachOS предложит отраслевые гипотезы и подскажет, с чего начать разговор. Участникам закрытой беты до 100 000 бесплатных отправок.">
+<link rel="canonical" href="https://outreachos.pro/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OutreachOS">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:url" content="https://outreachos.pro/">
+<meta property="og:title" content="Попади в бета-тестирование OutreachOS">
+<meta property="og:description" content="И получи до 100 000 бесплатных отправок. Дай ссылку на свой сайт, выбери гипотезу и запусти кампанию со своих почтовых ящиков.">
+<meta property="og:image" content="https://outreachos.pro/og-beta.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Бирка outreachOS и надпись: до 100 000 бесплатных отправок">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0a0a0a">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<script>
+// Прежняя главная живёт на /platform/. Туда ведут старые ссылки на её разделы и языки.
+(function () {
+  var lang = new URLSearchParams(location.search).get('lang');
+  if (lang === 'en' || lang === 'es' || /^#(pricing|cases|modules)$/.test(location.hash)) {
+    window.__moved = true;
+    location.replace('/platform/' + location.search + location.hash);
+  }
+})();
+</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -45,60 +41,38 @@
     {
       "@type": "Organization",
       "@id": "https://outreachos.pro/#org",
-      "name": "outreachOS",
+      "name": "OutreachOS",
       "url": "https://outreachos.pro/",
       "logo": "https://outreachos.pro/outreachos-logo.webp",
-      "description": "Сервис холодных email-рассылок для B2B: парсинг контактов, прогрев почт, запуск кампаний, ответы и встречи.",
-      "sameAs": ["https://polzaagency.ru/", "https://t.me/mironova_PolzaAgency"],
       "parentOrganization": { "@type": "Organization", "name": "Polza Agency", "url": "https://polzaagency.ru/" }
     },
     {
       "@type": "WebSite",
       "@id": "https://outreachos.pro/#website",
       "url": "https://outreachos.pro/",
-      "name": "outreachOS",
+      "name": "OutreachOS",
       "inLanguage": "ru-RU",
       "publisher": { "@id": "https://outreachos.pro/#org" }
-    },
-    {
-      "@type": "SoftwareApplication",
-      "@id": "https://outreachos.pro/#app",
-      "name": "outreachOS",
-      "applicationCategory": "BusinessApplication",
-      "operatingSystem": "Web",
-      "url": "https://outreachos.pro/",
-      "inLanguage": "ru-RU",
-      "publisher": { "@id": "https://outreachos.pro/#org" },
-      "description": "Сервис холодных email-рассылок для B2B: парсинг контактов, валидация и прогрев почт, запуск кампаний, ответы и встречи. Опыт тысяч кампаний встроен в инструменты.",
-      "offers": {
-        "@type": "AggregateOffer",
-        "priceCurrency": "RUB",
-        "lowPrice": "40000",
-        "highPrice": "65000",
-        "offerCount": "2"
-      }
     }
   ]
 }
 </script>
-<!-- Yandex.Metrika counter -->
-<script type="text/javascript">
-    (function(m,e,t,r,i,k,a){
-        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
-        m[i].l=1*new Date();
-        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
-        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
-    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=110060586', 'ym');
-
-    ym(110060586, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
-</script>
-<noscript><div><img src="https://mc.yandex.ru/watch/110060586" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
-<!-- /Yandex.Metrika counter -->
-<!-- First-party UTM capture → parent-domain cookie, чтобы метки кампании пережили
-     переход на app.outreachos.pro (регистрация напрямую и через демо) и доехали
-     до Telegram-оповещения о регистрации + в БД. Отдельно от Метрики (у неё своя
-     аналитика). Ставится только при наличии utm_* в URL. -->
+<!-- metrika -->
 <script>
+if (!window.__moved) {
+  (function(m,e,t,r,i,k,a){
+    m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+    m[i].l=1*new Date();
+    for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+    k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+  })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=110060586', 'ym');
+  ym(110060586, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+}
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/110060586" style="position:absolute; left:-9999px;" alt=""></div></noscript>
+<!-- /metrika -->
+<script>
+// Метки кампании в cookie родительского домена: они переживают переход на app.outreachos.pro.
 (function () {
   try {
     var qs = new URLSearchParams(location.search);
@@ -114,1407 +88,1636 @@
       '; Path=/; Max-Age=2592000; SameSite=Lax' +
       (location.protocol === 'https:' ? '; Secure' : '') +
       (onProd ? '; Domain=outreachos.pro' : '');
-  } catch (e) { /* attribution is best-effort */ }
+  } catch (e) { /* без меток страница работает так же */ }
 })();
 </script>
-<!-- fonts: self-hosted in /fonts, no external CDN -->
+<link rel="preload" href="/fonts/alumni-sans-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/alumni-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/inter-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-  /* ============================================================
-     outreachOS — direction probe v2: "Перехваченный" (specimen).
-     Cold technical paper + cold graphite ink + ONE warm signal accent
-     (two-temperature, kills the mono-temp AI preset). Three type registers.
-     Emphasis by typographic rank, never by coloring a word.
-     ============================================================ */
-  /* Fixel Display — self-hosted (MacPaw + AlfaBravo, OFL) */
-  @font-face { font-family: "Fixel Display"; src: url("fonts/fixeldisplay-700.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
-  @font-face { font-family: "Fixel Display"; src: url("fonts/fixeldisplay-800.woff2") format("woff2"); font-weight: 800; font-style: normal; font-display: swap; }
-  @font-face { font-family: "Fixel Display"; src: url("fonts/fixeldisplay-500.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
-  @font-face { font-family: "Fixel Display"; src: url("fonts/fixeldisplay-600.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; }
-  @font-face { font-family: "Fixel Display"; src: url("fonts/fixeldisplay-900.woff2") format("woff2"); font-weight: 900; font-style: normal; font-display: swap; }
+/* ---------- Шрифты и цвета ---------- */
+/* Alumni Sans — заголовки, цифры и кнопки, похож на надпись на вшивной бирке. Inter — весь остальной текст, как в кабинете. */
+@font-face { font-family: "Alumni Sans"; src: url(/fonts/alumni-sans-latin.woff2) format("woff2"); font-weight: 600 700; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Alumni Sans"; src: url(/fonts/alumni-sans-cyrillic.woff2) format("woff2"); font-weight: 600 700; font-display: swap; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+/* Пока Alumni Sans грузится, строки держит обычный Arial, ужатый до той же ширины: заголовок не прыгает. */
+@font-face { font-family: "Alumni Wait"; src: local("Arial Bold"), local("Arial-BoldMT"), local("Roboto Bold"), local("Roboto-Bold"), local("Helvetica Bold"), local("Helvetica-Bold"); font-weight: 600 700; size-adjust: 65.5%; ascent-override: 137%; descent-override: 46%; line-gap-override: 0%; }
+@font-face { font-family: Inter; src: url(/fonts/inter-latin.woff2) format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: Inter; src: url(/fonts/inter-cyrillic.woff2) format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: Inter; src: url(/fonts/inter-latin-ext.woff2) format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0100-02BA, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113; }
+@font-face { font-family: "JetBrains Mono"; src: url(/fonts/jetbrainsmono-700-latin.woff2) format("woff2"); font-weight: 700; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+2000-206F; }
 
-  /* Spectral + JetBrains Mono — self-hosted (Google Fonts, OFL) */
-  @font-face { font-family: "JetBrains Mono"; src: url("fonts/jetbrainsmono-400-cyrillic-ext.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
-  @font-face { font-family: "JetBrains Mono"; src: url("fonts/jetbrainsmono-400-cyrillic.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
-  @font-face { font-family: "JetBrains Mono"; src: url("fonts/jetbrainsmono-400-latin-ext.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
-  @font-face { font-family: "JetBrains Mono"; src: url("fonts/jetbrainsmono-400-latin.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
-  @font-face { font-family: "JetBrains Mono"; src: url("fonts/jetbrainsmono-500-cyrillic-ext.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
-  @font-face { font-family: "JetBrains Mono"; src: url("fonts/jetbrainsmono-500-cyrillic.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
-  @font-face { font-family: "JetBrains Mono"; src: url("fonts/jetbrainsmono-500-latin-ext.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
-  @font-face { font-family: "JetBrains Mono"; src: url("fonts/jetbrainsmono-500-latin.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
-  @font-face { font-family: "JetBrains Mono"; src: url("fonts/jetbrainsmono-700-cyrillic-ext.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
-  @font-face { font-family: "JetBrains Mono"; src: url("fonts/jetbrainsmono-700-cyrillic.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
-  @font-face { font-family: "JetBrains Mono"; src: url("fonts/jetbrainsmono-700-latin-ext.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
-  @font-face { font-family: "JetBrains Mono"; src: url("fonts/jetbrainsmono-700-latin.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
-  @font-face { font-family: "Spectral"; src: url("fonts/spectral-400i-cyrillic-ext.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
-  @font-face { font-family: "Spectral"; src: url("fonts/spectral-400i-cyrillic.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
-  @font-face { font-family: "Spectral"; src: url("fonts/spectral-400i-latin-ext.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
-  @font-face { font-family: "Spectral"; src: url("fonts/spectral-400i-latin.woff2") format("woff2"); font-weight: 400; font-style: italic; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
-  @font-face { font-family: "Spectral"; src: url("fonts/spectral-400-cyrillic-ext.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
-  @font-face { font-family: "Spectral"; src: url("fonts/spectral-400-cyrillic.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
-  @font-face { font-family: "Spectral"; src: url("fonts/spectral-400-latin-ext.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
-  @font-face { font-family: "Spectral"; src: url("fonts/spectral-400-latin.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
-  @font-face { font-family: "Spectral"; src: url("fonts/spectral-500-cyrillic-ext.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
-  @font-face { font-family: "Spectral"; src: url("fonts/spectral-500-cyrillic.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
-  @font-face { font-family: "Spectral"; src: url("fonts/spectral-500-latin-ext.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
-  @font-face { font-family: "Spectral"; src: url("fonts/spectral-500-latin.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
-  @font-face { font-family: "Spectral"; src: url("fonts/spectral-600-cyrillic-ext.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F; }
-  @font-face { font-family: "Spectral"; src: url("fonts/spectral-600-cyrillic.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
-  @font-face { font-family: "Spectral"; src: url("fonts/spectral-600-latin-ext.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
-  @font-face { font-family: "Spectral"; src: url("fonts/spectral-600-latin.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
-
-  :root {
-    /* warm dark theme: neutrals stay tinted warm (hue ~40-70), lightness inverted; accent is warm amber (non-red) */
-    --paper:     oklch(0.105 0.004 50);    /* page: black, with the faintest warm tint (never flat zero) */
-    --ink:       oklch(0.935 0.010 75);    /* primary type: bone */
-    --ink-dim:   oklch(0.74 0.012 65);     /* secondary type */
-    --ink-faint: oklch(0.62 0.013 55);     /* micro-labels (raised to clear AA on dark) */
-    --hair:      oklch(0.37 0.011 50);     /* hairline on black (kept legible as the bg went darker) */
-    --accent:    oklch(0.80 0.135 75);     /* warm amber: the one live signal (replies, active, CTA) */
-
-    /* type registers */
-    --font-display: "Fixel Display", "Arial Narrow", system-ui, sans-serif;
-    --font-text:    "Spectral", Georgia, "Times New Roman", serif;
-    --font-mono:    "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
-
-    /* modular scale (ratio 1.25, base 1.0625rem) */
-    --t-caption: 0.85rem;
-    --t-body:    1.0625rem;
-    --t-lead:    clamp(1.1rem, 1rem + 0.55vw, 1.4rem);
-    --t-h2:      clamp(1.9rem, 1.05rem + 3vw, 3.6rem);
-    --t-stamp:   clamp(1.6rem, 1rem + 3vw, 3.4rem);
-    --t-display: clamp(2.4rem, 1rem + 4.4vw, 5rem);
-
-    --maxw: 1520px;
-    --gutter: clamp(1.2rem, 4vw, 3rem);
-    --col-gap: clamp(0.9rem, 1.5vw, 1.5rem);
-    --ease: cubic-bezier(0.16, 1, 0.3, 1);
-  }
-
-  * { box-sizing: border-box; margin: 0; padding: 0; }
-  html { -webkit-text-size-adjust: 100%; }
-  body {
-    font-family: var(--font-text);
-    background: var(--paper);
-    color: var(--ink);
-    font-size: var(--t-body);
-    line-height: 1.5;
-    -webkit-font-smoothing: antialiased;
-    text-rendering: optimizeLegibility;
-    font-variant-numeric: oldstyle-nums slashed-zero;
-    overflow-x: hidden;
-  }
-  ::selection { background: var(--ink); color: var(--paper); }
-  a { color: inherit; text-decoration: none; }
-  svg { display: block; }
-  .wrap { width: 100%; max-width: var(--maxw); margin-inline: auto; padding-inline: var(--gutter); }
-  .num { font-family: var(--font-mono); font-variant-numeric: tabular-nums slashed-zero; }
-
-  /* ---------- nav (no box, monochrome) ---------- */
-  nav.top { display: flex; align-items: baseline; gap: 2rem; padding-block: 1.5rem; }
-  .brand { display: inline-flex; align-items: center; }
-  .brand-logo { height: 1.35rem; width: auto; display: block; }
-  .top .links { display: flex; gap: 1.7rem; margin-left: auto; align-items: center; }
-  .top .links a { font-family: var(--font-mono); font-size: 0.8rem; color: var(--ink-dim); transition: color 0.2s var(--ease); }
-  .top .links a:hover { color: var(--ink); }
-  .top .demo { color: var(--ink); }
-  .top .nav-ico { display: inline-flex; align-items: center; opacity: 0.72; transition: opacity 0.2s var(--ease); }
-  .top .nav-ico:hover { opacity: 1; }
-  .top .nav-ico + .nav-ico { margin-left: -0.9rem; }
-  .top .nav-ico img { height: 19px; width: auto; display: block; }
-  .lang-switch { display: inline-flex; align-items: center; gap: 0.15rem; flex: none; }
-  .lang-switch button { appearance: none; border: 0; background: transparent; color: var(--ink-faint); font-family: var(--font-mono); font-size: 0.68rem; line-height: 1; padding: 0.42rem 0.38rem; cursor: pointer; transition: color 0.2s var(--ease), background 0.2s var(--ease); }
-  .lang-switch button:hover { color: var(--ink); }
-  .lang-switch button.is-active { color: var(--paper); background: var(--ink); }
-
-  /* ---------- hero ---------- */
-  .hero { padding-top: clamp(2.5rem, 6vw, 6rem); padding-bottom: clamp(3rem, 6vw, 5.5rem); }
-  .hero-grid { position: relative; z-index: 1; background: var(--paper); display: grid; grid-template-columns: repeat(12, 1fr); column-gap: var(--col-gap); row-gap: clamp(1.8rem, 3.5vw, 3rem); align-items: start; }
-
-  /* numeric spec column — the data register, not a slogan */
-
-  h1 { grid-column: 1 / 7; grid-row: 1; }
-  h1 .stamp { display: block; font-family: var(--font-mono); font-weight: 500; font-size: clamp(0.95rem, 0.82rem + 0.7vw, 1.25rem); letter-spacing: 0.01em; color: var(--ink); line-height: 1.3; margin-bottom: 1.1rem; }
-  h1 .say { display: block; font-family: var(--font-display); font-weight: 700; font-size: clamp(2.1rem, 1.0rem + 3.2vw, 3.8rem); line-height: 1.04; letter-spacing: -0.025em; color: var(--ink); }
-
-  .hero-actions { grid-column: 1 / 7; grid-row: 3; display: flex; flex-direction: column; gap: 0.9rem; align-items: flex-start; align-self: start; }
-  /* product render — beside the headline, bleeding into the right gutter */
-  .hero-iso { position: relative; grid-column: 7 / 13; grid-row: 1 / 4; align-self: center; justify-self: end; width: 92%; min-width: 0; overflow: visible; }
-  .hero-scene {
-    width: 100%; max-width: none; height: auto; display: block; margin-left: 0;
-    -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 5%, #000 100%);
-    mask-image: linear-gradient(to bottom, transparent 0, #000 5%, #000 100%);
-  }
-  .hero-fx { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; mix-blend-mode: screen; }
-  .hero-labels { position: absolute; inset: 0; pointer-events: none; font-size: 11px; z-index: 2; }
-  .hero-label { position: absolute; transform: translate(-50%, -50%); white-space: nowrap; font-family: var(--font-display); font-weight: 600; font-size: 0.95em; letter-spacing: 0.005em; line-height: 1; color: var(--ink); background: oklch(0.16 0.006 60 / 0.72); border: 1px solid oklch(0.55 0.012 60 / 0.45); border-radius: 2px; padding: 0.46em; text-box-trim: trim-both; text-box-edge: cap alphabetic; }
-  @supports not (text-box-edge: cap alphabetic) { .hero-label { padding: 0.4em 0.46em 0.28em; } }
-  .hero-label.am { color: var(--accent); border-color: oklch(0.8 0.135 75 / 0.5); background: oklch(0.18 0.03 70 / 0.66); }
-  .hero-label.big { font-size: 1.05em; font-weight: 600; letter-spacing: 0.03em; }
-  .iso-plat-top { fill: var(--ink); fill-opacity: 0.05; stroke: var(--ink-dim); stroke-width: 1.4; stroke-linejoin: round; }
-  .iso-plat-side { fill: var(--ink); fill-opacity: 0.02; stroke: var(--ink-dim); stroke-width: 1.4; stroke-linejoin: round; }
-  .iso-mod-top { fill: var(--ink); fill-opacity: 0.07; stroke: var(--ink); stroke-width: 1.5; stroke-linejoin: round; }
-  .iso-mod-side { fill: var(--ink); fill-opacity: 0.035; stroke: var(--ink); stroke-width: 1.5; stroke-linejoin: round; }
-  .iso-am-top { fill: var(--accent); fill-opacity: 0.18; stroke: var(--accent); stroke-width: 1.6; stroke-linejoin: round; }
-  .iso-am-side { fill: var(--accent); fill-opacity: 0.09; stroke: var(--accent); stroke-width: 1.6; stroke-linejoin: round; }
-  .iso-wire { fill: none; stroke: var(--ink-dim); stroke-width: 1.3; stroke-linejoin: round; }
-  .iso-cable { fill: none; stroke: var(--ink-dim); stroke-width: 1.4; stroke-linecap: round; opacity: 0.85; }
-  .iso-cable-am { fill: none; stroke: var(--accent); stroke-width: 1.5; stroke-linecap: round; }
-  .iso-tag-top { fill: var(--paper); stroke: var(--ink); stroke-width: 1.4; stroke-linejoin: round; }
-  .iso-tag-side { fill: var(--paper); stroke: var(--ink); stroke-width: 1.4; stroke-linejoin: round; }
-  .iso-label { font-family: var(--font-mono); font-size: 11px; fill: var(--ink); letter-spacing: 0.02em; stroke: var(--paper); stroke-width: 3.6px; paint-order: stroke; stroke-linejoin: round; }
-  .iso-label-dim { fill: var(--ink); }
-  .iso-label-am { fill: var(--accent); }
-  .iso-flow { fill: var(--accent); }
-  .iso-flow-halo { fill: var(--accent); fill-opacity: 0.34; }
-  .iso-flow-b { fill: var(--ink-dim); }
-  .iso-flow-b-halo { fill: var(--ink-dim); fill-opacity: 0.14; }
-  .iso-out-top { fill: var(--accent); fill-opacity: 0; stroke: var(--accent); stroke-width: 1.4; stroke-linejoin: round; }
-  .iso-out-side { fill: var(--accent); fill-opacity: 0; stroke: var(--accent); stroke-width: 1.4; stroke-linejoin: round; }
-  .cta-row { display: flex; flex-wrap: wrap; align-items: center; gap: 1.3rem; }
-  .btn { display: inline-flex; align-items: center; gap: 0.6ch; font-family: var(--font-mono); font-weight: 500; font-size: 0.92rem; padding: 0.8rem 1.4rem; background: var(--ink); color: var(--paper); border-radius: 0; transition: background 0.25s var(--ease), transform 0.25s var(--ease); }
-  .btn:hover { background: var(--accent); transform: translateY(-1px); }
-  .btn .arr { transition: transform 0.3s var(--ease); }
-  .btn:hover .arr { transform: translateX(4px); }
-  .btn:active { transform: translateY(2px); }
-  .link-cta { font-weight: 600; font-size: 1rem; color: var(--ink-dim); transition: color 0.2s var(--ease); }
-  .link-cta:hover { color: var(--accent); }
-  a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 1px; }
-  .micro { font-family: var(--font-mono); font-size: 0.74rem; color: var(--ink-faint); }
-  .hero-sub { grid-column: 1 / 7; grid-row: 2; align-self: start; color: var(--ink-dim); font-size: var(--t-lead); line-height: 1.5; max-width: 42ch; }
-
-
-
-
-  /* ---------- shared section scaffold (rollout) ---------- */
-  .sec { padding-block: clamp(4rem, 8vw, 8rem); border-top: 1px solid var(--hair); border-image: linear-gradient(to right, transparent, var(--hair) 18%, var(--hair) 82%, transparent) 1; }
-  .sec-grid { display: grid; grid-template-columns: repeat(12, 1fr); column-gap: var(--col-gap); row-gap: clamp(2rem, 4vw, 3.2rem); }
-  .sec h2 { font-family: var(--font-display); font-weight: 800; font-size: var(--t-h2); line-height: 0.95; letter-spacing: -0.02em; }
-  .sec-head { grid-column: 1 / 5; align-self: start; }
-  .sec-lead { color: var(--ink-dim); font-size: var(--t-lead); line-height: 1.5; max-width: 40ch; margin-top: 1.2rem; }
-  .note { font-family: var(--font-mono); font-size: 0.64rem; color: var(--ink-faint); margin-top: 1.4rem; }
-
-  /* how it works */
-  .steps { grid-column: 6 / 13; list-style: none; }
-  .step { display: grid; grid-template-columns: 3.2rem 1fr; gap: 0 1.4rem; padding: 1.5rem 0; border-top: 1px solid var(--hair); border-image: linear-gradient(to right, transparent, var(--hair) 15%, var(--hair) 85%, transparent) 1; align-items: baseline; }
-  .step:first-child { border-top: none; padding-top: 0; }
-  .step-n { font-family: var(--font-mono); font-size: 0.8rem; color: var(--accent); }
-  .step h3 { font-family: var(--font-display); font-weight: 700; font-size: clamp(1.25rem, 1.05rem + 0.8vw, 1.7rem); letter-spacing: -0.01em; }
-  .step p { color: var(--ink-dim); font-size: 1rem; line-height: 1.5; margin-top: 0.4rem; max-width: 46ch; }
-
-  /* ai layer */
-  .feats { grid-column: 6 / 13; }
-  .feat { display: grid; grid-template-columns: minmax(9rem, 0.4fr) 1fr; gap: 0 1.6rem; padding: 1.25rem 0; border-top: 1px solid var(--hair); border-image: linear-gradient(to right, transparent, var(--hair) 15%, var(--hair) 85%, transparent) 1; align-items: baseline; }
-  .feat:first-child { border-top: none; padding-top: 0; }
-  .feat dt { font-family: var(--font-mono); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--ink); }
-  .feat dd { color: var(--ink-dim); line-height: 1.5; max-width: 44ch; }
-
-  /* cases — anonymised result cards in a hairline grid */
-  .cases h2 { max-width: 16ch; }
-  .kfeat { margin-top: clamp(2rem, 4vw, 3rem); display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(1.4rem, 3.5vw, 3.5rem); border-top: 1px solid var(--ink-dim); border-image: linear-gradient(to right, transparent, var(--ink-dim) 12%, var(--ink-dim) 88%, transparent) 1; padding-top: clamp(1.4rem, 2.5vw, 2rem); }
-  .kfeat .kase-niche { font-family: var(--font-mono); font-size: 0.74rem; letter-spacing: 0.02em; color: var(--ink-dim); }
-  .kfeat .kase-top { display: flex; align-items: baseline; gap: 0.5rem; margin-top: 0.55rem; }
-  .kfeat .kase-n { font-family: var(--font-display); font-weight: 800; font-size: clamp(2.7rem, 1.5rem + 4vw, 4.6rem); letter-spacing: -0.035em; line-height: 0.92; font-variant-numeric: tabular-nums; color: var(--ink); }
-  .kfeat .kase-u { font-family: var(--font-text); font-style: italic; font-size: 1rem; color: var(--ink-dim); }
-  .kfeat .kase-meta { margin-top: 0.5rem; font-family: var(--font-mono); font-size: 0.72rem; line-height: 1.5; color: var(--ink-dim); }
-  .kindex-cap { margin-top: clamp(2.2rem, 4vw, 3.4rem); font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.05em; text-transform: uppercase; color: var(--ink-faint); }
-  .kindex { margin-top: 0.7rem; display: grid; grid-template-columns: repeat(auto-fill, minmax(19rem, 1fr)); gap: 0 clamp(1.5rem, 3.5vw, 3.5rem); }
-  .krow { display: grid; grid-template-columns: 1fr auto; align-items: baseline; column-gap: 1rem; padding: 0.72rem 0; border-top: 1px solid var(--hair); border-image: linear-gradient(to right, transparent, var(--hair) 8%, var(--hair) 92%, transparent) 1; }
-  .kr-niche { font-family: var(--font-text); font-size: 0.95rem; color: var(--ink); }
-  .kr-n { font-family: var(--font-display); font-weight: 700; font-size: 1.2rem; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; color: var(--ink); white-space: nowrap; }
-  .kr-meta { grid-column: 1 / -1; font-family: var(--font-mono); font-size: 0.66rem; color: var(--ink-dim); margin-top: 0.18rem; }
-  @media (max-width: 760px) {
-    .kfeat { grid-template-columns: 1fr; gap: 0; padding-top: 0; border-top: none; }
-    .kfeat .kase { border-top: 1px solid var(--hair); padding: 1.1rem 0; }
-    .kfeat .kase-n { font-size: clamp(2.4rem, 6vw, 3.2rem); }
-  }
-  /* aggregate scale strip above the case cards */
-  .kstats { margin-top: clamp(1.6rem, 3vw, 2.4rem); display: flex; flex-wrap: wrap; gap: clamp(1.6rem, 5vw, 4rem); padding-bottom: clamp(1.4rem, 3vw, 2rem); border-bottom: 1px solid var(--ink-dim); border-image: linear-gradient(to right, transparent, var(--ink-dim) 12%, var(--ink-dim) 88%, transparent) 1; }
-  .kstat-n { font-family: var(--font-display); font-weight: 800; font-size: clamp(1.8rem, 1.3rem + 1.6vw, 2.6rem); letter-spacing: -0.03em; line-height: 1; font-variant-numeric: tabular-nums; }
-  .kstat-l { font-family: var(--font-mono); font-size: 0.72rem; color: var(--ink-dim); margin-top: 0.4rem; max-width: 22ch; }
-
-  /* pricing — columns split by hairlines, not boxes */
-  .pricing h2 { max-width: 16ch; }
-  .tiers { margin-top: clamp(2.2rem, 4vw, 3.2rem); display: grid; grid-template-columns: repeat(3, 1fr); }
-  .tier { padding: 1.6rem clamp(1.2rem, 2.2vw, 2rem) 1.8rem clamp(1.2rem, 2.2vw, 2rem); border-right: 1px solid var(--hair); border-image: linear-gradient(to bottom, transparent, var(--hair) 12%, var(--hair) 88%, transparent) 1; display: flex; flex-direction: column; }
-  .tier:first-child { padding-left: 0; }
-  .tier:last-child { border-right: none; padding-right: 0; }
-  .tier .tname { font-family: var(--font-mono); font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--ink-dim); display: flex; gap: 0.7ch; align-items: center; }
-  .tier.feat .tname { color: var(--accent); }
-  .badge { font-family: var(--font-mono); font-size: 0.58rem; border: 1px solid var(--accent); color: var(--accent); padding: 0.12rem 0.45rem; letter-spacing: 0.02em; text-transform: none; }
-  .tier .price { font-family: var(--font-display); font-weight: 800; font-size: clamp(1.7rem, 1.3rem + 1.4vw, 2.4rem); letter-spacing: -0.02em; margin: 1rem 0 0.2rem; }
-  .tier .price small { font-family: var(--font-mono); font-size: 0.72rem; font-weight: 400; color: var(--ink-faint); }
-  .tier .price.price-text { font-weight: 600; font-size: clamp(1.3rem, 1rem + 1vw, 1.7rem); }
-  .tier .pitch { color: var(--ink-dim); font-size: 0.95rem; line-height: 1.45; margin: 0.6rem 0 1.2rem; }
-  .tier ul { list-style: none; display: grid; gap: 0.55rem; margin-bottom: 1.4rem; }
-  .tier li { font-size: 0.92rem; color: var(--ink); }
-  .tier .tfeat li.inherited { color: var(--ink-dim); }
-  .tier-cta { align-self: start; font-family: var(--font-mono); font-size: 0.74rem; color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--accent); padding-bottom: 2px; margin-bottom: 1.2rem; transition: opacity 0.18s ease; }
-  .tier-cta:hover { opacity: 0.65; }
-  .tier .incl { font-family: var(--font-mono); font-size: 0.68rem; color: var(--ink-faint); line-height: 1.6; border-top: 1px solid var(--hair); border-image: linear-gradient(to right, transparent, var(--hair) 8%, var(--hair) 92%, transparent) 1; padding-top: 0.9rem; margin-top: auto; min-height: 3.2rem; }
-  /* period switcher */
-  .tperiods { display: inline-flex; border: 1px solid var(--hair); border-radius: 3px; overflow: hidden; margin: clamp(1.6rem, 3vw, 2.2rem) 0 0; }
-  .tperiod { appearance: none; -webkit-appearance: none; background: transparent; border: 0; border-right: 1px solid var(--hair); padding: 0.5rem 1.05rem; font-family: var(--font-mono); font-size: 0.76rem; color: var(--ink-dim); cursor: pointer; transition: background-color 0.18s ease, color 0.18s ease; }
-  .tperiod:last-child { border-right: 0; }
-  .tperiod:hover:not(.is-active) { color: var(--ink); }
-  .tperiod.is-active { background: var(--ink); color: var(--paper); }
-  .tier .price .tprice { font-variant-numeric: tabular-nums; }
-  .tier .tsub { font-family: var(--font-mono); font-size: 0.72rem; color: var(--ink-faint); margin-top: 0.15rem; }
-  .tier .tsub .tdisc { color: var(--accent); margin-left: 0.35rem; }
-  /* trial month — a no-commitment entry, kept apart from the 3/6/12 ladder */
-  .ttrial { margin-top: clamp(1.4rem, 3vw, 2rem); padding-top: 1.2rem; border-top: 1px solid var(--hair); border-image: linear-gradient(to right, transparent, var(--hair) 15%, var(--hair) 85%, transparent) 1; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.4rem 1.4rem; }
-  .ttrial-tag { font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.04em; text-transform: uppercase; color: var(--accent); }
-  .ttrial-price { font-family: var(--font-display); font-weight: 700; font-size: 1.15rem; letter-spacing: -0.01em; font-variant-numeric: tabular-nums; }
-  .ttrial-note { flex-basis: 100%; font-family: var(--font-text); font-size: 0.88rem; color: var(--ink-dim); line-height: 1.5; max-width: 62ch; margin: 0.3rem 0 0; }
-
-  /* final cta */
-  .cta-final h2 { font-size: clamp(2rem, 1.2rem + 2.8vw, 3.7rem); max-width: 18ch; }
-  .cta-final .cta-row { margin-top: 1.9rem; }
-
-  @media (max-width: 760px) {
-    .sec-head, .steps, .feats { grid-column: 1 / -1; }
-    .feat, .step { grid-template-columns: 1fr; gap: 0.4rem; }
-    .tiers { grid-template-columns: 1fr; border-top: none; }
-    .tier { border-right: none; border-top: 1px solid var(--hair); border-image: linear-gradient(to right, transparent, var(--hair) 15%, var(--hair) 85%, transparent) 1; padding-right: 0; padding-left: 0; padding-top: 1.4rem; }
-  }
-
-  /* ---------- base constructor demo: «тающая полоса» (the base melts down to its targets) ---------- */
-/* ============ Конструктор баз — тающая полоса ============ */
-.bcp{ font-family: var(--font-text); color: var(--ink); max-width: 920px; margin-top: clamp(1.8rem, 3.5vw, 3rem); }
-
-/* headline: the live count */
-.bcp-headline{ display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; margin-bottom: 26px; }
-.bcp-big{
-  font-family: var(--font-display); font-weight: 600;
-  font-size: clamp(46px, 10.5vw, 84px); line-height: .9; letter-spacing: -.02em;
-  font-variant-numeric: tabular-nums; color: var(--ink); white-space: nowrap;
-  transition: color .5s ease;
-}
-.bcp-big.bcp-big-final{ color: var(--accent); }
-.bcp-big-cap{ font-family: var(--font-text); font-style: italic; font-size: clamp(15px, 2.4vw, 18px); color: var(--ink-dim); }
-
-/* the bar: one strip = the whole loaded base */
-.bcp-barwrap{ position: relative; }
-.bcp-bar{ display: flex; align-items: flex-start; width: 100%; }
-.bcp-seg{
-  display: flex; flex-direction: column; gap: 9px;
-  flex: none; min-width: 0; overflow: hidden;
-  transition: width .7s cubic-bezier(.5,0,.2,1), opacity .5s ease, transform .5s cubic-bezier(.4,0,.2,1);
-}
-.bcp-seg-bar{
-  height: 40px; background: var(--ink-faint); border-radius: 2px;
-  box-shadow: inset -2px 0 0 var(--paper); /* hairline gap between chunks, no layout cost */
-}
-.bcp-seg-lbl{ font-family: var(--font-mono); font-size: 12px; color: var(--ink-dim); white-space: nowrap; }
-
-/* the part that stays */
-.bcp-keep .bcp-seg-bar{ background: var(--ink); box-shadow: none; }
-.bcp-keep .bcp-seg-lbl{ color: var(--ink); }
-.bcp-bar.bcp-done .bcp-keep .bcp-seg-bar{ background: var(--accent); }
-.bcp-bar.bcp-done .bcp-keep .bcp-seg-lbl{ color: var(--accent); font-weight: 500; }
-
-/* a chunk that falls away */
-.bcp-seg.bcp-gone{ width: 0 !important; opacity: 0; transform: translateY(16px); }
-
-/* faint residue: how much was thrown out, kept visible beside what stays */
-.bcp-ghost{ opacity: 0; }
-.bcp-ghost .bcp-seg-bar{ background: oklch(0.40 0.012 55); box-shadow: inset -2px 0 0 var(--paper); }
-.bcp-ghost .bcp-seg-lbl{ color: var(--ink-faint); }
-.bcp-bar.bcp-done .bcp-ghost{ opacity: 1; }
-
-/* the steps the constructor runs — a list that fills in as each one completes */
-.bcp-steps{ list-style: none; margin: 26px 0 0; padding: 0; display: grid; gap: 11px; max-width: 58ch; }
-.bcp-step{
-  display: flex; gap: 13px; align-items: baseline;
-  font-family: var(--font-text); font-size: clamp(15px, 2.1vw, 17px); line-height: 1.4;
-  color: var(--ink-faint); transition: color .35s ease;
-}
-.bcp-step::before{
-  content: ""; flex: none; width: 9px; height: 9px; margin-top: .38em; border-radius: 50%;
-  background: var(--ink-faint); transition: background-color .35s ease, transform .3s ease;
-}
-.bcp-step.bcp-step-active{ color: var(--accent); }
-.bcp-step.bcp-step-active::before{ background: var(--accent); transform: scale(1.25); }
-.bcp-step.bcp-step-done{ color: var(--ink); }
-.bcp-step.bcp-step-done::before{ background: var(--ink); }
-.bcp-ai{
-  font-family: var(--font-mono); font-weight: 500; font-size: 10px; letter-spacing: 0.08em;
-  color: var(--ink-faint); border: 1px solid var(--hair); border-radius: 2px;
-  padding: 1px 4px; margin-left: 4px; vertical-align: 1.5px;
-}
-.bcp-step.bcp-step-active .bcp-ai{ color: var(--accent); border-color: var(--accent); }
-
-/* final payoff */
-.bcp-result{
-  margin-top: 18px; padding-top: 4px;
-  opacity: 0; transform: translateY(8px);
-  transition: opacity .6s ease .1s, transform .6s cubic-bezier(.2,.7,.2,1) .1s;
-}
-.bcp-result.bcp-in{ opacity: 1; transform: none; }
-.bcp-result-cap{ margin: 0; font-family: var(--font-text); font-size: clamp(15px, 2.2vw, 17.5px); line-height: 1.5; color: var(--ink); max-width: 56ch; }
-.bcp-chips{ display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
-.bcp-chip{
-  font-family: var(--font-mono); font-size: 12px; color: var(--ink-dim);
-  border: 1px solid var(--hair); border-radius: 2px; padding: 4px 10px; white-space: nowrap;
-}
-.bcp-foot{ margin: 18px 0 0; font-family: var(--font-mono); font-size: 11.5px; letter-spacing: .01em; color: var(--ink-faint); }
-
-/* responsive */
-@media (max-width: 560px){
-  .bcp-seg-bar{ height: 34px; }
-  .bcp-seg-lbl{ font-size: 10px; }
+:root {
+  --ink: #0a0a0a;
+  --paper: #fafafa;
+  --soft: #c9c9cb;
+  --mute: #a1a1a3;
+  --faint: #84848c;
+  --cream: #f1f0ec;
+  --knit: #17181a;
+  --thread: #b9b6ab;
+  --head: "Alumni Sans", "Alumni Wait", Inter, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+  --pad: clamp(20px, 4.4vw, 84px);
 }
 
-/* reduced motion: the demo still plays (it IS the explanation) — we only drop
-   the vertical "fall" so chunks shrink and fade gently in place */
-@media (prefers-reduced-motion: reduce){
-  .bcp-seg.bcp-gone{ transform: none; }
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--ink); color: var(--paper); color-scheme: dark; scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; overflow-x: hidden; font-family: Inter, system-ui, sans-serif; font-size: 18px; line-height: 1.5; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+h1, h2, p, dl, dd, dt, ol { margin: 0; padding: 0; }
+h1, h2 { margin-left: -0.025em; font-family: var(--head); font-weight: 700; letter-spacing: -0.008em; text-wrap: balance; }
+h2 { font-size: clamp(40px, 3.2vw, 62px); line-height: 0.96; letter-spacing: -0.005em; }
+a { color: inherit; }
+ol { list-style: none; }
+.nb { white-space: nowrap; }
+.lead, .by { text-wrap: pretty; }
+.lead { color: var(--soft); font-size: clamp(17px, 1.13vw, 22px); line-height: 1.5; }
+:focus-visible { outline: 2px solid rgba(250, 250, 250, 0.7); outline-offset: 4px; }
+
+/* ---------- Ткань, шов, нитка ---------- */
+/* Рисунок нитей (--weave) готовит скрипт. Он лежит поверх всего, что выткано на бирке. */
+.cloth { position: relative; color: #232427; background-color: var(--cream); }
+.cloth::after { content: ""; position: absolute; inset: 0; border-radius: inherit; background-image: var(--weave); background-size: var(--weave-size); pointer-events: none; }
+.cloth.dark { color: var(--cream); background-color: var(--knit); }
+
+.stitch { position: absolute; z-index: 3; inset: 0 0 auto 0; height: 8px; pointer-events: none; }
+.stitch::before, .stitch::after { content: ""; position: absolute; left: 0; right: 0; height: 2px; background: repeating-linear-gradient(90deg, rgba(250, 250, 250, 0.34) 0 9px, transparent 9px 15px); }
+.stitch::before { top: 0; }
+.stitch::after { top: 6px; }
+.hero .stitch { top: 3px; }
+
+/* Ярлык на нитке. --len — длина нитки. */
+.hang { position: relative; padding-top: var(--len); transform-origin: 50% 0; will-change: transform; }
+.hang .thread { position: absolute; z-index: 3; top: 0; left: 50%; overflow: visible; pointer-events: none; transform: translateX(-50%); }
+.hang .cloth { border-radius: 6px; box-shadow: 0 26px 44px -18px rgba(0, 0, 0, 0.95), 0 0 0 1px rgba(255, 255, 255, 0.04); }
+.hang .cloth::before { content: ""; position: absolute; inset: 8px; border: 1.5px dashed rgba(35, 36, 39, 0.36); border-radius: 3px; pointer-events: none; }
+.hang .dark::before { border-color: rgba(241, 240, 236, 0.32); }
+.eye { position: absolute; z-index: 2; top: 17px; left: 50%; width: 13px; height: 13px; margin-left: -6.5px; border-radius: 50%; background: var(--ink); box-shadow: 0 0 0 2.5px var(--thread), 0 1px 3px 3px rgba(0, 0, 0, 0.35); }
+
+/* Кнопка — нашивка из той же ткани. */
+.btn { position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 14px; padding: 19px 38px 21px; border: 0; border-radius: 5px; background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.35), rgba(0, 0, 0, 0.06)); box-shadow: 0 14px 26px -10px rgba(0, 0, 0, 0.9); color: #161616; font: 700 31px/1 var(--head); text-decoration: none; cursor: pointer; transition: transform 200ms cubic-bezier(0.22, 1, 0.36, 1); }
+.btn::before { content: ""; position: absolute; inset: 7px; border: 2px dashed rgba(22, 22, 22, 0.42); border-radius: 3px; }
+@media (hover: hover) { .btn:hover { transform: translateY(-2px) rotate(-0.7deg); } }
+.btn:active { transform: translateY(1px); }
+
+/* ---------- Бирка кабинета. --u — один пиксель бирки кабинета, там она шириной 108 px ---------- */
+.tag { position: relative; z-index: 2; display: block; width: calc(108 * var(--u)); cursor: pointer; }
+.tag .back { position: absolute; inset: 0 0 calc(5 * var(--u)) 0; border-radius: 0 0 calc(5 * var(--u)) calc(5 * var(--u)); background: #d9d6cc; transform: translate(calc(3 * var(--u)), calc(2 * var(--u))) rotate(1.3deg); box-shadow: 0 6px 14px rgba(0, 0, 0, 0.45); transition: transform 260ms cubic-bezier(0.22, 1, 0.36, 1); }
+.tag .face { display: flex; flex-direction: column; align-items: center; padding: calc(12 * var(--u)) calc(10 * var(--u)) calc(6 * var(--u)); border-radius: 0 0 calc(5 * var(--u)) calc(5 * var(--u)); background-image: linear-gradient(180deg, rgba(0, 0, 0, 0.24) 0%, rgba(0, 0, 0, 0.05) 10%, rgba(255, 255, 255, 0.3) 34%, rgba(0, 0, 0, 0.05) 100%); box-shadow: 0 10px 22px -6px rgba(0, 0, 0, 0.6), 0 2px 5px rgba(0, 0, 0, 0.3); }
+.patch { display: block; overflow: hidden; }
+.patch canvas { display: block; width: 100%; height: 100%; }
+.tag .patch { width: calc(62 * var(--u)); height: calc(62 * var(--u)); border-radius: calc(6 * var(--u)); }
+.tag .name { margin-top: calc(6 * var(--u)); font-size: calc(13 * var(--u)); font-weight: 800; letter-spacing: -0.02em; line-height: 1; }
+.tag .rule { width: 100%; height: max(1px, calc(0.8 * var(--u))); margin: calc(6 * var(--u)) 0; background: rgba(35, 36, 39, 0.75); }
+.tag .care { display: flex; justify-content: space-between; width: 100%; padding: 0 calc(2 * var(--u)); }
+.tag .care svg { width: calc(12 * var(--u)); height: calc(12 * var(--u)); }
+.tag .phrase { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 2.6em; font: 700 calc(9 * var(--u))/1.3 var(--mono); letter-spacing: 0.06em; text-align: center; }
+.tag .fray { display: block; width: 100%; height: calc(5 * var(--u)); overflow: visible; opacity: 0.75; }
+@media (hover: hover) { .tag:hover .back { transform: translate(calc(5 * var(--u)), calc(4 * var(--u))) rotate(2.4deg); } }
+
+/* ---------- Первый экран ---------- */
+.hero { --u: clamp(2.3px, min(0.2vw, 0.362vh), 5px); position: relative; display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: clamp(44px, 6.6vw, 132px); min-height: 100vh; min-height: 100svh; padding: 0 var(--pad) 40px; }
+.login { position: absolute; z-index: 4; top: 32px; right: var(--pad); color: var(--mute); font-size: 17px; text-decoration: none; }
+.login:hover { color: var(--paper); }
+.copy { align-self: center; padding: clamp(60px, 9.4vh, 96px) 0 40px; }
+h1 { font-size: clamp(54px, 6.3vw, 134px); line-height: 0.88; }
+h1 span { display: block; color: #77777b; text-wrap: wrap; }
+h1 b { font-weight: inherit; }
+h1 .keep { white-space: nowrap; }
+.copy .lead { max-width: 37em; margin-top: 34px; }
+.copy .btn { margin-top: 40px; }
+.by { max-width: 40em; margin-top: 34px; color: var(--faint); font-size: 16px; }
+.labels { position: relative; margin-top: -6px; }
+.labels .hang { --len: calc(16 * var(--u)); width: max(calc(94 * var(--u)), 268px); margin: calc(-9 * var(--u)) 0 0 calc(-7 * var(--u)); }
+.labels .hang .cloth { padding: 48px 28px 28px; }
+.sum { display: grid; gap: 18px; }
+.sum div + div { padding-top: 18px; border-top: 1.5px dashed rgba(241, 240, 236, 0.32); }
+.sum dt { font: 700 clamp(44px, min(3.5vw, 6.6vh), 70px)/0.9 var(--head); letter-spacing: -0.01em; white-space: nowrap; }
+.sum dd { margin-top: 7px; color: #c9c7bf; font-size: clamp(15px, 0.95vw, 18px); line-height: 1.3; text-wrap: balance; }
+
+/* ---------- Точки: светодиодное поле. Точка — компания, яркость — насколько ясен повод ---------- */
+.find { padding: clamp(84px, 6.4vw, 120px) var(--pad) 0; }
+.find-top { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; column-gap: 48px; }
+.sells { display: flex; gap: clamp(28px, 2.9vw, 56px); }
+.sells button { display: grid; grid-template-columns: 12px auto; align-items: center; gap: 4px 12px; padding: 0; border: 0; background: none; color: var(--faint); font: inherit; line-height: 1.35; text-align: left; cursor: pointer; }
+.sells b { font-weight: 500; }
+.sells small { grid-column: 2; color: #7c7c84; font-size: 15px; }
+.sells button:hover, .sells [aria-pressed="true"] { color: var(--paper); }
+.sells [aria-pressed="true"] small { color: var(--mute); }
+.sells [aria-pressed="true"] .led { background: #fff; box-shadow: 0 0 9px rgba(255, 255, 255, 0.55); }
+
+/* Светодиод кабинета: чем ярче, тем сильнее светится. */
+.led { display: block; flex: none; width: 12px; height: 12px; border-radius: 50%; background: #161616; box-shadow: inset 0 1px 1px rgba(0, 0, 0, 0.6); }
+.led.a { background: #3f3f40; }
+.led.b { background: #949494; box-shadow: 0 0 4px rgba(255, 255, 255, 0.18); }
+.led.c { background: #fff; box-shadow: 0 0 11px rgba(255, 255, 255, 0.6); }
+.led.w { background: #0f0f0f; box-shadow: inset 0 0 0 1px #2c2c2e; }
+
+.wall { position: relative; margin-top: clamp(34px, 2.8vw, 54px); }
+.wall canvas { display: block; margin: calc(-1 * var(--bleed, 0px)); }
+/* Свечение крайних точек на телефоне шире экрана на пару точек: вбок страница ехать не должна. */
+.find { overflow-x: clip; }
+/* Выноска к точке: кто это, какой признак нашли и что ему сказать. */
+.note { position: absolute; z-index: 2; top: 0; left: 0; width: 400px; padding: 0 24px 22px; border: 1px solid #5b5b61; background: var(--ink); color: var(--mute); line-height: 1.42; opacity: 0; transition: opacity 180ms ease; }
+.note.on { opacity: 1; }
+.note b { display: block; color: var(--paper); font-weight: 600; }
+.note q { display: block; margin-top: 12px; color: var(--paper); font: 600 32px/0.98 var(--head); quotes: "«" "»"; }
+
+.key { display: flex; flex-wrap: wrap; align-items: baseline; gap: 12px clamp(28px, 2.4vw, 46px); margin-top: clamp(28px, 2.1vw, 40px); color: var(--soft); line-height: 1.42; }
+.key li { display: grid; grid-template-columns: 12px auto; gap: 13px; align-items: start; cursor: default; }
+.key li:last-child { display: block; margin-left: auto; color: var(--faint); font-size: 15px; }
+.key .led { margin-top: 7px; }
+
+/* ---------- Лимит: сто диодов, десять горят сразу ---------- */
+.beta { padding: clamp(110px, 9vw, 172px) var(--pad) clamp(80px, 7vw, 132px); }
+.run { display: grid; grid-template-columns: repeat(100, minmax(0, 1fr)); margin-top: clamp(34px, 2.8vw, 54px); }
+.run i { justify-self: start; width: 66%; height: auto; aspect-ratio: 1; }
+.run-text { display: grid; grid-template-columns: 10fr 90fr; margin-top: 20px; color: var(--soft); }
+.run-text b { display: block; color: var(--paper); font: 700 32px/1.05 var(--head); white-space: nowrap; }
+.run-text p { text-wrap: pretty; }
+.run-text p + p { max-width: 46em; }
+
+/* ---------- Заявка: три поля и кнопка стоят плитками в один ряд ---------- */
+/* Готовое поле белеет. С WebGL (.wet) его заливает капля, рисует её скрипт на холсте между плиткой и текстом. */
+.ask { --slot: 66px; --cap: 31px; position: relative; isolation: isolate; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.25fr) auto; align-items: end; gap: 22px 10px; margin-top: clamp(56px, 4.6vw, 88px); scroll-margin-top: 48vh; }
+.cell { position: relative; display: block; cursor: text; }
+.cell span { display: block; height: var(--cap); color: var(--mute); font-size: 16px; line-height: 1.3; white-space: nowrap; }
+.cell::after { content: ""; position: absolute; z-index: 0; inset: auto 0 0; height: var(--slot); border-radius: 5px; background: #151618; pointer-events: none; }
+.cell:hover::after { background: #1a1b1e; }
+.cell input { position: relative; z-index: 2; display: block; width: 100%; height: var(--slot); padding: 0 20px 2px; border: 0; border-radius: 5px; background: none; color: var(--paper); font: 500 clamp(19px, 1.2vw, 23px)/1.2 Inter, system-ui, sans-serif; letter-spacing: -0.015em; outline: 0; }
+.cell input::placeholder { color: #7b7b83; opacity: 1; }
+.cell input:-webkit-autofill { -webkit-text-fill-color: currentColor; caret-color: currentColor; transition: background-color 999999s; }
+.cell:focus-within::after { box-shadow: inset 0 0 0 1px #63646b; }
+.cell.full::after { background: var(--paper); }
+.cell.full input { color: #0a0a0a; }
+.cell.full:focus-within::after { box-shadow: 0 0 0 3px var(--ink), 0 0 0 4px #8b8b92; }
+.cell.wrong span { color: #ff7a6e; }
+.cell.wrong::after { box-shadow: inset 0 0 0 1px #e5484d; }
+
+.liquid { position: absolute; z-index: 1; pointer-events: none; }
+.wet .cell.full::after { background: #151618; }
+.wet.busy .cell::after { box-shadow: none; }
+.wet .cell input, .wet .cell.full input { color: var(--paper); mix-blend-mode: difference; }
+.wet .cell input::placeholder { color: #909098; }
+.wet .cell input::selection { background: #5a5a5f; }
+
+.ask .btn { z-index: 2; display: inline-grid; height: var(--slot); padding: 0 34px 3px; font-size: 29px; white-space: nowrap; transition: transform 200ms cubic-bezier(0.22, 1, 0.36, 1), background-color 160ms ease, box-shadow 160ms ease; }
+.ask .btn span { grid-area: 1 / 1; place-self: center; }
+.ask .btn span + span { visibility: hidden; }
+.ask .btn[aria-busy="true"] { transform: none; cursor: default; }
+.ask .btn[aria-busy="true"] span { visibility: hidden; }
+.ask .btn[aria-busy="true"] span + span { visibility: visible; }
+.ask .btn::before, .ask .btn::after { transition: opacity 160ms ease; }
+.wet .btn[aria-busy="true"], .wet.poured .btn { background: none; box-shadow: none; }
+.wet .btn[aria-busy="true"]::before, .wet .btn[aria-busy="true"]::after, .wet.poured .btn::before, .wet.poured .btn::after { opacity: 0; }
+
+/* Ответ: плитки стекаются в один ярлык из той же ткани. */
+.done { position: absolute; z-index: 3; top: var(--cap); left: 0; display: flex; flex-wrap: wrap; align-content: center; align-items: baseline; gap: 4px 16px; min-height: var(--slot); max-width: 100%; padding: 15px 32px 16px; border-radius: 5px; background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.35), rgba(0, 0, 0, 0.06)); color: #161616; font-size: 20px; line-height: 1.4; letter-spacing: -0.012em; visibility: hidden; opacity: 0; outline: 0; transition: opacity 260ms ease; }
+.done::before { content: ""; position: absolute; inset: 7px; border: 2px dashed rgba(22, 22, 22, 0.42); border-radius: 3px; pointer-events: none; }
+.done > b { font: 700 30px/1.15 var(--head); letter-spacing: 0; }
+.done span b { font-weight: 600; white-space: nowrap; }
+.poured .cell, .poured .btn span { opacity: 0; transition: opacity 140ms ease; }
+.poured .btn { pointer-events: none; }
+.poured .done { visibility: visible; }
+.sent .done { opacity: 1; }
+.sent.over { align-content: start; }
+.sent.over .cell, .sent.over .btn, .sent.over .liquid { display: none; }
+.sent.over .done { position: relative; top: 0; grid-column: 1 / -1; justify-self: start; margin-top: var(--cap); }
+/* Без скриптов портал после отправки возвращает человека на #done: ответ встаёт на место полей. */
+@media (scripting: none) {
+  .done:target { visibility: visible; opacity: 1; scroll-margin-top: 40vh; }
+  .ask:has(.done:target) :is(.cell, .btn) { visibility: hidden; }
 }
 
-  /* ---------- footer ---------- */
-  footer { border-top: 1px solid var(--hair); border-image: linear-gradient(to right, transparent, var(--hair) 15%, var(--hair) 85%, transparent) 1; padding-block: 1.8rem; }
-  .foot { display: flex; flex-wrap: wrap; gap: 0.8rem 2rem; align-items: baseline; font-family: var(--font-mono); font-size: 0.74rem; color: var(--ink-faint); }
-  .foot a { color: var(--ink-dim); text-decoration: none; transition: color 0.2s var(--ease); }
-  .foot a:hover { color: var(--ink); }
+.err { grid-column: 1 / -1; color: #ff7a6e; font-size: 16px; line-height: 1.4; }
+.err:empty { display: none; }
 
-  /* ---------- reveal (pure CSS; visibility never depends on JS; no text-wrap:balance) ---------- */
-  @keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
-  .rise { animation: rise 0.8s var(--ease) both; }
-  .rise.d1 { animation-delay: 0.06s; }
-  .rise.d2 { animation-delay: 0.12s; }
-  .rise.d3 { animation-delay: 0.18s; }
+footer { padding: 26px var(--pad) 32px; border-top: 1px solid #1f2023; color: var(--faint); font-size: 15px; }
 
-  /* below ~1100px the side-by-side squeezes the scene too small — stack it full-width */
-  @media (max-width: 1100px) {
-    h1, .hero-actions, .hero-sub { grid-column: 1 / -1; grid-row: auto; }
-    .hero-iso { grid-column: 1 / -1; grid-row: auto; width: 100%; justify-self: stretch; margin: clamp(1rem, 3vw, 2.2rem) 0 0; }
-    .hero-scene { width: 100%; margin-left: 0; }
-  }
-  @media (max-width: 760px) {
-    .top .links { display: none; }
-  }
-  @media (prefers-reduced-motion: reduce) {
-    * { animation: none !important; transition-duration: 0.001ms !important; }
-    .rise { opacity: 1; transform: none; }
-  }
+/* ---------- Узкие экраны ---------- */
+@media (max-width: 1240px) {
+  .find-top { grid-template-columns: minmax(0, 1fr); row-gap: 34px; }
+  .key { flex-direction: column; align-items: flex-start; }
+  .key li:last-child { margin-left: 0; }
+  .run { grid-template-columns: repeat(50, minmax(0, 1fr)); row-gap: 6px; }
+  .run-text { grid-template-columns: 20fr 80fr; }
+  .ask { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); scroll-margin-top: 38vh; }
+}
 
-  /* ── Demo lead-gate modal (visibility via display, не анимация — работает при reduced-motion) ── */
-  .dlg-overlay { position: fixed; inset: 0; z-index: 1000; display: none; align-items: center; justify-content: center; padding: 1.2rem; background: oklch(0.06 0.004 50 / 0.8); -webkit-backdrop-filter: blur(3px); backdrop-filter: blur(3px); }
-  .dlg-overlay.open { display: flex; }
-  .dlg { position: relative; width: 100%; max-width: 440px; background: var(--paper); border: 1px solid var(--hair); padding: clamp(1.6rem, 4vw, 2.4rem); }
-  .dlg-close { position: absolute; top: 0.7rem; right: 0.8rem; background: none; border: none; color: var(--ink-faint); font-size: 1.5rem; line-height: 1; cursor: pointer; padding: 0.3rem; transition: color 0.2s var(--ease); }
-  .dlg-close:hover { color: var(--ink); }
-  .dlg h3 { font-family: var(--font-display); font-weight: 700; font-size: 1.5rem; margin: 0 0 0.4rem; color: var(--ink); }
-  .dlg .dlg-sub { font-family: var(--font-text); font-size: 0.98rem; color: var(--ink-dim); margin: 0 0 1.4rem; line-height: 1.45; }
-  .dlg-field { margin-bottom: 0.9rem; }
-  .dlg-field label { display: block; font-family: var(--font-mono); font-size: 0.72rem; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-faint); margin-bottom: 0.4rem; }
-  .dlg-field input, .dlg-field textarea { width: 100%; box-sizing: border-box; background: transparent; border: 1px solid var(--hair); color: var(--ink); font-family: var(--font-text); font-size: 1rem; padding: 0.7rem 0.85rem; border-radius: 0; transition: border-color 0.2s var(--ease); }
-  .dlg-field textarea { resize: vertical; min-height: 4.5rem; }
-  .dlg-field input:focus, .dlg-field textarea:focus { outline: none; border-color: var(--accent); }
-  .dlg-success { font-family: var(--font-text); font-size: 1rem; color: var(--ink-dim); line-height: 1.5; }
-  .dlg-consent { display: flex; gap: 0.55rem; align-items: flex-start; margin: 0.3rem 0 1.1rem; font-family: var(--font-text); font-size: 0.84rem; color: var(--ink-dim); line-height: 1.4; }
-  .dlg-consent input { margin-top: 0.2rem; accent-color: var(--accent); flex-shrink: 0; }
-  .dlg-consent a { color: var(--ink); text-decoration: underline; }
-  .dlg-err { font-family: var(--font-mono); font-size: 0.78rem; color: var(--accent); min-height: 1.1rem; margin: 0 0 0.6rem; }
-  .dlg .btn { width: 100%; justify-content: center; border: none; cursor: pointer; }
-  .dlg .btn[disabled] { opacity: 0.6; cursor: wait; }
+@media (max-width: 900px) {
+  h1 .keep { white-space: normal; }
+}
+
+@media (max-width: 720px) {
+  body { font-size: 17px; }
+  .hero { --u: 1.18px; display: flex; flex-direction: column; min-height: 0; padding: 0 var(--pad); }
+  .login { top: 30px; }
+  .labels { display: contents; }
+  .tag .face { padding-top: calc(15 * var(--u)); }
+  .tag .patch { width: calc(48 * var(--u)); height: calc(48 * var(--u)); }
+  .hero > .tag, .labels .tag { margin-top: -6px; }
+  .copy { padding: 20px 0 0; }
+  h1 { font-size: min(11.7vw, 56px); line-height: 0.9; }
+  h2 { font-size: min(9.6vw, 48px); }
+  .copy .lead { margin-top: 16px; font-size: 16px; line-height: 1.47; }
+  .copy .btn { display: flex; margin-top: 20px; padding: 19px 20px 21px; }
+  .by { margin-top: 26px; font-size: 15px; }
+  .labels .hang { --len: 58px; order: 2; width: 100%; margin: 0; }
+  .labels .hang .cloth { padding: 50px 28px 30px; }
+  .sum dt { font-size: 66px; }
+  .sum dd { font-size: 17px; }
+
+  .find-top br { display: none; }
+  .sells { flex-direction: column; gap: 18px; }
+  .note { position: static; width: auto; min-height: 142px; margin-top: 20px; padding: 0 0 0 16px; border-width: 0 0 0 1px; }
+  .key { margin-top: 34px; }
+  .run { grid-template-columns: repeat(20, minmax(0, 1fr)); }
+  .run-text { grid-template-columns: minmax(0, 1fr); row-gap: 16px; }
+  .ask { --slot: 62px; grid-template-columns: minmax(0, 1fr); gap: 16px; scroll-margin-top: 24px; }
+  .ask .btn { margin-top: 10px; }
+  .done { padding: 20px 26px 22px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
 </style>
 </head>
 <body>
 
-<header>
-<div class="wrap">
-  <nav class="top">
-    <a class="brand" href="/" aria-label="outreachOS"><img class="brand-logo" src="outreachos-logo.webp" width="408" height="75" alt="outreachOS" /></a>
-    <span class="links">
-      <a href="https://polzaagency.ru/?utm_source=outreachos.pro&utm_medium=nav&utm_campaign=pod_kluch" target="_blank" rel="noopener">Под ключ</a>
-      <a href="#cases">Кейсы</a>
-      <a href="#pricing">Тарифы</a>
-      <a href="https://app.outreachos.pro/login">Войти</a>
-      <a class="demo" href="https://app.outreachos.pro/demo">Смотреть демо</a>
-      <a class="nav-ico" href="https://t.me/mironova_PolzaAgency" target="_blank" rel="noopener" aria-label="Telegram"><img src="icon-tg.png" alt="Telegram" width="48" height="48" /></a>
-    </span>
-    <div class="lang-switch" data-language-switcher data-i18n-skip role="group" aria-label="Language">
-      <button type="button" data-lang="ru" aria-pressed="true">RU</button>
-      <button type="button" data-lang="en" aria-pressed="false">EN</button>
-      <button type="button" data-lang="es" aria-pressed="false">ES</button>
-    </div>
-  </nav>
-</div>
-</header>
-
 <main>
-  <!-- ===================== HERO ===================== -->
   <section class="hero">
-    <div class="wrap">
-      <div class="hero-grid">
-        <h1 class="rise">
-          <span class="say">Инфраструктура<br />аутрич агентства.<br />Теперь ваша.</span>
-        </h1>
-
-        <p class="hero-sub rise d2">Опыт тысяч кампаний встроен в инструменты, чтобы получалось у каждого.</p>
-
-        <div class="hero-actions rise d3">
-          <div class="cta-row">
-            <a class="btn" href="https://app.outreachos.pro/demo">Смотреть демо</a>
-            <a class="btn js-contact-open" href="https://polzaagency.ru/" target="_blank" rel="noopener">Обсудить задачу</a>
-            <a class="link-cta" href="https://app.outreachos.pro/signup">Создать аккаунт</a>
-          </div>
-          <span class="micro">Демо открывается без регистрации.</span>
+    <i class="stitch" aria-hidden="true"></i>
+    <a class="login" href="https://app.outreachos.pro/login">Войти</a>
+    <div class="labels">
+      <span id="tag" class="tag" role="img" aria-label="outreachOS"></span>
+      <div class="hang" id="sum">
+        <svg class="thread" aria-hidden="true"></svg>
+        <div class="cloth dark">
+          <i class="eye"></i>
+          <dl class="sum">
+            <div><dt>10&nbsp;000</dt><dd>отправок на&nbsp;старте</dd></div>
+            <div><dt>+90&nbsp;000</dt><dd>когда расскажешь, как прошла первая кампания</dd></div>
+          </dl>
         </div>
-
-        <div class="hero-iso" aria-hidden="true"><img class="hero-scene" src="hero-d1-1200.webp" srcset="hero-d1-768.webp 768w, hero-d1-1200.webp 1200w, hero-d1-1600.webp 1600w" sizes="(max-width: 1100px) 90vw, 540px" width="1600" height="940" fetchpriority="high" decoding="async" alt="Схема outreachOS: источники контактов → конструктор баз → запуск кампаний → ответы, лиды и встречи" /><canvas class="hero-fx" id="hero-fx"></canvas><div class="hero-labels" id="hero-labels"></div></div>
       </div>
+    </div>
+    <div class="copy">
+      <h1><span>Попади в&nbsp;<b class="keep">бета-тестирование</b> OutreachOS</span> и&nbsp;получи до&nbsp;<b class="nb">100&nbsp;000</b> <b class="keep">бесплатных отправок</b></h1>
+      <p class="lead">Кого из потенциальных клиентов стоит искать прямо сейчас? Дай ссылку на&nbsp;свой сайт&nbsp;— OutreachOS предложит отраслевые гипотезы и&nbsp;подскажет, с&nbsp;чего начать разговор. Выбери гипотезу и&nbsp;запусти кампанию со&nbsp;своих почтовых ящиков.</p>
+      <a class="btn cloth" href="#beta">Подать заявку на тест</a>
+      <p class="by">OutreachOS делает команда <a href="https://polzaagency.ru/?utm_source=outreachos.pro&amp;utm_medium=hero&amp;utm_campaign=beta" target="_blank" rel="noopener">Polza Agency</a>. Мы&nbsp;ведём B2B-аутрич под&nbsp;ключ. В&nbsp;нашем портфолио 450+&nbsp;компаний и&nbsp;90&nbsp;кейсов.</p>
     </div>
   </section>
 
-  <!-- ===================== MODULES (what's really in the client portal) ===================== -->
-  <section class="sec modules" id="modules">
-    <div class="wrap sec-grid">
-      <div class="sec-head">
-        <h2 class="rise">Что внутри.</h2>
-        <p class="sec-lead rise d1">Каждый модуль работает как инструмент, которым вы пользуетесь сами. Менеджер нужен только чтобы настроить пресет.</p>
+  <section class="find">
+    <div class="find-top">
+      <h2>Найди компанию, у&nbsp;которой<br> уже есть повод купить</h2>
+      <div class="sells" role="group" aria-label="Что ты продаёшь">
+        <button type="button" data-set="crm" aria-pressed="true"><i class="led"></i><b>Внедряешь CRM</b><small>Базы работодателей</small></button>
+        <button type="button" data-set="pack" aria-pressed="false"><i class="led"></i><b>Продаёшь упаковку</b><small>Базы из&nbsp;реестров</small></button>
+        <button type="button" data-set="laser" aria-pressed="false"><i class="led"></i><b>Поставляешь станки</b><small>Базы из&nbsp;поисковиков</small></button>
       </div>
-      <dl class="feats rise d1">
-        <div class="feat"><dt>Конструктор баз</dt><dd>Загрузите файл, и система уберёт дубли, найдёт почты по имени и проверит, какие сайты живы.</dd></div>
-        <div class="feat"><dt>Парсеры</dt><dd>Поиск по вакансиям, поисковая выдача и Яндекс.Карты: соберите контакты из открытых источников и выгрузите в кампанию.</dd></div>
-        <div class="feat"><dt>Мастер запуска</dt><dd>От загрузки базы и сопоставления колонок до цепочки писем с A/B, расписания и выбора ящиков. За несколько шагов, без менеджера.</dd></div>
-        <div class="feat"><dt>Ответы и лиды</dt><dd>Все входящие с поиском и AI-оценкой интереса. Отвечайте на месте, помечайте лидов, ведите заметки.</dd></div>
-        <div class="feat"><dt>Бриф</dt><dd>Профиль аудитории и оффера. AI помогает заполнить и предлагает гипотезы для писем.</dd></div>
-        <div class="feat"><dt>Поддержка</dt><dd>Чат с менеджером прямо в интерфейсе, ответы в реальном времени.</dd></div>
-        <div class="feat"><dt>Свои ящики <span class="badge" style="margin-left:0.5rem;vertical-align:middle">скоро</span></dt><dd>Подключите собственные почты по OAuth или SMTP и шлите с них.</dd></div>
-      </dl>
     </div>
+    <div class="wall"><canvas aria-hidden="true"></canvas><p class="note" aria-live="polite"></p></div>
+    <ol class="key">
+      <li><i class="led a"></i><span>Ищет менеджера по&nbsp;продажам</span></li>
+      <li><i class="led b"></i><span>Ищет руководителя отдела</span></li>
+      <li><i class="led c"></i><span>Пишет в&nbsp;вакансии, что предстоит выбрать и&nbsp;внедрить CRM</span></li>
+      <li>Компании вымышлены</li>
+    </ol>
   </section>
 
-  <!-- ===================== BASE CONSTRUCTOR DEMO ===================== -->
-  <section class="sec bc-sec">
-    <div class="wrap">
-      <h2 class="rise">Конструктор баз в действии.</h2>
-      <p class="sec-lead rise d1">Загружаете сырой список, а система гонит его через очистку и AI-скоринг по вашему брифу и возвращает целевую базу с почтами. Без ручной чистки.</p>
-      <div class="bcp" id="bcp-root" aria-label="Конструктор баз: из 8 240 сырых строк остаётся 2 140 целевых компаний">
-
-        <div class="bcp-headline">
-          <span class="bcp-big" id="bcp-big">8 240</span>
-          <span class="bcp-big-cap" id="bcp-big-cap">строк загрузили</span>
-        </div>
-
-        <div class="bcp-barwrap">
-          <div class="bcp-bar" id="bcp-bar">
-            <div class="bcp-seg bcp-keep" style="width:25.97%">
-              <span class="bcp-seg-bar"></span>
-              <span class="bcp-seg-lbl">ваши клиенты</span>
-            </div>
-            <div class="bcp-seg bcp-drop" data-step="2" style="width:12.86%">
-              <span class="bcp-seg-bar"></span>
-              <span class="bcp-seg-lbl">не ваша ЦА</span>
-            </div>
-            <div class="bcp-seg bcp-drop" data-step="1" style="width:35.19%">
-              <span class="bcp-seg-bar"></span>
-              <span class="bcp-seg-lbl">без почты</span>
-            </div>
-            <div class="bcp-seg bcp-drop" data-step="0" style="width:25.97%">
-              <span class="bcp-seg-bar"></span>
-              <span class="bcp-seg-lbl">дубли и пустые</span>
-            </div>
-            <div class="bcp-seg bcp-ghost" id="bcp-ghost" style="width:0%">
-              <span class="bcp-seg-bar"></span>
-              <span class="bcp-seg-lbl">6 100 отсеяно</span>
-            </div>
-          </div>
-        </div>
-
-        <ol class="bcp-steps" id="bcp-steps">
-          <li class="bcp-step" data-i="0">Убираем пустые строки и дубли</li>
-          <li class="bcp-step" data-i="1">Приводим названия компаний в порядок</li>
-          <li class="bcp-step" data-i="2">Ищем почты на сайтах компаний</li>
-          <li class="bcp-step" data-i="3">Убираем нерабочие почты и недоступные сайты</li>
-          <li class="bcp-step" data-i="4">Оцениваем каждую по вашему брифу <span class="bcp-ai">AI</span></li>
-          <li class="bcp-step" data-i="5">Добавляем краткое описание компании</li>
-          <li class="bcp-step" data-i="6">Пишем первую строку письма под каждую <span class="bcp-ai">AI</span></li>
-        </ol>
-
-        <div class="bcp-result" id="bcp-result">
-          <p class="bcp-result-cap">Осталась только ваша целевая аудитория: у каждой компании рабочая почта, краткое описание и готовая первая строка письма.</p>
-          <div class="bcp-chips">
-            <span class="bcp-chip">с рабочей почтой</span>
-            <span class="bcp-chip">с описанием</span>
-            <span class="bcp-chip">первая строка письма</span>
-            <span class="bcp-chip">точно ваша ЦА</span>
-          </div>
-        </div>
-
-      </div>
+  <section class="beta">
+    <h2>Какую кампанию хочешь запустить первой?</h2>
+    <div class="run" aria-hidden="true"></div>
+    <div class="run-text">
+      <p><b>10&nbsp;000</b> на&nbsp;старте</p>
+      <p><b>Ещё 90&nbsp;000</b> когда запустишь одну кампанию и&nbsp;расскажешь команде Polza, что сработало и&nbsp;где возникли сложности. Общий лимит действует год на&nbsp;команду и&nbsp;включает повторные письма.</p>
     </div>
-  </section>
-
-  <!-- ===================== CASES ===================== -->
-  <section class="sec cases" id="cases">
-    <div class="wrap">
-      <h2 class="rise">Кейсы.</h2>
-      <p class="sec-lead rise d1">Результаты наших outreach-кампаний на разных нишах. Клиентов не называем, метрики настоящие.</p>
-      <div class="kstats rise d1">
-        <div class="kstat"><div class="kstat-n">1,9 млн</div><div class="kstat-l">писем за весну 2026</div></div>
-        <div class="kstat"><div class="kstat-n">24&#8239;000+</div><div class="kstat-l">ответов от компаний</div></div>
-        <div class="kstat"><div class="kstat-n">30+</div><div class="kstat-l">кейсов по нишам</div></div>
-      </div>
-      <div class="kfeat rise d1">
-        <div class="kase"><div class="kase-niche">Сервис для HoReCa</div><div class="kase-top"><span class="kase-n">181</span><span class="kase-u">лид</span></div><div class="kase-meta">из 13 662 контактов, ответили 8,5%</div></div>
-        <div class="kase"><div class="kase-niche">SaaS для бьюти-индустрии</div><div class="kase-top"><span class="kase-n">75</span><span class="kase-u">лидов</span></div><div class="kase-meta">из 5 939 контактов, ответили 8%</div></div>
-        <div class="kase"><div class="kase-niche">Кадровое агентство</div><div class="kase-top"><span class="kase-n">71</span><span class="kase-u">лид</span></div><div class="kase-meta">из 5 696 контактов, ответили 4,3%</div></div>
-      </div>
-      <p class="kindex-cap rise">Остальные 15 ниш, по доле ответов</p>
-      <div class="kindex rise">
-        <div class="krow"><span class="kr-niche">Финтех-сервис</span><span class="kr-n">17</span><span class="kr-meta">76% открытий, ответили 15,7%</span></div>
-        <div class="krow"><span class="kr-niche">Производство, 3D-печать</span><span class="kr-n">26</span><span class="kr-meta">из 2 733 контактов, ответили 15,1%</span></div>
-        <div class="krow"><span class="kr-niche">HR-платформа</span><span class="kr-n">21</span><span class="kr-meta">21 кампания, ответили 14,8%</span></div>
-        <div class="krow"><span class="kr-niche">Металлоконструкции</span><span class="kr-n">24</span><span class="kr-meta">81% открытий, ответили 13,6%</span></div>
-        <div class="krow"><span class="kr-niche">MedTech-стартап</span><span class="kr-n">39</span><span class="kr-meta">из 5 912 контактов, ответили 11%</span></div>
-        <div class="krow"><span class="kr-niche">Авто-сервисная платформа</span><span class="kr-n">28</span><span class="kr-meta">из 11 535 контактов, ответили 9,6%</span></div>
-        <div class="krow"><span class="kr-niche">EdTech-платформа</span><span class="kr-n">17</span><span class="kr-meta">80% открытий, ответили 9,2%</span></div>
-        <div class="krow"><span class="kr-niche">Оптовая торговля, B2B</span><span class="kr-n">40</span><span class="kr-meta">из 2 770 контактов, ответили 9,1%</span></div>
-        <div class="krow"><span class="kr-niche">Digital-агентство</span><span class="kr-n">8</span><span class="kr-meta">из 2 009 IT-директоров, ответили 8,9%</span></div>
-        <div class="krow"><span class="kr-niche">SaaS-продукт</span><span class="kr-n">17</span><span class="kr-meta">из 5 290 контактов, ответили 7,7%</span></div>
-        <div class="krow"><span class="kr-niche">Опт, освещение</span><span class="kr-n">41</span><span class="kr-meta">из 5 536 контактов, ответили 6,1%</span></div>
-        <div class="krow"><span class="kr-niche">Сервисный холдинг</span><span class="kr-n">54</span><span class="kr-meta">из 16 000 контактов, ответили 5,6%</span></div>
-        <div class="krow"><span class="kr-niche">IT-рекрутинг</span><span class="kr-n">21</span><span class="kr-meta">из 6 811 контактов, ответили 4,8%</span></div>
-        <div class="krow"><span class="kr-niche">Промышленность и логистика</span><span class="kr-n">10</span><span class="kr-meta">из 15 548 контактов, ответили 4,2%</span></div>
-        <div class="krow"><span class="kr-niche">Промышленное предприятие</span><span class="kr-n">26</span><span class="kr-meta">из 2 416 контактов, ответили 3%</span></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== PRICING ===================== -->
-  <section class="sec pricing" id="pricing">
-    <div class="wrap">
-      <h2 class="rise">Тарифы.</h2>
-      <p class="sec-lead rise d1">Инфраструктура, прогрев, запуск и сопровождение уже в тарифе. Чем дольше период, тем дешевле месяц и плотнее сопровождение.</p>
-      <div class="tperiods rise d1" id="tperiods">
-        <button class="tperiod" type="button" data-period="1">1 месяц</button>
-        <button class="tperiod is-active" type="button" data-period="3">3 месяца</button>
-        <button class="tperiod" type="button" data-period="6">6 месяцев</button>
-        <button class="tperiod" type="button" data-period="12">12 месяцев</button>
-      </div>
-      <div class="tiers rise d1">
-        <div class="tier" data-tier="launch">
-          <div class="tname">Запуск</div>
-          <div class="price"><span class="tprice" data-price>38&#8239;000</span> <small>₽ / мес</small></div>
-          <div class="tsub"><span data-total>114&#8239;000 ₽</span> за <span data-period-label>3 мес</span><span class="tdisc" data-disc>&#8722;5%</span></div>
-          <p class="pitch">Запустить outbound и выйти на первые встречи.</p>
-          <ul class="tfeat" data-feat></ul>
-          <div class="incl">Включено: 10&#8239;000 контактов, 50&#8239;000 писем в месяц, 3 домена, 13 почт.</div>
-        </div>
-        <div class="tier feat" data-tier="flow">
-          <div class="tname">Поток <span class="badge">чаще берут</span></div>
-          <div class="price"><span class="tprice" data-price>61&#8239;750</span> <small>₽ / мес</small></div>
-          <div class="tsub"><span data-total>185&#8239;250 ₽</span> за <span data-period-label>3 мес</span><span class="tdisc" data-disc>&#8722;5%</span></div>
-          <p class="pitch">Больше объёма и плотное сопровождение для предсказуемого потока встреч.</p>
-          <ul class="tfeat" data-feat></ul>
-          <div class="incl">Включено: 20&#8239;000 контактов, 100&#8239;000 писем в месяц, 6 доменов, 25 почт.</div>
-        </div>
-        <div class="tier">
-          <div class="tname">Масштаб</div>
-          <div class="price price-text">Индивидуально</div>
-          <div class="tsub">под объём и задачи</div>
-          <p class="pitch">Для команд с большими объёмами и своих аутрич-отделов.</p>
-          <ul><li>объём под задачу</li><li>выделенный менеджер</li><li>стратегия масштабирования outbound</li><li>перенос инфраструктуры</li><li>резерв доменов и почт</li></ul>
-          <a class="tier-cta js-contact-open" href="https://polzaagency.ru/" target="_blank" rel="noopener">Обсудить задачу</a>
-          <div class="incl">Мощность подбираем под ваш объём отправки.</div>
-        </div>
-      </div>
-      <div class="ttrial rise d1" id="trialnote" style="display:none">
-        <span class="ttrial-tag">Пробный месяц</span>
-        <p class="ttrial-note">Базовая месячная ставка, без скидки и обязательств: посмотреть outreachOS и процесс изнутри. Прогрев почт и первые ответы раскрываются за 3+ месяца, поэтому это «попробовать», а не на результат.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== FINAL CTA ===================== -->
-  <section class="sec cta-final">
-    <div class="wrap">
-      <h2 class="rise">Зайдите в демо.<br />Решите внутри.</h2>
-      <p class="sec-lead rise d1">Демо-аккаунт без регистрации: кампании, ответы и тарификация на демо-данных — видно, как всё устроено внутри. Подписку активируете, когда подключите свои данные и увидите результат.</p>
-      <div class="cta-row rise d1">
-        <a class="btn" href="https://app.outreachos.pro/demo">Смотреть демо</a>
-        <a class="link-cta js-contact-open" href="https://polzaagency.ru/" target="_blank" rel="noopener">Обсудить задачу</a>
-      </div>
-    </div>
+    <form class="ask" id="beta" action="https://app.outreachos.pro/api/demo-lead" method="post" novalidate>
+      <input type="hidden" name="source" value="beta">
+      <input type="hidden" name="lang" value="ru">
+      <label class="cell"><span>Твой Telegram</span><input class="ym-disable-keys" name="telegram" type="text" maxlength="100" placeholder="@username" autocomplete="off" autocapitalize="none" spellcheck="false" required></label>
+      <label class="cell"><span>Почта для входа</span><input class="ym-disable-keys" name="email" type="email" maxlength="320" placeholder="name@company.ru" autocomplete="email" required></label>
+      <label class="cell"><span>Сайт или пара слов о&nbsp;продукте</span><input class="ym-disable-keys" name="website" type="text" maxlength="600" placeholder="company.ru" autocomplete="off" required></label>
+      <button class="btn cloth" type="submit" id="send"><span>Подать заявку на&nbsp;тест</span><span>Отправляем</span></button>
+      <p class="done cloth" id="done" tabindex="-1"><b>Заявка у&nbsp;нас</b> <span>Приглашение пришлём в&nbsp;Telegram <b id="who"></b></span></p>
+      <p class="err" id="err" role="alert"></p>
+    </form>
   </section>
 </main>
 
-<!-- Contact modal "Обсудить задачу": full lead → POST /api/demo-lead (source=hero) -->
-<div class="dlg-overlay" id="contactModal" role="dialog" aria-modal="true" aria-labelledby="contactModalTitle">
-  <div class="dlg">
-    <button type="button" class="dlg-close" id="contactModalClose" aria-label="Закрыть">×</button>
-    <h3 id="contactModalTitle">Обсудить задачу</h3>
-    <p class="dlg-sub">Расскажите, что нужно — ответим и поможем подобрать решение. Обычно отвечаем в течение рабочего дня.</p>
-    <form id="contactForm" novalidate>
-      <div class="dlg-field">
-        <label for="dlgName">Имя</label>
-        <input type="text" id="dlgName" name="name" autocomplete="name" required maxlength="200" />
-      </div>
-      <div class="dlg-field">
-        <label for="dlgCompany">Компания <span style="text-transform:none; color:var(--ink-faint)">— по желанию</span></label>
-        <input type="text" id="dlgCompany" name="company" autocomplete="organization" maxlength="200" />
-      </div>
-      <div class="dlg-field">
-        <label for="dlgEmail">Почта</label>
-        <input type="email" id="dlgEmail" name="email" autocomplete="email" required maxlength="320" />
-      </div>
-      <div class="dlg-field">
-        <label for="dlgPhone">Телефон <span style="text-transform:none; color:var(--ink-faint)">— по желанию</span></label>
-        <input type="tel" id="dlgPhone" name="phone" autocomplete="tel" maxlength="50" />
-      </div>
-      <div class="dlg-field">
-        <label for="dlgTelegram">Telegram <span style="text-transform:none; color:var(--ink-faint)">— по желанию</span></label>
-        <input type="text" id="dlgTelegram" name="telegram" autocomplete="off" maxlength="100" placeholder="@username" />
-      </div>
-      <div class="dlg-field">
-        <label for="dlgMessage">Задача <span style="text-transform:none; color:var(--ink-faint)">— по желанию</span></label>
-        <textarea id="dlgMessage" name="message" maxlength="2000" rows="3" placeholder="Коротко опишите, что хотите получить"></textarea>
-      </div>
-      <label class="dlg-consent">
-        <input type="checkbox" id="dlgConsent" required />
-        <span>Я согласен на <a href="https://app.outreachos.pro/consent" target="_blank" rel="noopener">обработку персональных данных</a> и принимаю <a href="https://app.outreachos.pro/privacy" target="_blank" rel="noopener">политику</a>.</span>
-      </label>
-      <p class="dlg-err" id="dlgErr" aria-live="polite"></p>
-      <button type="submit" class="btn" id="dlgSubmit">Отправить</button>
-    </form>
-    <div class="dlg-success" id="dlgSuccess" style="display:none">
-      <h3 style="margin:0 0 0.4rem">Спасибо! Заявка отправлена.</h3>
-      <p style="margin:0">Свяжемся с вами в ближайшее время. Если удобнее — можно сразу <a href="https://app.outreachos.pro/demo" style="color:var(--ink); text-decoration:underline">посмотреть демо</a>.</p>
-    </div>
-  </div>
-</div>
-
-<footer>
-  <div class="wrap foot">
-    <span>© 2026 outreachOS</span>
-    <a href="https://app.outreachos.pro/offer" target="_blank" rel="noopener">Договор оферты</a>
-    <a href="https://app.outreachos.pro/consent" target="_blank" rel="noopener">Согласие на обработку персональных данных</a>
-    <a href="https://app.outreachos.pro/privacy" target="_blank" rel="noopener">Политика конфиденциальности</a>
-  </div>
-</footer>
+<footer>©&nbsp;2026 OutreachOS</footer>
 
 <script>
 (function () {
-  // Base-constructor demo: «тающая полоса» + step list. One strip = the whole
-  // loaded base (8 240). As the real pipeline steps light up one by one, the
-  // removal steps drop a labelled junk chunk (дубли / без почты / не ЦА) and the
-  // live count falls 8 240 -> 2 140; the enrichment steps (имена / почты /
-  // описания / письмо) just advance. What stays becomes the accent «ваши
-  // клиенты» segment, the faint «6 100 отсеяно» ghost fills the gap, result shows.
-  var root = document.getElementById('bcp-root');
-  if (!root || root.dataset.bcpInit) return;
-  root.dataset.bcpInit = '1';
+  'use strict';
 
-  var big = document.getElementById('bcp-big');
-  var bigCap = document.getElementById('bcp-big-cap');
-  var bar = document.getElementById('bcp-bar');
-  var stepEls = Array.prototype.slice.call(document.querySelectorAll('#bcp-steps .bcp-step'));
-  var result = document.getElementById('bcp-result');
-  if (!big || !bar || !stepEls.length || !result) return;
+  const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const root = document.documentElement;
+  const $ = (selector, el) => (el || document).querySelector(selector);
+  const $$ = (selector, el) => Array.from((el || document).querySelectorAll(selector));
+  const clamp = (v, min, max) => Math.max(min, Math.min(max, v));
 
-  // bar chunks fall away in removal order (data-step 0 = far-right, removed first)
-  var drops = Array.prototype.slice.call(bar.querySelectorAll('.bcp-seg.bcp-drop'));
-  drops.sort(function (a, b) { return (+a.dataset.step) - (+b.dataset.step); });
+  /* ---------- Ткань: полотняное переплетение, у каждой нити свой оттенок ---------- */
 
-  // every real pipeline step, in order. `to` set => this step also shrinks the
-  // base (a chunk falls off); null => an enrichment step (nothing removed, the
-  // kept rows just gain quality). One STEPS entry per visible .bcp-step line.
-  var STEPS = [
-    { to: 6100 }, // убираем пустые и дубли
-    { to: null }, // приводим названия в порядок
-    { to: null }, // ищем почты на сайтах
-    { to: 3200 }, // убираем нерабочие почты и сайты
-    { to: 2140 }, // оцениваем по брифу (AI), балл < 7 отсеян
-    { to: null }, // добавляем описания
-    { to: null }  // пишем первую строку письма (AI)
-  ];
-  var START = 8240;
-
-  var NNBSP = '\u202F';
-  function fmt(n) {
-    n = Math.round(Math.abs(n));
-    var s = String(n), o = '';
-    for (var i = 0; i < s.length; i++) {
-      if (i > 0 && (s.length - i) % 3 === 0) o += NNBSP;
-      o += s.charAt(i);
+  function weave() {
+    const threads = 90;
+    const p = 4;
+    const size = threads * p;
+    const canvas = document.createElement('canvas');
+    canvas.width = canvas.height = size;
+    const ctx = canvas.getContext('2d');
+    const img = ctx.createImageData(size, size);
+    let s = 7;
+    const rnd = () => { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; };
+    const warp = Array.from({ length: threads }, rnd);
+    const weft = Array.from({ length: threads }, rnd);
+    for (let y = 0; y < size; y++) {
+      for (let x = 0; x < size; x++) {
+        const ix = Math.floor(x / p);
+        const iy = Math.floor(y / p);
+        const fx = (x % p + 0.5) / p - 0.5;
+        const fy = (y % p + 0.5) / p - 0.5;
+        const over = (ix + iy) % 2 === 0;
+        const across = Math.cos((over ? fx : fy) * Math.PI);
+        const along = Math.cos((over ? fy : fx) * Math.PI * 0.9);
+        const tone = ((over ? warp[ix] : weft[iy]) - 0.5) * 0.42;
+        const v = across * 0.62 + along * 0.38 - 0.72 + tone;
+        const o = (y * size + x) * 4;
+        img.data[o] = img.data[o + 1] = img.data[o + 2] = v > 0 ? 255 : 0;
+        img.data[o + 3] = Math.round(Math.min(1, Math.abs(v)) * (v > 0 ? 74 : 60));
+      }
     }
-    return o;
+    ctx.putImageData(img, 0, 0);
+    root.style.setProperty('--weave', `url(${canvas.toDataURL('image/png')})`);
+    root.style.setProperty('--weave-size', `${size / 2}px`);
   }
 
-  function tween(from, to, dur, done) {
-    if (from === to) { big.textContent = fmt(to); if (done) done(); return; }
-    var t0 = (window.performance && performance.now) ? performance.now() : Date.now(), settled = false;
-    function finish() { if (settled) return; settled = true; big.textContent = fmt(to); if (done) done(); }
-    function frame(now) {
-      if (settled) return;
-      var p = (now - t0) / dur;
-      if (p >= 1) { finish(); return; }
-      var e = 1 - Math.pow(1 - p, 3);
-      big.textContent = fmt(from + (to - from) * e);
+  /* ---------- Конверт-бот: рисунок из бирки кабинета (EnvelopeBotTag.tsx) ---------- */
+
+  const STYLES = [
+    { id: 'neon', bg: '#0B0B0E' }, { id: 'halftone', bg: null }, { id: 'pixel', bg: '#D9E8C8' },
+    { id: 'chrome', bg: null }, { id: 'particles', bg: '#0B0B0E' }, { id: 'blueprint', bg: '#0B162C' },
+    { id: 'ascii', bg: null }, { id: 'dotmatrix', bg: '#0B0B0E' }, { id: 'glitch', bg: null },
+  ];
+  const PHRASES = ['SEND WITH CARE', 'WARM UP FIRST', 'WASH LIST BEFORE USE', 'MADE FOR REPLIES'];
+  const SIZE = 48;
+  const PARTICLES = Array.from({ length: 190 }, (_, i) => {
+    const a = (i * 2.39996) % (Math.PI * 2);
+    const r = Math.sqrt((i + 0.5) / 190);
+    return { bx: Math.cos(a) * r, by: Math.sin(a) * r, phase: (i * 1.7) % (Math.PI * 2), size: 1 + (i % 3) * 0.45 };
+  });
+
+  function roundRectPath(ctx, x, y, w, h, r) {
+    const rr = Math.min(r, w / 2, h / 2);
+    ctx.moveTo(x + rr, y);
+    ctx.arcTo(x + w, y, x + w, y + h, rr);
+    ctx.arcTo(x + w, y + h, x, y + h, rr);
+    ctx.arcTo(x, y + h, x, y, rr);
+    ctx.arcTo(x, y, x + w, y, rr);
+    ctx.closePath();
+  }
+
+  function traceEnvelope(ctx, cx, cy, R) {
+    const w = R * 1.94;
+    const h = R * 1.54;
+    ctx.beginPath();
+    roundRectPath(ctx, cx - w / 2, cy - h / 2, w, h, R * 0.32);
+  }
+
+  function insideEnvelope(nx, ny) {
+    const ax = Math.abs(nx);
+    const ay = Math.abs(ny);
+    if (ax > 0.97 || ay > 0.77) return false;
+    const dx = Math.max(0, ax - 0.65);
+    const dy = Math.max(0, ay - 0.45);
+    return dx * dx + dy * dy <= 0.32 * 0.32;
+  }
+
+  function drawFace(ctx, cx, cy, R, t, look, fg, crease, outlineOnly, cut) {
+    const lookX = look.x * R * 0.16 + Math.sin(t * 1.4) * R * 0.05;
+    const lookY = look.y * R * 0.12 + Math.cos(t * 1.1) * R * 0.035;
+    const eyeScaleY = (t * 0.52) % 4.4 > 4.22 ? 0.14 : 1;
+    if (!outlineOnly) {
+      ctx.save();
+      if (cut) ctx.globalCompositeOperation = 'destination-out';
+      ctx.strokeStyle = cut ? 'rgba(0,0,0,0.45)' : crease;
+      ctx.lineWidth = Math.max(1.3, R * 0.085);
+      ctx.lineCap = 'round';
+      if (!cut) ctx.globalAlpha = 0.4;
+      ctx.beginPath();
+      ctx.moveTo(cx - R * 0.78, cy + R * 0.56);
+      ctx.lineTo(cx - R * 0.44, cy + R * 0.28);
+      ctx.moveTo(cx + R * 0.78, cy + R * 0.56);
+      ctx.lineTo(cx + R * 0.44, cy + R * 0.28);
+      ctx.stroke();
+      ctx.restore();
+    }
+    ctx.save();
+    if (cut && !outlineOnly) ctx.globalCompositeOperation = 'destination-out';
+    for (const side of [-1, 1]) {
+      ctx.save();
+      ctx.translate(cx + side * R * 0.26 + lookX, cy - R * 0.08 + lookY);
+      ctx.scale(1, eyeScaleY);
+      ctx.beginPath();
+      roundRectPath(ctx, -R * 0.1, -R * 0.22, R * 0.2, R * 0.44, R * 0.1);
+      if (outlineOnly) {
+        ctx.strokeStyle = fg;
+        ctx.lineWidth = Math.max(1.2, R * 0.06);
+        ctx.stroke();
+      } else {
+        ctx.fillStyle = cut ? '#000' : fg;
+        ctx.fill();
+      }
+      ctx.restore();
+    }
+    ctx.restore();
+  }
+
+  function drawBot(ctx, style, t, look) {
+    const W = SIZE;
+    const H = SIZE;
+    const cx = W / 2;
+    const cy = H / 2 + (calm ? 0 : Math.sin(t * 2.1) * 0.9);
+    const R = W * 0.4;
+    ctx.clearRect(0, 0, W, H);
+    if (style.bg) { ctx.fillStyle = style.bg; ctx.fillRect(0, 0, W, H); }
+    const eachCell = (step, fn) => {
+      for (let y = step; y < H - step * 0.5; y += step) {
+        for (let x = step; x < W - step * 0.5; x += step) fn(x, y, (x - cx) / R, (y - cy) / R);
+      }
+    };
+    switch (style.id) {
+      case 'neon':
+        ctx.save();
+        ctx.shadowColor = '#818CF8';
+        ctx.shadowBlur = 5;
+        ctx.strokeStyle = '#FFFFFF';
+        ctx.lineWidth = 1.8;
+        traceEnvelope(ctx, cx, cy, R);
+        ctx.stroke();
+        drawFace(ctx, cx, cy, R, t, look, '#FFFFFF', '#818CF8', true, false);
+        ctx.restore();
+        break;
+      case 'halftone':
+        ctx.fillStyle = '#1d1e21';
+        eachCell(3.8, (x, y, nx, ny) => {
+          if (!insideEnvelope(nx, ny)) return;
+          const light = 0.54 - (nx - look.x * 0.35) * 0.32 - (ny - look.y * 0.35) * 0.32 + Math.sin(t * 2.2 + nx * 2) * 0.09;
+          ctx.beginPath();
+          ctx.arc(x, y, Math.max(0.6, Math.min(3.8 * 0.46, (1 - light) * 3.8 * 0.48)), 0, Math.PI * 2);
+          ctx.fill();
+        });
+        drawFace(ctx, cx, cy, R, t, look, '#000', '#000', false, true);
+        break;
+      case 'pixel': {
+        const cell = 3.9;
+        const phase = Math.floor(t * 2);
+        ctx.save();
+        ctx.beginPath();
+        roundRectPath(ctx, 2, 2, W - 4, H - 4, 6);
+        ctx.fillStyle = '#D9E8C8';
+        ctx.fill();
+        ctx.clip();
+        ctx.fillStyle = '#0D0E10';
+        for (let gy = 0; gy < Math.ceil(H / cell); gy++) {
+          for (let gx = 0; gx < Math.ceil(W / cell); gx++) {
+            const inBody = insideEnvelope((gx * cell + cell / 2 - cx) / (R * 1.04), (gy * cell + cell / 2 - cy) / (R * 1.04));
+            const hash = (gx * 7 + gy * 13 + phase) % 5 === 0;
+            if ((inBody && !hash) || (!inBody && (gx + gy) % 4 === 0 && (gx * 3 + gy) % 3 === 0)) ctx.fillRect(gx * cell, gy * cell, cell, cell);
+          }
+        }
+        drawFace(ctx, cx, cy, R, t, look, '#D9E8C8', '#D9E8C8', false, false);
+        ctx.restore();
+        break;
+      }
+      case 'chrome': {
+        ctx.save();
+        traceEnvelope(ctx, cx, cy, R);
+        const angle = t * 1.1 + look.x;
+        const grad = ctx.createLinearGradient(cx - R, cy - R, cx + Math.cos(angle) * R, cy + Math.sin(angle) * R);
+        [[0, '#18181B'], [0.28, '#E4E4E7'], [0.48, '#27272A'], [0.72, '#FAFAFA'], [1, '#09090B']].forEach(([at, c]) => grad.addColorStop(at, c));
+        ctx.fillStyle = grad;
+        ctx.fill();
+        ctx.clip();
+        drawFace(ctx, cx, cy, R, t, look, '#09090B', '#FFFFFF', false, false);
+        ctx.restore();
+        break;
+      }
+      case 'particles':
+        ctx.fillStyle = '#F4F4F5';
+        for (const p of PARTICLES) {
+          const nx = p.bx + Math.cos(t * 2 + p.phase) * 0.055;
+          const ny = p.by + Math.sin(t * 2.2 + p.phase) * 0.055;
+          if (!insideEnvelope(nx, ny)) continue;
+          ctx.beginPath();
+          ctx.arc(cx + nx * R, cy + ny * R, p.size * 0.68, 0, Math.PI * 2);
+          ctx.fill();
+        }
+        drawFace(ctx, cx, cy, R, t, look, '#0B0B0E', '#0B0B0E', false, false);
+        break;
+      case 'blueprint':
+        ctx.strokeStyle = 'rgba(147, 197, 253, 0.2)';
+        ctx.lineWidth = 0.7;
+        for (let i = 0; i < W; i += 6.5) {
+          ctx.beginPath(); ctx.moveTo(i, 0); ctx.lineTo(i, H); ctx.stroke();
+          ctx.beginPath(); ctx.moveTo(0, i); ctx.lineTo(W, i); ctx.stroke();
+        }
+        ctx.strokeStyle = '#93C5FD';
+        ctx.lineWidth = 1.5;
+        traceEnvelope(ctx, cx, cy, R);
+        ctx.stroke();
+        drawFace(ctx, cx, cy, R, t, look, '#DBEAFE', '#93C5FD', true, false);
+        break;
+      case 'ascii': {
+        const chars = '.:+=*#%@';
+        ctx.font = 'bold 4.8px monospace';
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillStyle = '#1d1e21';
+        for (let y = 4.6; y < H - 2.3; y += 4.6) {
+          for (let x = 3.8; x < W - 1.9; x += 3.8) {
+            const nx = (x - cx) / R;
+            const ny = (y - cy) / R;
+            if (!insideEnvelope(nx, ny)) continue;
+            const v = Math.floor(((Math.sin(nx * 3 + t * 2) * 0.5 + 0.5) * 0.5 + (1 - Math.hypot(nx, ny)) * 0.5) * (chars.length - 1));
+            ctx.fillText(chars[clamp(v, 0, chars.length - 1)], x, y);
+          }
+        }
+        drawFace(ctx, cx, cy, R, t, look, '#000', '#000', false, true);
+        break;
+      }
+      case 'dotmatrix':
+        eachCell(3.8, (x, y, nx, ny) => {
+          const pulse = 0.68 + 0.32 * Math.sin(t * 3 - nx * 2 - ny * 2);
+          ctx.fillStyle = insideEnvelope(nx, ny) ? `rgba(255,255,255,${pulse})` : 'rgba(255,255,255,0.09)';
+          ctx.fillRect(x - 1.05, y - 1.05, 2.1, 2.1);
+        });
+        drawFace(ctx, cx, cy, R, t, look, '#0B0B0E', '#0B0B0E', false, false);
+        break;
+      case 'glitch': {
+        const burst = calm ? 0.15 : Math.sin(t * 5) > 0.48 ? 1 : 0.2;
+        for (let y = 0; y < H; y += 4.2) {
+          ctx.save();
+          ctx.beginPath();
+          ctx.rect(0, y, W, 4.2);
+          ctx.clip();
+          ctx.translate(Math.sin(y * 0.7 + t * 18) * 2.6 * burst, 0);
+          traceEnvelope(ctx, cx, cy, R);
+          ctx.fillStyle = '#1d1e21';
+          ctx.fill();
+          drawFace(ctx, cx, cy, R, t, look, '#000', '#000', false, true);
+          ctx.restore();
+        }
+        break;
+      }
+    }
+  }
+
+  /** Живой бот на холсте. Глаза смотрят на курсор. Вне экрана не рисуется. */
+  const bots = [];
+  function mountBot(canvas, first) {
+    const ctx = canvas.getContext('2d');
+    const bot = { index: Math.max(0, STYLES.findIndex((s) => s.id === first)), seen: false, look: { x: 0, y: 0 } };
+    const fit = () => {
+      canvas.width = canvas.height = Math.max(1, Math.round((canvas.clientWidth || SIZE) * Math.min(window.devicePixelRatio || 1, 2)));
+      bot.draw(performance.now());
+    };
+    bot.next = () => { bot.index = (bot.index + 1) % STYLES.length; };
+    bot.draw = (ts) => {
+      // Масштаб ставим каждый раз: после сброса видеокарты (сон ноутбука) холст его забывает.
+      ctx.setTransform(canvas.width / SIZE, 0, 0, canvas.height / SIZE, 0, 0);
+      drawBot(ctx, STYLES[bot.index], ts * 0.001, bot.look);
+    };
+    bot.step = (ts) => {
+      const box = canvas.getBoundingClientRect();
+      const ax = pointer ? clamp((pointer.x - box.left - box.width / 2) / (window.innerWidth * 0.4), -1, 1) : 0;
+      const ay = pointer ? clamp((pointer.y - box.top - box.height / 2) / (window.innerHeight * 0.4), -1, 1) : 0;
+      bot.look.x += (ax - bot.look.x) * 0.22;
+      bot.look.y += (ay - bot.look.y) * 0.22;
+      bot.draw(ts);
+    };
+    fit();
+    new ResizeObserver(fit).observe(canvas);
+    new IntersectionObserver((entries) => { bot.seen = entries[entries.length - 1].isIntersecting; }).observe(canvas);
+    bots.push(bot);
+    return bot;
+  }
+
+  let pointer = null;
+  window.addEventListener('pointermove', (event) => { pointer = { x: event.clientX, y: event.clientY }; }, { passive: true });
+  let last = 0;
+  requestAnimationFrame(function tick(ts) {
+    if (ts - last >= 33) {
+      last = ts;
+      bots.forEach((bot) => { if (bot.seen) bot.step(ts); });
+    }
+    requestAnimationFrame(tick);
+  });
+
+  const ICON = (d) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
+  const CARE = [
+    '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/>',
+    '<path d="M12 3c2 3.5 5 5.5 5 10a5 5 0 1 1-10 0c0-2.5 1.3-4.7 2.5-6.2.2 1.8 1.2 2.7 2.5 2.7 0-2.4-.5-4.3 0-6.5z"/>',
+    '<path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6l7-3z"/><path d="M4 4l16 16"/><path d="M20 4L4 20"/>',
+    '<path d="M21 3L10 14"/><path d="M21 3l-6.5 18-3.5-7-7-3.5L21 3z"/>',
+  ].map(ICON).join('');
+  const FRAY = [8, 16, 25, 36, 48, 60, 73, 86, 98, 112, 126, 139, 152, 166, 179, 191]
+    .map((x, i) => `<line x1="${x}" y1="0" x2="${x + (i % 2 ? 1 : -1)}" y2="${i % 3 ? 5 : 4}"/>`).join('');
+
+  /** Бирка кабинета. Щелчок меняет вид бота и строку внизу. */
+  function mountTag(el) {
+    el.innerHTML = `
+      <span class="back"></span>
+      <span class="face cloth">
+        <span class="patch"><canvas aria-hidden="true"></canvas></span>
+        <span class="name">outreachOS</span>
+        <span class="rule"></span>
+        <span class="care" aria-hidden="true">${CARE}</span>
+        <span class="rule"></span>
+        <span class="phrase" aria-hidden="true">${PHRASES[0]}</span>
+      </span>
+      <svg class="fray" viewBox="0 0 200 6" preserveAspectRatio="none" aria-hidden="true"><g stroke="#d8d6ce" stroke-width="1">${FRAY}</g></svg>`;
+    const bot = mountBot($('canvas', el), 'neon');
+    let n = 0;
+    el.addEventListener('click', () => { n += 1; bot.next(); $('.phrase', el).textContent = PHRASES[n % PHRASES.length]; });
+  }
+
+  /* ---------- Ярлык на нитке: маятник, его толкают курсор и прокрутка ---------- */
+
+  function pendulum(el, rest, k) {
+    const DAMP = 1.9;
+    const MAX = 13;
+    let a = rest;
+    let v = 0;
+    let running = false;
+    let before = 0;
+    const turn = () => { el.style.transform = `rotate(${a.toFixed(3)}deg)`; };
+    turn();
+    if (calm) return () => {};
+    function frame(ts) {
+      const dt = clamp((ts - before) / 1000, 0.001, 0.032);
+      before = ts;
+      v += (-k * (a - rest) - DAMP * v) * dt;
+      a = clamp(a + v * dt, rest - MAX, rest + MAX);
+      turn();
+      if (Math.abs(v) < 0.04 && Math.abs(a - rest) < 0.04) { running = false; return; }
       requestAnimationFrame(frame);
     }
-    requestAnimationFrame(frame);
-    setTimeout(finish, dur + 260); // pin if rAF is throttled (background tab)
-  }
-
-  function settle() {
-    bigCap.textContent = 'целевых компаний';
-    big.classList.add('bcp-big-final');
-    bar.classList.add('bcp-done');
-    var ghost = document.getElementById('bcp-ghost');
-    if (ghost) ghost.style.width = '74.02%'; // the removed share, kept visible as faint residue
-    result.classList.add('bcp-in');
-  }
-
-  function play() {
-    big.textContent = fmt(START);
-    var i = 0, dropIdx = 0;
-    function step() {
-      if (i >= STEPS.length) {
-        if (stepEls[i - 1]) stepEls[i - 1].classList.add('bcp-step-done');
-        setTimeout(settle, 320);
-        return;
-      }
-      var s = STEPS[i], el = stepEls[i];
-      if (i > 0 && stepEls[i - 1]) {
-        stepEls[i - 1].classList.remove('bcp-step-active');
-        stepEls[i - 1].classList.add('bcp-step-done');
-      }
-      if (el) el.classList.add('bcp-step-active');
-
-      function advance() { i++; setTimeout(step, 320); }
-
-      if (s.to !== null) {
-        if (dropIdx === 0) bigCap.textContent = 'строк осталось';
-        var d = drops[dropIdx++];
-        if (d) d.classList.add('bcp-gone');
-        var from = parseInt(big.textContent.replace(/\D/g, ''), 10);
-        tween(from, s.to, 720, advance);
-      } else {
-        setTimeout(advance, 560); // enrichment step: brief, no count change
-      }
+    function push(force) {
+      v += force;
+      if (running) return;
+      running = true;
+      before = performance.now();
+      requestAnimationFrame(frame);
     }
-    setTimeout(step, 460);
+    el.addEventListener('pointermove', (event) => {
+      if (event.pointerType !== 'touch') push(clamp(event.movementX * -0.55, -9, 9));
+    }, { passive: true });
+    let y = window.scrollY;
+    window.addEventListener('scroll', () => {
+      const d = window.scrollY - y;
+      y = window.scrollY;
+      push(clamp(d * 0.05, -5, 5) * (rest < 0 ? -1 : 1));
+    }, { passive: true });
+    return push;
   }
 
-  // trigger once when in view (IO primary + scroll/resize fallback for flaky engines)
-  var started = false, io = null;
-  function inView() {
-    var r = root.getBoundingClientRect();
-    var vh = window.innerHeight || document.documentElement.clientHeight;
-    return r.top < vh * 0.82 && r.bottom > 0;
-  }
-  function onScroll() { if (inView()) start(); }
-  function start() {
-    if (started) return;
-    started = true;
-    if (io) io.disconnect();
-    window.removeEventListener('scroll', onScroll);
-    window.removeEventListener('resize', onScroll);
-    play();
-  }
-  if ('IntersectionObserver' in window) {
-    io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (en) { if (en.isIntersecting) start(); });
-    }, { threshold: 0.28 });
-    io.observe(root);
-  }
-  window.addEventListener('scroll', onScroll, { passive: true });
-  window.addEventListener('resize', onScroll, { passive: true });
-  onScroll();
-})();
-
-(function () {
-  // Pricing: a period switcher (3 / 6 / 12 мес) drives the per-month price,
-  // the period total, the discount badge and the perks for the two real tariffs.
-  var sw = document.getElementById('tperiods');
-  if (!sw) return;
-  var N = ' '; // narrow no-break space, matches the static markup
-  var ORDER = ['3', '6', '12'];
-  var PRICE = {
-    launch: { '1': { per: 40000, total: 40000, disc: null }, '3': { per: 38000, total: 114000, disc: '\u22125%' }, '6': { per: 36000, total: 216000, disc: '\u221210%' }, '12': { per: 32000, total: 384000, disc: '\u221220%' } },
-    flow:   { '1': { per: 65000, total: 65000, disc: null }, '3': { per: 61750, total: 185250, disc: '\u22125%' }, '6': { per: 58500, total: 351000, disc: '\u221210%' }, '12': { per: 52000, total: 624000, disc: '\u221220%' } }
-  };
-  // perks ADDED at each period (cumulative: a period includes everything above it too)
-  var PERKS = {
-    launch: {
-      '3':  ['быстрый запуск', 'базовая настройка инфраструктуры', 'прогрев почт', 'аудит вашего аутрича'],
-      '6':  ['+1 домен в подарок', 'ежемесячный аудит', 'помощь с офферами в поддержке'],
-      '12': ['приоритетная поддержка', 'стратегия масштабирования', 'бесплатный перенос инфраструктуры', 'резерв почт и доменов']
-    },
-    flow: {
-      '3':  ['запуск и настройка системы', 'прогрев инфраструктуры', 'настройка первых цепочек', 'аудит outbound-процессов'],
-      '6':  ['+2 домена бесплатно', 'рекомендации по цепочкам', 'ежемесячный аудит доставляемости', 'помощь с сегментацией баз'],
-      '12': ['выделенный менеджер', 'приоритет в поддержке', 'стратегия масштабирования', 'резерв инфраструктуры', 'консультация по аутрич-отделу']
-    }
-  };
-
-  var reduced = false;
-  try { reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (err) {}
-
-  function fmt(n) {
-    n = Math.round(Math.abs(n));
-    var str = String(n), o = '';
-    for (var i = 0; i < str.length; i++) { if (i > 0 && (str.length - i) % 3 === 0) o += N; o += str.charAt(i); }
-    return o;
-  }
-  function tweenNum(el, to, suffix) {
-    suffix = suffix || '';
-    var from = parseInt((el.textContent || '').replace(/\D/g, ''), 10);
-    if (isNaN(from) || from === to || reduced) { el.textContent = fmt(to) + suffix; return; }
-    var t0 = null, dur = 420, done = false;
-    function fin() { if (done) return; done = true; el.textContent = fmt(to) + suffix; }
-    function step(t) { if (done) return; if (!t0) t0 = t; var p = Math.min((t - t0) / dur, 1); if (p >= 1) { fin(); return; } var e = 1 - Math.pow(1 - p, 3); el.textContent = fmt(from + (to - from) * e) + suffix; requestAnimationFrame(step); }
-    requestAnimationFrame(step);
-    setTimeout(fin, dur + 220);
-  }
-  function perksHtml(key, period) {
-    if (period === '1') {
-      return PERKS[key]['3'].map(function (f) { return '<li>' + f + '</li>'; }).join('');
-    }
-    var cut = ORDER.indexOf(period), html = '';
-    for (var i = 0; i <= cut; i++) {
-      var pk = ORDER[i], inherited = i < cut;
-      html += PERKS[key][pk].map(function (f) { return '<li' + (inherited ? ' class="inherited"' : '') + '>' + f + '</li>'; }).join('');
-    }
-    return html;
-  }
-  function render(period) {
-    var trial = document.getElementById('trialnote');
-    if (trial) trial.style.display = (period === '1') ? '' : 'none';
-    ['launch', 'flow'].forEach(function (key) {
-      var card = document.querySelector('.tier[data-tier="' + key + '"]');
-      if (!card) return;
-      var d = PRICE[key][period];
-      tweenNum(card.querySelector('[data-price]'), d.per, '');
-      tweenNum(card.querySelector('[data-total]'), d.total, ' ₽');
-      card.querySelector('[data-period-label]').textContent = period + ' мес';
-      var disc = card.querySelector('[data-disc]');
-      if (d.disc) { disc.textContent = d.disc; disc.style.display = ''; }
-      else { disc.textContent = ''; disc.style.display = 'none'; }
-      card.querySelector('[data-feat]').innerHTML = perksHtml(key, period);
-    });
-  }
-  sw.addEventListener('click', function (ev) {
-    var b = ev.target.closest('.tperiod');
-    if (!b) return;
-    var all = sw.querySelectorAll('.tperiod');
-    for (var i = 0; i < all.length; i++) all[i].classList.remove('is-active');
-    b.classList.add('is-active');
-    render(b.getAttribute('data-period'));
-  });
-  var active = sw.querySelector('.tperiod.is-active') || sw.querySelector('.tperiod');
-  render(active.getAttribute('data-period'));
-})();
-
-// ===================== HERO ISOMETRIC SCENE =====================
-(function () {
-  var svg = document.getElementById('hero-iso-svg');
-  if (!svg) return;
-  var NS = 'http://www.w3.org/2000/svg';
-  function el(n, a) { var e = document.createElementNS(NS, n); for (var k in a) e.setAttribute(k, a[k]); return e; }
-  var u = 15;
-  var minX = 1e9, minY = 1e9, maxX = -1e9, maxY = -1e9;
-  function pt(a, b, y) {
-    var x = (a - b) * 2 * u, sy = (a + b) * u - y * 2 * u;
-    if (x < minX) minX = x; if (x > maxX) maxX = x; if (sy < minY) minY = sy; if (sy > maxY) maxY = sy;
-    return [x, sy];
-  }
-  function ps(arr) { return arr.map(function (q) { return q[0].toFixed(1) + ',' + q[1].toFixed(1); }).join(' '); }
-  function poly(arr, cls) { return el('polygon', { points: ps(arr), 'class': cls }); }
-  function avg(p) { var x = 0, y = 0; p.forEach(function (q) { x += q[0]; y += q[1]; }); return [x / p.length, y / p.length]; }
-
-  // bloom filter: blurred copy behind the sharp source = glowing edges (the "forge" look)
-  var defs = el('defs', {});
-  var fl = el('filter', { id: 'iso-glo', x: '-70%', y: '-70%', width: '240%', height: '240%' });
-  fl.appendChild(el('feGaussianBlur', { in: 'SourceGraphic', stdDeviation: '3.4', result: 'b' }));
-  var fm = el('feMerge', {});
-  fm.appendChild(el('feMergeNode', { in: 'b' })); fm.appendChild(el('feMergeNode', { in: 'b' })); fm.appendChild(el('feMergeNode', { in: 'SourceGraphic' }));
-  fl.appendChild(fm); defs.appendChild(fl); svg.appendChild(defs);
-
-  var gBox = el('g', {}), gAmber = el('g', { filter: 'url(#iso-glo)' }), gCable = el('g', {}), gLabel = el('g', {}), gFlow = el('g', { filter: 'url(#iso-glo)' });
-
-  function box(a, b, da, db, ht, y0, topCls, sideCls, grp) {
-    var g = grp || gBox;
-    var B = pt(a + da, b, y0), C = pt(a + da, b + db, y0), D = pt(a, b + db, y0);
-    var A2 = pt(a, b, y0 + ht), B2 = pt(a + da, b, y0 + ht), C2 = pt(a + da, b + db, y0 + ht), D2 = pt(a, b + db, y0 + ht);
-    g.appendChild(poly([B2, C2, C, B], sideCls)); // right (down-right)
-    g.appendChild(poly([D2, C2, C, D], sideCls)); // left (down-left)
-    var topEl = poly([A2, B2, C2, D2], topCls); g.appendChild(topEl); // top
-    return { right: avg([B2, C2, C, B]), left: avg([D2, C2, C, D]), top: pt(a + da / 2, b + db / 2, y0 + ht), botFront: pt(a + da / 2, b + db, y0), D2: D2, topEl: topEl };
-  }
-  function label(p, txt, cls, dy) { var t = el('text', { x: p[0].toFixed(1), y: (p[1] + (dy || 0)).toFixed(1), 'text-anchor': 'middle', 'class': 'iso-label ' + (cls || '') }); t.textContent = txt; gLabel.appendChild(t); }
-  function label2(p, l1, l2, cls, dy) {
-    var t = el('text', { x: p[0].toFixed(1), y: (p[1] + (dy || 0)).toFixed(1), 'text-anchor': 'middle', 'class': 'iso-label ' + (cls || '') });
-    var s1 = el('tspan', { x: p[0].toFixed(1), dy: '-0.5em' }); s1.textContent = l1;
-    var s2 = el('tspan', { x: p[0].toFixed(1), dy: '1.1em' }); s2.textContent = l2;
-    t.appendChild(s1); t.appendChild(s2); gLabel.appendChild(t);
-  }
-  function cable(p0, p1, cls) {
-    var mx = (p0[0] + p1[0]) / 2, my = Math.min(p0[1], p1[1]) - 16;
-    gCable.appendChild(el('path', { d: 'M' + p0[0].toFixed(1) + ',' + p0[1].toFixed(1) + ' Q' + mx.toFixed(1) + ',' + my.toFixed(1) + ' ' + p1[0].toFixed(1) + ',' + p1[1].toFixed(1), 'class': cls || 'iso-cable' }));
+  /** Две пряди от шва до люверса. */
+  function drawThread(hang) {
+    const svg = $('.thread', hang);
+    const len = parseFloat(getComputedStyle(hang).paddingTop) + 23;
+    svg.setAttribute('width', 40);
+    svg.setAttribute('height', len);
+    svg.innerHTML = `<g fill="none" stroke="#b9b6ab" stroke-width="1.8" stroke-linecap="round">
+      <path d="M20 2 C 13 ${len * 0.35}, 13 ${len * 0.75}, 18 ${len}"/>
+      <path d="M20 2 C 28 ${len * 0.3}, 26 ${len * 0.75}, 22 ${len}"/></g>`;
   }
 
-  var plat = box(-0.1, -0.1, 7.8, 3.7, 0.75, 0, 'iso-plat-top', 'iso-plat-side');
-  label(plat.right, 'outreachOS', 'iso-label-am', 4);
+  weave();
+  mountTag($('#tag'));
 
-  // Конструктор баз — сердце продукта: самый крупный блок. Силуэты модулей разные
-  // по роли: Мастер запуска — широкий низкий «стол», Ответы — узкая высокая «башня-инбокс».
-  var m1 = box(0.5, 0.6, 2.3, 2.2, 2.15, 0.7, 'iso-mod-top', 'iso-mod-side'); label2(m1.right, 'КОНСТРУКТОР', 'БАЗ', '', -1);
-  var m2 = box(3.5, 1.0, 1.9, 1.5, 1.0, 0.7, 'iso-am-top', 'iso-am-side', gAmber); label2(m2.right, 'МАСТЕР', 'ЗАПУСКА', 'iso-label-am', -1);
-  var m3 = box(5.9, 1.0, 1.2, 1.3, 1.8, 0.7, 'iso-am-top', 'iso-am-side', gAmber); label(m3.right, 'ОТВЕТЫ', 'iso-label-am', 3);
-  // processing wave: each module brightens in turn (Базы -> Кампании -> Ответы), telling the story
-  function pulse(e, base, hi, bg) { e.appendChild(el('animate', { attributeName: 'fill-opacity', values: base + ';' + hi + ';' + base, keyTimes: '0;0.5;1', dur: '3.6s', begin: bg + 's', repeatCount: 'indefinite' })); }
-  pulse(m1.topEl, 0.07, 0.40, 0); pulse(m2.topEl, 0.18, 0.62, 0.9); pulse(m3.topEl, 0.2, 0.72, 1.8);
+  const sum = $('#sum');
+  const pushSum = pendulum(sum, -2.2, 26);
+  const redraw = () => drawThread(sum);
+  redraw();
+  window.addEventListener('resize', redraw);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(redraw);
+  setTimeout(() => pushSum(38), 350);
 
-  var t1 = box(0.6, -0.5, 2.0, 0.7, 0.3, 3.35, 'iso-tag-top', 'iso-tag-side'); label(t1.top, 'БРИФ', 'iso-label-dim', -2);
-  var t2 = box(3.6, -0.2, 1.7, 0.7, 0.3, 2.4, 'iso-tag-top', 'iso-tag-side'); label(t2.top, 'ПРОГРЕВ', 'iso-label-dim', -2);
-  var t3 = box(5.8, -0.3, 1.5, 0.7, 0.3, 3.05, 'iso-tag-top', 'iso-tag-side'); label(t3.top, 'AI-ОЦЕНКА', 'iso-label-dim', -2);
-  cable(t1.botFront, m1.top); cable(t2.botFront, m2.top); cable(t3.botFront, m3.top);
+  /* ---------- Точки: стена светодиодов ---------- */
 
-  var in1 = box(-3.6, 1.0, 1.4, 1.4, 1.0, 2.3, 'iso-wire', 'iso-wire'); label(in1.right, 'ВАКАНСИИ', 'iso-label-dim', 2);
-  var in2 = box(-4.0, 2.8, 1.4, 1.4, 1.0, 1.2, 'iso-wire', 'iso-wire'); label(in2.right, 'ЯНДЕКС.КАРТЫ', 'iso-label-dim', 2);
-  var in3 = box(-3.6, 4.7, 1.4, 1.4, 1.0, 0.1, 'iso-wire', 'iso-wire'); label(in3.right, 'ВАШ ФАЙЛ', 'iso-label-dim', 2);
-  cable(in1.botFront, m1.left); cable(in2.botFront, m1.left); cable(in3.botFront, m1.left);
-
-  var o1 = box(10.1, -0.8, 1.4, 1.4, 1.35, 1.8, 'iso-out-top', 'iso-out-side', gAmber); label(o1.right, 'ЛИДЫ', 'iso-label-am', 2);
-  var o2 = box(10.1, 1.6, 1.4, 1.4, 1.1, 0.4, 'iso-out-top', 'iso-out-side', gAmber); label(o2.right, 'ВСТРЕЧИ', 'iso-label-am', 2);
-  cable(m3.right, o1.D2, 'iso-cable-am'); cable(m3.right, o2.D2, 'iso-cable-am');
-
-  svg.appendChild(gCable); svg.appendChild(gBox); svg.appendChild(gAmber); svg.appendChild(gLabel); svg.appendChild(gFlow);
-
-  // frame to content from the computed geometry bounds (robust even when hidden)
-  var pad = 44;
-  svg.setAttribute('viewBox', (minX - pad).toFixed(1) + ' ' + (minY - pad).toFixed(1) + ' ' + ((maxX - minX) + pad * 2).toFixed(1) + ' ' + ((maxY - minY) + pad * 2).toFixed(1));
-
-  // NARRATIVE FLOW (always on; SMIL ignores reduced-motion):
-  // raw contacts stream IN (bone, dense) from both sources into Базы, then a
-  // processed stream (amber, sparser = the funnel) runs Кампании -> Ответы and
-  // out to Лиды/Встречи; the result boxes glow amber as the stream lands.
-  function pathStr(arr) { return 'M' + arr.map(function (q) { return q[0].toFixed(1) + ' ' + q[1].toFixed(1); }).join(' L '); }
-  function flow(arr, cls, count, dur) {
-    var d = pathStr(arr);
-    for (var i = 0; i < count; i++) {
-      var g = el('g', {});
-      g.appendChild(el('circle', { r: 8, 'class': cls + '-halo' }));
-      g.appendChild(el('circle', { r: 3.2, 'class': cls }));
-      g.appendChild(el('animateMotion', { dur: dur + 's', repeatCount: 'indefinite', begin: (i * dur / count).toFixed(2) + 's', path: d, calcMode: 'linear' }));
-      gFlow.appendChild(g);
-    }
-  }
-  flow([in1.botFront, m1.botFront], 'iso-flow-b', 2, 2.4);            // вакансии -> Конструктор
-  flow([in2.botFront, m1.botFront], 'iso-flow-b', 2, 2.8);           // Яндекс.Карты -> Конструктор
-  flow([in3.botFront, m1.botFront], 'iso-flow-b', 2, 3.0);           // Ваш файл -> Конструктор
-  flow([m1.botFront, m2.botFront, m3.botFront, o1.left], 'iso-flow', 3, 3.8); // Конструктор -> ... -> Лиды
-  flow([m3.botFront, o2.left], 'iso-flow', 1, 2.2);                  // Ответы -> Встречи
-  pulse(o1.topEl, 0, 0.55, 2.6); pulse(o2.topEl, 0, 0.55, 3.0);      // results land
-  // one bright "hero packet" leads the whole journey so the eye has a clear thing to follow
   (function () {
-    var d = pathStr([in1.botFront, m1.botFront, m2.botFront, m3.botFront, o1.left]);
-    var g = el('g', {});
-    g.appendChild(el('circle', { r: 12, 'class': 'iso-flow-halo' }));
-    g.appendChild(el('circle', { r: 4.6, 'class': 'iso-flow' }));
-    g.appendChild(el('animateMotion', { dur: '3.8s', repeatCount: 'indefinite', begin: '0s', path: d, calcMode: 'linear' }));
-    gFlow.appendChild(g);
-  })();
-})();
-</script>
+    const wall = $('.wall');
+    const canvas = $('canvas', wall);
+    const note = $('.note', wall);
+    const key = $('.key');
+    const ctx = canvas.getContext('2d');
 
-<!-- ===================== HERO FLOW FX (canvas particles over the render) ===================== -->
-<script>
-(function(){
-  var img = document.querySelector('.hero-scene');
-  var cv = document.getElementById('hero-fx');
-  if (!img || !cv) return;
-  var ctx = cv.getContext('2d');
-  var DPR = Math.min(window.devicePixelRatio || 1, 2);
+    // Примеры взяты из текста: кого ищем, какие признаки проходят, с чего начинаем разговор.
+    // share: доля точек первой и второй ступени и число самых ярких.
+    const SETS = {
+      crm: {
+        share: [0.15, 0.045, 10],
+        key: ['Ищет менеджера по&nbsp;продажам', 'Ищет руководителя отдела', 'Пишет в&nbsp;вакансии, что предстоит выбрать и&nbsp;внедрить CRM'],
+        say: 'Вы&nbsp;сейчас сравниваете CRM или систему уже выбрали?',
+        who: [['Производство кухонь, Казань', 'Ищет руководителя отдела, которому предстоит выбрать и&nbsp;внедрить CRM'], ['Склад автозапчастей, Самара', 'Новый руководитель переведёт клиентов из&nbsp;Excel в&nbsp;CRM'], ['Сеть автосервисов, Пермь', 'Открывает отдел продаж с&nbsp;нуля, CRM ещё нет'], ['Завод окон, Воронеж', 'В&nbsp;задачах руководителя: выбрать CRM до&nbsp;весны']],
+      },
+      pack: {
+        share: [0.12, 0.05, 12],
+        key: ['Производит косметику', 'Работает в&nbsp;нужном регионе', 'Подходит по&nbsp;выручке'],
+        say: 'Упаковку берёте со&nbsp;склада или заказываете под&nbsp;себя?',
+        who: [['Производитель косметики, Тверь', 'Уход за&nbsp;кожей, выручка 180&nbsp;млн&nbsp;₽'], ['Производитель косметики, Краснодар', 'Шампуни и&nbsp;бальзамы, выручка 240&nbsp;млн&nbsp;₽'], ['Производитель косметики, Калуга', 'Мыло и&nbsp;скрабы, выручка 95&nbsp;млн&nbsp;₽']],
+      },
+      laser: {
+        share: [0.17, 0.05, 11],
+        key: ['Обрабатывает металл', 'Берёт заказы через сайт', 'На&nbsp;сайте есть услуга лазерной резки'],
+        say: 'Режете на&nbsp;своём лазере или отдаёте подрядчику?',
+        who: [['Металлообработка, Тула', 'На&nbsp;сайте есть услуга лазерной резки до&nbsp;12&nbsp;мм'], ['Завод металлоконструкций, Челябинск', 'На&nbsp;сайте: резка и&nbsp;гибка листа на&nbsp;заказ'], ['Цех вентиляции, Уфа', 'На&nbsp;сайте: лазерный раскрой от&nbsp;одного листа']],
+      },
+    };
 
-  // Flow paths in normalized [0..1] image coords (x→right, y→down).
-  // Traced over the render's cables: sources(left) → constructor(center) → procs(down) → outputs(amber,right).
-  var PATHS = [
-    { kind:'white', n:4, speed:0.13, pts:[[0.367,0.080],[0.397,0.186],[0.412,0.360]] },
-    { kind:'white', n:3, speed:0.15, pts:[[0.299,0.146],[0.349,0.217],[0.408,0.360]] },
-    { kind:'white', n:3, speed:0.14, pts:[[0.220,0.233],[0.311,0.241],[0.406,0.360]] },
-    { kind:'white', n:3, speed:0.12, pts:[[0.144,0.313],[0.271,0.281],[0.403,0.371]] },
-    { kind:'white', n:3, speed:0.13, pts:[[0.041,0.371],[0.235,0.328],[0.403,0.352]] },
-    { kind:'amber', n:4, speed:0.13, pts:[[0.406,0.368],[0.353,0.490],[0.310,0.683]] },
-    { kind:'amber', n:3, speed:0.14, pts:[[0.314,0.680],[0.418,0.783],[0.527,0.889]] },
-    { kind:'amber', n:4, speed:0.15, pts:[[0.420,0.587],[0.485,0.585],[0.521,0.669]] },
-    { kind:'amber', n:3, speed:0.14, pts:[[0.532,0.675],[0.592,0.704],[0.628,0.791]] },
-    { kind:'amber', n:3, speed:0.15, pts:[[0.637,0.799],[0.661,0.704],[0.749,0.680]] },
-    { kind:'amber', n:3, speed:0.16, pts:[[0.745,0.680],[0.827,0.725],[0.892,0.854]] },
-    { kind:'amber', n:3, speed:0.15, pts:[[0.748,0.675],[0.839,0.651],[0.953,0.762]] },
-    { kind:'amber', n:3, speed:0.15, pts:[[0.636,0.529],[0.750,0.730],[0.796,0.934]] },
-    { kind:'white', n:3, speed:0.14, pts:[[0.839,0.313],[0.791,0.392],[0.752,0.648]] },
-    { kind:'white', n:3, speed:0.13, pts:[[0.915,0.373],[0.836,0.418],[0.746,0.667]] }
-  ];
+    const GLOW = [0, 0.17, 0.5, 1];
+    let name = 'crm';
+    let width = 0;
+    let cols = 0;
+    let rows = 0;
+    let pitch = 0;
+    let bleed = 0;
+    let dots = [];
+    let start = 0;
+    let seen = false;
+    let focus = 0;
+    let pinned = -1;
+    let leader = null;
+    let sprites = [];
 
-  function sample(pts, t){
-    var n = pts.length - 1;
-    if (n <= 0) return pts[0].slice();
-    if (n === 1) return [pts[0][0]+(pts[1][0]-pts[0][0])*t, pts[0][1]+(pts[1][1]-pts[0][1])*t];
-    var ft = t * n, i = Math.min(Math.floor(ft), n - 1), lt = ft - i;
-    var p0 = pts[Math.max(i-1,0)], p1 = pts[i], p2 = pts[i+1], p3 = pts[Math.min(i+2,n)];
-    function cr(a,b,c,d,u){ var u2=u*u,u3=u2*u; return 0.5*((2*b)+(-a+c)*u+(2*a-5*b+4*c-d)*u2+(-a+3*b-3*c+d)*u3); }
-    return [cr(p0[0],p1[0],p2[0],p3[0],lt), cr(p0[1],p1[1],p2[1],p3[1],lt)];
-  }
+    function random(seed) {
+      let s = seed;
+      return () => { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; };
+    }
 
-  var parts = [];
-  function rebuild(){
-    parts = [];
-    PATHS.forEach(function(p, pi){
-      var n = p.n || 4;
-      for (var i = 0; i < n; i++) parts.push({ p:p, off:(i/n + pi*0.137) % 1, spd:p.speed*(0.82 + 0.36*((i*7%5)/5)) });
-    });
-  }
+    /** Готовые картинки точки для 41 ступени яркости: тысячу кругов со свечением каждый кадр рисовать незачем. */
+    function makeSprites(scale) {
+      const r = pitch * 0.335 * scale;
+      const box = Math.ceil(pitch * 2.3 * scale);
+      sprites = Array.from({ length: 41 }, (_, i) => {
+        const v = i / 40;
+        const c = document.createElement('canvas');
+        c.width = c.height = box;
+        const g = c.getContext('2d');
+        const m = box / 2;
+        if (v > 0.3) {
+          const halo = g.createRadialGradient(m, m, r * 0.9, m, m, m);
+          halo.addColorStop(0, `rgba(255,255,255,${(v - 0.3) * 0.62})`);
+          halo.addColorStop(0.45, `rgba(255,255,255,${(v - 0.3) * 0.14})`);
+          halo.addColorStop(1, 'rgba(255,255,255,0)');
+          g.fillStyle = halo;
+          g.fillRect(0, 0, box, box);
+        }
+        const tone = Math.round(22 + 233 * Math.pow(v, 0.92));
+        g.beginPath();
+        g.arc(m, m, r, 0, Math.PI * 2);
+        g.fillStyle = `rgb(${tone},${tone},${tone})`;
+        g.fill();
+        if (v < 0.4) {
+          // Погасший диод чуть утоплен: по верхнему краю тень.
+          g.save();
+          g.clip();
+          g.lineWidth = Math.max(1, r * 0.12);
+          g.strokeStyle = `rgba(0,0,0,${0.5 - v})`;
+          g.beginPath(); g.arc(m, m + g.lineWidth * 0.5, r, 0, Math.PI * 2); g.stroke();
+          g.restore();
+        }
+        return c;
+      });
+    }
 
-  var W = 0, H = 0;
-  function resize(){
-    var r = img.getBoundingClientRect();
-    W = Math.max(1, Math.round(r.width)); H = Math.max(1, Math.round(r.height));
-    cv.width = Math.round(W*DPR); cv.height = Math.round(H*DPR);
-    ctx.setTransform(DPR,0,0,DPR,0,0);
-  }
+    function layout() {
+      const w = wall.clientWidth;
+      // На телефоне выноска меняет высоту блока. Пересчёт нужен только при новой ширине.
+      if (!w || w === width) return;
+      width = w;
+      const small = window.matchMedia('(max-width: 720px)').matches; // та же граница, что в стилях
+      cols = small ? 20 : w > 1240 ? 56 : 40;
+      rows = cols === 40 ? 17 : 16;
+      pitch = w / (cols - 0.33);
+      const scale = Math.min(window.devicePixelRatio || 1, 2);
+      bleed = Math.ceil(pitch * 1.1);
+      wall.style.setProperty('--bleed', `${bleed}px`);
+      canvas.style.width = `${w + bleed * 2}px`;
+      canvas.style.height = `${Math.round(pitch * rows) + bleed * 2}px`;
+      canvas.width = Math.round((w + bleed * 2) * scale);
+      canvas.height = Math.round((Math.round(pitch * rows) + bleed * 2) * scale);
+      makeSprites(scale);
+      deal(false);
+    }
 
-  function frame(ts){
-    requestAnimationFrame(frame);
-    if (!W || !H) { resize(); if (!W) return; }
-    var t = ts / 1000;
-    ctx.clearRect(0,0,W,H);
+    /** Раздаёт точкам уровни. Самые яркие держатся врозь, остальные стоят случайно. */
+    function deal(animate) {
+      const set = SETS[name];
+      const n = cols * rows;
+      const rnd = random(name.length * 977 + cols);
+      const order = Array.from({ length: n }, (_, i) => i).sort(() => rnd() - 0.5);
+      // Первая точка всегда стоит там, где справа от неё хватает места для выноски.
+      const best = [Math.round(rows * 0.3) * cols + Math.round(cols * (cols > 20 ? 0.38 : 0.45))];
+      const under = Math.floor(best[0] / cols) - Math.max(1, Math.round(40 / pitch - 0.5));
+      while (best.length < Math.min(set.share[2], Math.round(n / 40))) {
+        let pickOne = -1;
+        let far = -1;
+        for (let k = 0; k < 24; k++) {
+          const i = Math.floor(rnd() * n);
+          const x = i % cols;
+          const y = Math.floor(i / cols);
+          if (y < 1 || y > rows - 2 || x < 1 || x > cols - 2) continue;
+          // Под первой выноской яркие точки не нужны: из-под неё торчало бы свечение.
+          if (cols > 20 && x > best[0] % cols && x < best[0] % cols + 3 + 400 / pitch && y > under - 2 && y < under + 1 + 220 / pitch) continue;
+          const d = Math.min(...best.map((j) => Math.hypot(j % cols - x, Math.floor(j / cols) - y)));
+          if (d > far) { far = d; pickOne = i; }
+        }
+        if (pickOne >= 0) best.push(pickOne);
+      }
+      const level = new Array(n).fill(0);
+      order.slice(0, Math.round(n * set.share[0])).forEach((i) => { level[i] = 1; });
+      order.slice(0, Math.round(n * set.share[1])).forEach((i) => { level[i] = 2; });
+      best.forEach((i) => { level[i] = 3; });
+      const old = dots;
+      dots = level.map((lv, i) => ({ lv, v: animate && old[i] ? old[i].v : 0.17, t: [rnd() * 260, 380 + rnd() * 520, 1000 + rnd() * 300, 1400 + rnd() * 420], phase: rnd() * 6.28 }));
+      dots.best = best;
+      start = performance.now();
+      pinned = -1;
+      leader = null;
+      note.classList.remove('on');
+    }
 
-    if (location.hash.indexOf('fxdebug') >= 0 || location.hash.indexOf('editfx') >= 0){
-      ctx.globalCompositeOperation = 'source-over';
-      PATHS.forEach(function(p){
+    /** Открывает выноску у точки k. На телефоне она стоит под полем, на широком экране — рядом с точкой. */
+    function open(k) {
+      const set = SETS[name];
+      const [who, why] = set.who[k % set.who.length];
+      const i = dots.best[k];
+      pinned = i;
+      note.innerHTML = `<b>${who}</b>${why}<q>${set.say}</q>`;
+      note.classList.add('on');
+      if (cols === 20) { leader = null; note.style.cssText = ''; return; }
+      const wide = Math.round(400 / pitch);
+      const lead = Math.max(1, Math.round(40 / pitch - 0.5));
+      note.style.cssText = `width:${wide * pitch}px;padding-top:${(lead + 0.5) * pitch - 13}px`;
+      const tall = Math.ceil((note.offsetHeight - 8) / pitch); // низ выноски ложится на сетку точек
+      const col = i % cols;
+      const row = Math.floor(i / cols);
+      const right = col + 2 + wide <= cols;
+      // Строка с названием стоит на уровне точки, если выноска не выходит за поле.
+      const up = Math.max(0, Math.min(rows - tall, row - lead));
+      const left = (right ? col + 1.835 : col - 1.165 - wide) * pitch;
+      note.style.left = `${left}px`;
+      note.style.top = `${up * pitch}px`;
+      note.style.height = `${tall * pitch}px`;
+      leader = right ? left : left + wide * pitch;
+    }
+
+    let last = 0;
+    requestAnimationFrame(function tick(ts) {
+      requestAnimationFrame(tick);
+      if (!seen || !dots.length || ts - last < 30) return;
+      const dt = Math.min(80, ts - last);
+      last = ts;
+      const t = ts - start;
+      const scale = canvas.width / (wall.clientWidth + bleed * 2);
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      const half = sprites[0].width / 2;
+      dots.forEach((d, i) => {
+        let to = t < d.t[0] ? d.v : 0.17;
+        if (t > d.t[1] && d.lv === 0) to = 0;
+        if (t > d.t[2] && d.lv >= 2) to = GLOW[2];
+        if (t > d.t[3] && d.lv === 3) to = 0.94 + 0.06 * Math.sin(ts * 0.0017 + d.phase);
+        if (focus && t > d.t[3] && d.lv !== focus) to = Math.min(to, 0.045);
+        d.v += (to - d.v) * (1 - Math.exp(-dt / 85));
+        const x = ((i % cols + 0.335) * pitch + bleed) * scale;
+        const y = ((Math.floor(i / cols) + 0.5) * pitch + bleed) * scale;
+        ctx.drawImage(sprites[Math.round(d.v * 40)], Math.round(x - half), Math.round(y - half));
+      });
+      // Одна выноска открыта сразу: по ней видно, что за каждой точкой стоит компания.
+      if (pinned < 0 && t > 2000) open(0);
+      if (pinned >= 0) {
+        const x = (pinned % cols + 0.335) * pitch;
+        const y = (Math.floor(pinned / cols) + 0.5) * pitch;
+        const r = pitch * 0.66;
+        ctx.lineWidth = Math.max(1, Math.round(scale));
+        ctx.strokeStyle = '#a5a5aa';
         ctx.beginPath();
-        for (var s=0;s<=48;s++){ var q=sample(p.pts,s/48); var x=q[0]*W, y=q[1]*H; s?ctx.lineTo(x,y):ctx.moveTo(x,y); }
-        ctx.strokeStyle = p.kind==='amber' ? 'rgba(255,150,60,.85)' : 'rgba(150,200,255,.85)';
-        ctx.lineWidth = 1.6; ctx.stroke();
+        ctx.arc((x + bleed) * scale, (y + bleed) * scale, r * scale, 0, Math.PI * 2);
+        if (leader !== null) {
+          const side = leader > x ? 1 : -1;
+          const ly = Math.round((y + bleed) * scale) + (ctx.lineWidth % 2 ? 0.5 : 0);
+          ctx.moveTo((x + side * r + bleed) * scale, ly);
+          ctx.lineTo((leader + bleed) * scale, ly);
+        }
+        ctx.stroke();
+      }
+    });
+
+    function dotAt(event) {
+      const box = canvas.getBoundingClientRect();
+      const px = event.clientX - box.left - bleed;
+      const py = event.clientY - box.top - bleed;
+      let hit = -1;
+      let near = pitch * 1.1;
+      (dots.best || []).forEach((i, k) => {
+        const d = Math.hypot((i % cols + 0.335) * pitch - px, (Math.floor(i / cols) + 0.5) * pitch - py);
+        if (d < near) { near = d; hit = k; }
+      });
+      return hit;
+    }
+    const point = (event) => {
+      const k = dotAt(event);
+      canvas.style.cursor = k >= 0 ? 'pointer' : '';
+      if (k >= 0 && dots.best[k] !== pinned && performance.now() - start > 1800) open(k);
+    };
+    canvas.addEventListener('pointermove', point);
+    canvas.addEventListener('pointerdown', point);
+    // Сброс видеокарты стирает и заготовки точек.
+    canvas.addEventListener('contextrestored', () => makeSprites(Math.min(window.devicePixelRatio || 1, 2)));
+
+    function fill() {
+      key.innerHTML = SETS[name].key.map((text, i) => `<li data-lv="${i + 1}"><i class="led ${'abc'[i]}"></i><span>${text}</span></li>`).join('') + '<li>Компании вымышлены</li>';
+      $$('[data-lv]', key).forEach((li) => {
+        li.addEventListener('pointerenter', () => { focus = Number(li.dataset.lv); });
+        li.addEventListener('pointerleave', () => { focus = 0; });
       });
     }
+    const sells = $$('.sells button');
+    sells.forEach((button) => button.addEventListener('click', () => {
+      if (button.dataset.set === name) return;
+      name = button.dataset.set;
+      sells.forEach((other) => other.setAttribute('aria-pressed', String(other === button)));
+      fill();
+      deal(true);
+    }));
 
-    ctx.globalCompositeOperation = 'lighter';
-    for (var k=0;k<parts.length;k++){
-      var pt = parts[k];
-      var u = (pt.off + t*pt.spd) % 1;
-      var pos = sample(pt.p.pts, u);
-      var x = pos[0]*W, y = pos[1]*H;
-      var amber = pt.p.kind === 'amber';
-      var col = amber ? '255,170,80' : '205,228,255';
-      var rad = amber ? 2.6 : 2.0;
-      // fade in/out at path ends so particles don't pop
-      var edge = Math.min(1, Math.min(u, 1-u) * 6);
-      var halo = ctx.createRadialGradient(x,y,0,x,y,rad*4.2);
-      halo.addColorStop(0, 'rgba('+col+','+(0.85*edge)+')');
-      halo.addColorStop(0.4, 'rgba('+col+','+(0.30*edge)+')');
-      halo.addColorStop(1, 'rgba('+col+',0)');
-      ctx.fillStyle = halo;
-      ctx.beginPath(); ctx.arc(x,y,rad*4.2,0,6.2832); ctx.fill();
-      ctx.fillStyle = 'rgba('+col+','+edge+')';
-      ctx.beginPath(); ctx.arc(x,y,rad*0.62,0,6.2832); ctx.fill();
-    }
-  }
+    fill();
+    layout();
+    new ResizeObserver(() => requestAnimationFrame(layout)).observe(wall);
+    // Догрузился шрифт или изменилось окно: открытая выноска заново меряет свою высоту.
+    const refit = () => { if (pinned >= 0) open(dots.best.indexOf(pinned)); };
+    window.addEventListener('resize', refit);
+    if (document.fonts && document.fonts.addEventListener) document.fonts.addEventListener('loadingdone', refit);
+    new IntersectionObserver((entries) => {
+      const now = entries[entries.length - 1].isIntersecting;
+      if (now && !seen && pinned < 0) start = performance.now();
+      seen = now;
+    }, { threshold: 0.2 }).observe(wall);
+  })();
 
-  function setupEditFX(){
-    if (location.hash !== '#editfx') return;
-    var layer = document.createElement('div');
-    layer.style.cssText = 'position:absolute;inset:0;z-index:6;';
-    cv.parentNode.appendChild(layer);
-    var dragging = null;
-    PATHS.forEach(function(p, pi){
-      p.pts.forEach(function(pt, idx){
-        var h = document.createElement('div');
-        var end = (idx === 0 || idx === p.pts.length - 1);
-        h.style.cssText = 'position:absolute;width:15px;height:15px;margin:-7.5px 0 0 -7.5px;border-radius:50%;cursor:move;pointer-events:auto;border:2px solid #fff;box-shadow:0 0 0 1px #000;background:' + (p.kind==='amber'?'#ff8a3c':'#4aa8ff') + ';opacity:' + (end?'0.7':'1') + ';left:' + (pt[0]*100) + '%;top:' + (pt[1]*100) + '%;';
-        h.addEventListener('pointerdown', function(ev){ dragging = { pt: pt, h: h }; h.setPointerCapture(ev.pointerId); ev.preventDefault(); });
-        layer.appendChild(h);
-      });
-    });
-    window.addEventListener('pointermove', function(ev){
-      if (!dragging) return;
-      var r = img.getBoundingClientRect();
-      var nx = Math.min(1, Math.max(0, (ev.clientX - r.left)/r.width));
-      var ny = Math.min(1, Math.max(0, (ev.clientY - r.top)/r.height));
-      dragging.pt[0] = +nx.toFixed(3); dragging.pt[1] = +ny.toFixed(3);
-      dragging.h.style.left = (nx*100).toFixed(2) + '%'; dragging.h.style.top = (ny*100).toFixed(2) + '%';
-    });
-    window.addEventListener('pointerup', function(){ dragging = null; });
-    var btn = document.createElement('button');
-    btn.textContent = 'COPY PATHS';
-    btn.style.cssText = 'position:fixed;top:12px;right:12px;z-index:99999;padding:9px 14px;background:#2b8cff;color:#fff;border:0;border-radius:4px;font:600 13px monospace;cursor:pointer';
-    btn.addEventListener('click', function(){
-      var s = PATHS.map(function(p){ return "    { kind:'" + p.kind + "', n:" + p.n + ", speed:" + p.speed + ", pts:[" + p.pts.map(function(q){ return '[' + (+q[0]).toFixed(3) + ',' + (+q[1]).toFixed(3) + ']'; }).join(',') + "] },"; }).join('\n');
-      try { navigator.clipboard.writeText(s); } catch(e){}
-      var ta = document.getElementById('__fxout');
-      if (!ta){ ta = document.createElement('textarea'); ta.id='__fxout'; ta.style.cssText='position:fixed;bottom:12px;left:12px;width:560px;height:240px;z-index:99999;font:11px monospace;background:#111;color:#6cf'; document.body.appendChild(ta); }
-      ta.value = s; ta.select(); btn.textContent = 'СКОПИРОВАНО ✓';
-    });
-    document.body.appendChild(btn);
-  }
+  $('.run').innerHTML = Array.from({ length: 100 }, (_, i) => `<i class="led ${i < 10 ? 'c' : 'w'}"></i>`).join('');
 
-  function init(){ resize(); rebuild(); requestAnimationFrame(frame); setupEditFX(); }
-  if (img.complete && img.naturalWidth) init();
-  else img.addEventListener('load', init, { once:true });
-  if ('ResizeObserver' in window) new ResizeObserver(resize).observe(img);
-  else window.addEventListener('resize', resize);
-})();
-</script>
-
-<!-- ===================== HERO LABELS (crisp HTML text over the render) ===================== -->
-<script>
-(function(){
-  var img = document.querySelector('.hero-scene');
-  var box = document.getElementById('hero-labels');
-  if (!img || !box) return;
-  // [text, x, y, class] — x,y normalized over the render. Mapping is a first guess; positions verified on boxes.
-  var LABELS = [
-    ['ПОИСКОВАЯ ВЫДАЧА', 0.257, 0.019, ''],
-    ['ВАКАНСИИ',         0.010, 0.326, ''],
-    ['ЯНДЕКС.КАРТЫ',     0.204, 0.091, ''],
-    ['ВАШ ФАЙЛ',         0.147, 0.167, ''],
-    ['НАША БАЗА',        0.068, 0.241, ''],
-    ['КОНСТРУКТОР БАЗ',  0.516, 0.236, 'big'],
-    ['ПОИСК EMAIL',      0.426, 0.651, ''],
-    ['ВАЛИДАЦИЯ EMAIL',  0.220, 0.770, ''],
-    ['ПРОВЕРКА САЙТОВ',  0.333, 0.868, ''],
-    ['ОБОГАЩЕНИЕ',       0.535, 0.751, ''],
-    ['ОЦЕНКА ЦА',        0.641, 0.860, ''],
-    ['ПЕРСОНАЛИЗАЦИЯ',   0.432, 0.976, ''],
-    ['МАСТЕР ЗАПУСКА',   0.647, 0.442, ''],
-    ['БРИФ',             0.880, 0.262, ''],
-    ['ПРОГРЕВ',          0.965, 0.328, ''],
-    ['ОТВЕТЫ',           0.929, 0.928, 'am'],
-    ['ЛИДЫ',             0.982, 0.844, 'am'],
-    ['ВСТРЕЧИ',          0.836, 0.994, 'am']
-  ];
-  var nodes = [];
-  LABELS.forEach(function(o){
-    var e = document.createElement('div');
-    e.className = 'hero-label' + (o[3] ? ' ' + o[3] : '');
-    e.textContent = o[0];
-    e.style.left = (o[1]*100) + '%';
-    e.style.top  = (o[2]*100) + '%';
-    box.appendChild(e);
-    nodes.push({ el: e, data: o });
-  });
-  function fit(){ var w = img.getBoundingClientRect().width || 1; box.style.fontSize = Math.max(7, Math.min(13, w*0.0172)) + 'px'; }
-  fit();
-  if ('ResizeObserver' in window) new ResizeObserver(fit).observe(img);
-  else window.addEventListener('resize', fit);
-
-  // ---- drag-to-position editor: open with #edit, drag labels onto boxes, click COPY ----
-  if (location.hash === '#edit'){
-    var dragging = null;
-    nodes.forEach(function(n){
-      n.el.style.pointerEvents = 'auto';
-      n.el.style.cursor = 'move';
-      n.el.addEventListener('pointerdown', function(ev){ dragging = n; n.el.setPointerCapture(ev.pointerId); ev.preventDefault(); });
-    });
-    window.addEventListener('pointermove', function(ev){
-      if (!dragging) return;
-      var r = img.getBoundingClientRect();
-      var nx = Math.min(1, Math.max(0, (ev.clientX - r.left)/r.width));
-      var ny = Math.min(1, Math.max(0, (ev.clientY - r.top)/r.height));
-      dragging.el.style.left = (nx*100).toFixed(2) + '%';
-      dragging.el.style.top  = (ny*100).toFixed(2) + '%';
-      dragging.data[1] = +nx.toFixed(3);
-      dragging.data[2] = +ny.toFixed(3);
-    });
-    window.addEventListener('pointerup', function(){ dragging = null; });
-    var btn = document.createElement('button');
-    btn.textContent = 'COPY POSITIONS';
-    btn.style.cssText = 'position:fixed;top:12px;right:12px;z-index:99999;padding:9px 14px;background:#ff6a2b;color:#fff;border:0;border-radius:4px;font:600 13px monospace;cursor:pointer';
-    btn.addEventListener('click', function(){
-      var s = LABELS.map(function(o){ return "    ['" + o[0] + "', " + (+o[1]).toFixed(3) + ", " + (+o[2]).toFixed(3) + ", '" + (o[3]||'') + "'],"; }).join('\n');
-      try { navigator.clipboard.writeText(s); } catch(e){}
-      var ta = document.getElementById('__lblout');
-      if (!ta){ ta = document.createElement('textarea'); ta.id='__lblout'; ta.style.cssText='position:fixed;bottom:12px;right:12px;width:520px;height:220px;z-index:99999;font:11px monospace;background:#111;color:#0f0'; document.body.appendChild(ta); }
-      ta.value = s; ta.select();
-      btn.textContent = 'СКОПИРОВАНО ✓';
-    });
-    document.body.appendChild(btn);
-  }
-})();
-</script>
-
-<script>
-/* Contact modal ("Обсудить задачу"): open on .js-contact-open, validate, best-effort
-   POST the lead to /api/demo-lead (source=hero) with its attribution (utm_*, referrer,
-   landing, ts) and page language, then show a success state. The triggers keep a real
-   href fallback, so without JS the link still goes somewhere. */
-(function () {
-  var API = 'https://app.outreachos.pro/api/demo-lead';
-  var modal = document.getElementById('contactModal');
-  if (!modal) return;
-  var form = document.getElementById('contactForm');
-  var success = document.getElementById('dlgSuccess');
-  var err = document.getElementById('dlgErr');
-  var submitBtn = document.getElementById('dlgSubmit');
-  var nameI = document.getElementById('dlgName');
-  var companyI = document.getElementById('dlgCompany');
-  var emailI = document.getElementById('dlgEmail');
-  var phoneI = document.getElementById('dlgPhone');
-  var tgI = document.getElementById('dlgTelegram');
-  var msgI = document.getElementById('dlgMessage');
-  var consentI = document.getElementById('dlgConsent');
-  var EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-  var lastFocus = null;
-
-  // Откуда пришёл посетитель — эти поля уходят вместе с заявкой. /api/demo-lead пишет их в
-  // demo_leads.utm и показывает в Telegram («📈 UTM», «Пришёл с», «Страница входа»).
-  // Запись вкладки (sessionStorage oos_attribution): utm_* из адреса, внешний referrer (не
-  // outreachos.pro и не app.outreachos.pro) и адрес входа. Заход только с referrer'ом не
-  // стирает метки вкладки. Если во вкладке меток нет или cookie oos_utm новее (её пишет
-  // скрипт в <head> при каждом заходе с utm_*, живёт 30 дней), метки берутся из cookie
-  // вместе со временем того захода (ts) — в Telegram видно, что они от прошлого захода.
-  // Сбои здесь не ломают ни страницу, ни форму: заявка уйдёт и без меток.
-  var leadAttribution = (function () {
-    var UTM_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
-    var STORE_KEY = 'oos_attribution';
-    var COOKIE_NAME = 'oos_utm';
-    // Те же схемы referrer'а, что принимает /api/demo-lead (android-app:// — переход из приложения).
-    var REFERRER_PROTOCOLS = ['http:', 'https:', 'android-app:', 'ios-app:'];
-    var ISO_TS = /^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(\.\d{1,3})?Z$/;
-    function clean(value, max) {
-      return Array.from(String(value || '').replace(/[\u0000-\u001f\u007f-\u009f]/g, '').trim()).slice(0, max).join('').trim();
-    }
-    function hasUtm(record) {
-      return !!record && UTM_KEYS.some(function (k) { return typeof record[k] === 'string' && record[k] !== ''; });
-    }
-    function time(record) {
-      var t = record && typeof record.ts === 'string' && ISO_TS.test(record.ts) ? Date.parse(record.ts) : NaN;
-      return isNaN(t) ? null : t;
-    }
+  /* ---------- Откуда пришёл посетитель: поля уходят вместе с заявкой ---------- */
+  // Те же правила, что были на прежней главной. Запись вкладки oos_attribution хранит метки,
+  // внешний referrer и адрес входа. Если меток во вкладке нет или cookie oos_utm новее,
+  // метки берутся из cookie вместе со временем того захода. Сбой здесь заявку не ломает.
+  const leadAttribution = (function () {
+    const UTM_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
+    const STORE_KEY = 'oos_attribution';
+    const COOKIE_NAME = 'oos_utm';
+    const REFERRER_PROTOCOLS = ['http:', 'https:', 'android-app:', 'ios-app:'];
+    const ISO_TS = /^\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d(\.\d{1,3})?Z$/;
+    const clean = (value, max) => Array.from(String(value || '').replace(/[\u0000-\u001f\u007f-\u009f]/g, '').trim()).slice(0, max).join('').trim();
+    const hasUtm = (record) => !!record && UTM_KEYS.some((k) => typeof record[k] === 'string' && record[k] !== '');
+    const time = (record) => {
+      const t = record && typeof record.ts === 'string' && ISO_TS.test(record.ts) ? Date.parse(record.ts) : NaN;
+      return Number.isNaN(t) ? null : t;
+    };
     function outsideReferrer() {
       try {
         if (!document.referrer) return '';
-        var url = new URL(document.referrer);
-        if (REFERRER_PROTOCOLS.indexOf(url.protocol) === -1 || /(^|\.)outreachos\.pro$/.test(url.hostname) || url.hostname === location.hostname) return '';
+        const url = new URL(document.referrer);
+        if (!REFERRER_PROTOCOLS.includes(url.protocol) || /(^|\.)outreachos\.pro$/.test(url.hostname) || url.hostname === location.hostname) return '';
         return clean(document.referrer, 500);
       } catch (e) { return ''; }
     }
     function fromThisLoad() {
-      var record = {};
-      var params = new URLSearchParams(location.search);
-      UTM_KEYS.forEach(function (k) { var v = clean(params.get(k), 200); if (v) record[k] = v; });
-      var referrer = outsideReferrer();
+      const record = {};
+      const params = new URLSearchParams(location.search);
+      UTM_KEYS.forEach((k) => { const v = clean(params.get(k), 200); if (v) record[k] = v; });
+      const referrer = outsideReferrer();
       if (referrer) record.referrer = referrer;
       if (!hasUtm(record) && !referrer) return null;
       record.landing = clean(location.origin + location.pathname + location.search, 500);
       record.ts = new Date().toISOString();
       return record;
     }
-    // utm_* и ts из cookie oos_utm; null, если её нет или в ней нет меток либо времени захода.
     function readCookie() {
-      var prefix = COOKIE_NAME + '=';
-      var entry = document.cookie.split(/;\s*/).filter(function (c) { return c.indexOf(prefix) === 0; })[0];
+      const prefix = COOKIE_NAME + '=';
+      const entry = document.cookie.split(/;\s*/).find((c) => c.startsWith(prefix));
       if (!entry) return null;
-      var stored = JSON.parse(decodeURIComponent(entry.slice(prefix.length)));
+      const stored = JSON.parse(decodeURIComponent(entry.slice(prefix.length)));
       if (!stored || typeof stored !== 'object') return null;
-      var record = {};
-      UTM_KEYS.forEach(function (k) { var v = clean(typeof stored[k] === 'string' ? stored[k] : '', 200); if (v) record[k] = v; });
+      const record = {};
+      UTM_KEYS.forEach((k) => { const v = clean(typeof stored[k] === 'string' ? stored[k] : '', 200); if (v) record[k] = v; });
       record.ts = stored.ts;
       return hasUtm(record) && time(record) !== null ? record : null;
     }
-
-    var visit = null;
+    let visit = null;
     try {
-      try { visit = JSON.parse(sessionStorage.getItem(STORE_KEY) || 'null'); } catch (e) { /* storage blocked or corrupted */ }
+      try { visit = JSON.parse(sessionStorage.getItem(STORE_KEY) || 'null'); } catch (e) { /* хранилище закрыто */ }
       if (!visit || typeof visit !== 'object') visit = null;
-      var current = fromThisLoad();
+      const current = fromThisLoad();
       if (current && (hasUtm(current) || !hasUtm(visit))) {
         visit = current;
-        try { sessionStorage.setItem(STORE_KEY, JSON.stringify(current)); } catch (e) { /* kept for this page only */ }
+        try { sessionStorage.setItem(STORE_KEY, JSON.stringify(current)); } catch (e) { /* только эта страница */ }
       }
     } catch (e) { visit = null; }
-
-    // Поля атрибуции для заявки; {} — заявка уходит без меток.
     return function () {
-      var fields = {};
+      let fields = {};
       try {
-        var cookie = null;
-        try { cookie = readCookie(); } catch (e) { /* cookie blocked or broken — no fallback */ }
-        var own = hasUtm(visit) ? visit : null;
-        var utm = own && !(cookie && time(cookie) > (time(own) || 0)) ? own : cookie;
-        if (utm) UTM_KEYS.forEach(function (k) { if (typeof utm[k] === 'string' && utm[k]) fields[k] = utm[k]; });
+        let cookie = null;
+        try { cookie = readCookie(); } catch (e) { /* cookie закрыта или испорчена */ }
+        const own = hasUtm(visit) ? visit : null;
+        const utm = own && !(cookie && time(cookie) > (time(own) || 0)) ? own : cookie;
+        if (utm) UTM_KEYS.forEach((k) => { if (typeof utm[k] === 'string' && utm[k]) fields[k] = utm[k]; });
         if (utm && utm === cookie) fields.ts = cookie.ts;
-        if (visit) ['referrer', 'landing'].forEach(function (k) { if (typeof visit[k] === 'string' && visit[k]) fields[k] = visit[k]; });
+        if (visit) ['referrer', 'landing'].forEach((k) => { if (typeof visit[k] === 'string' && visit[k]) fields[k] = visit[k]; });
       } catch (e) { fields = {}; }
       return fields;
     };
   })();
 
-  function onKey(e) { if (e.key === 'Escape') closeModal(); }
-  function openModal(e) {
-    if (e) e.preventDefault();
-    lastFocus = document.activeElement;
-    modal.classList.add('open');
-    setTimeout(function () { try { nameI.focus(); } catch (_) {} }, 30);
-    document.addEventListener('keydown', onKey);
+  /* ---------- Жидкость в заявке ---------- */
+  // Капля лежит в поле, которое пора заполнить, и сдвигается вслед за текстом. Готовое поле она заливает
+  // и перескакивает в следующее, из последнего впитывается в кнопку. Пока заявка уходит, по плиткам идёт волна,
+  // потом они стекаются в ярлык с ответом. Фигуры заданы расстоянием до края, плавный минимум даёт шейки и слияния.
+  // Движение короткое и начинается от действия человека, поэтому остаётся и при «Уменьшении движения».
+  // Нет WebGL или он работает без видеокарты — вернёт null, и готовые поля просто белеют (CSS).
+
+  function pour(form, inputs, button, plate) {
+    const canvas = document.createElement('canvas');
+    const gl = canvas.getContext('webgl', { antialias: false, preserveDrawingBuffer: true, powerPreference: 'low-power', failIfMajorPerformanceCaveat: true });
+    if (!gl) return null;
+
+    const BOXES = 7; // три поля, кнопка и три перемычки между ними
+    const CAPS = 4; // лужицы в трёх полях и капля
+    const VERTEX = 'attribute vec2 at; void main() { gl_Position = vec4(at, 0.0, 1.0); }';
+    const FRAGMENT = `
+      #ifdef GL_FRAGMENT_PRECISION_HIGH
+      precision highp float;
+      #else
+      precision mediump float;
+      #endif
+      uniform vec2 view;
+      uniform float scale;
+      uniform float crest;
+      uniform vec2 swell;           // общая рябь, когда плитки стекаются: высота и сдвиг
+      uniform vec4 box[${BOXES}];   // центр и половины сторон
+      uniform vec4 soft[${BOXES}];  // скругление, слияние с соседями, место в ряду, высота волны
+      uniform vec2 slosh[${BOXES}]; // плеск: перекос и горб
+      uniform vec4 cap[${CAPS}];    // центр, дно, ширина, высота
+      uniform vec3 look[${CAPS}];   // слияние, наклон, краснота
+      float join(float a, float b, float k) {
+        float h = max(k - abs(a - b), 0.0) / max(k, 0.001);
+        return min(a, b) - h * h * k * 0.25;
+      }
+      void main() {
+        vec2 p = vec2(gl_FragCoord.x, view.y - gl_FragCoord.y) / scale;
+        float d = 1000.0;
+        float red = 0.0;
+        for (int i = 0; i < ${BOXES}; i++) {
+          vec4 b = box[i];
+          if (b.z > 0.0) {
+            vec2 q = p - b.xy;
+            float u = clamp(q.x / b.z * 0.5, -0.5, 0.5);
+            float s = (soft[i].z + u - crest) * 1.9;
+            float up = soft[i].w * exp(-s * s) + slosh[i].x * sin(3.1416 * u) + slosh[i].y * cos(6.2832 * u) + swell.x * sin(p.x * 0.017 + swell.y);
+            q.y += up * clamp(0.5 - q.y / b.w * 0.5, 0.0, 1.0);
+            vec2 e = abs(q) - b.zw + soft[i].x;
+            d = join(d, min(max(e.x, e.y), 0.0) + length(max(e, 0.0)) - soft[i].x, soft[i].y);
+          }
+        }
+        for (int i = 0; i < ${CAPS}; i++) {
+          vec4 c = cap[i];
+          if (c.w > 0.0) {
+            float r = (c.z * c.z * 0.25 + c.w * c.w) / (2.0 * c.w);
+            vec2 q = vec2(p.x - c.x - look[i].y * max(c.y - p.y, 0.0), p.y - c.y + c.w - r);
+            float drop = -join(r - length(q), c.y - p.y, 2.0);
+            red = mix(red, look[i].z, clamp(0.5 + (d - drop) / 8.0, 0.0, 1.0));
+            d = join(d, drop, look[i].x);
+          }
+        }
+        float a = clamp(0.5 - d * scale, 0.0, 1.0);
+        gl_FragColor = vec4(mix(vec3(0.98), vec3(0.9, 0.283, 0.302), red) * a, a);
+      }`;
+    const program = gl.createProgram();
+    [[gl.VERTEX_SHADER, VERTEX], [gl.FRAGMENT_SHADER, FRAGMENT]].forEach(([type, text]) => {
+      const shader = gl.createShader(type);
+      gl.shaderSource(shader, text);
+      gl.compileShader(shader);
+      gl.attachShader(program, shader);
+    });
+    gl.linkProgram(program);
+    if (!gl.getProgramParameter(program, gl.LINK_STATUS)) return null;
+    gl.useProgram(program);
+    gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
+    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
+    gl.enableVertexAttribArray(0);
+    gl.bindAttribLocation(program, 0, 'at');
+    gl.vertexAttribPointer(gl.getAttribLocation(program, 'at'), 2, gl.FLOAT, false, 0, 0);
+    const at = {};
+    ['view', 'scale', 'crest', 'swell', 'box', 'soft', 'slosh', 'cap', 'look'].forEach((name) => { at[name] = gl.getUniformLocation(program, name); });
+    const data = { box: new Float32Array(BOXES * 4), soft: new Float32Array(BOXES * 4), slosh: new Float32Array(BOXES * 2), cap: new Float32Array(CAPS * 4), look: new Float32Array(CAPS * 3) };
+
+    /* Всё движение — пружины: значение, цель, скорость, жёсткость, трение. */
+    const springs = [];
+    const spring = (x, k, c) => { const s = { x, to: x, v: 0, k, c }; springs.push(s); return s; };
+    const put = (s, x) => { s.x = s.to = x; s.v = 0; };
+    const tiles = [0, 1, 2, 3].map(() => ({ on: false, full: false, ebb: false, l: spring(0, 230, 27), r: spring(0, 230, 27), t: spring(0, 210, 16), b: spring(0, 210, 26), round: spring(5, 90, 19), tilt: spring(0, 190, 5.5), hump: spring(0, 460, 8) }));
+    const puddles = [0, 1, 2].map(() => ({ w: spring(0, 240, 22), h: spring(0, 240, 22) }));
+    const drop = { at: -1, fly: null, x: spring(0, 320, 25), w: spring(0, 260, 13), h: spring(0, 280, 11), lean: spring(0, 230, 10), red: spring(0, 170, 26) };
+    const crest = { on: false, s: -1, top: 1, amp: spring(0, 150, 24) };
+    const fuse = spring(12, 90, 19);
+    const ripple = spring(0, 210, 7);
+
+    let slots = [];
+    let pad = 0;
+    let size = [0, 0];
+    let poured = false;
+    let dead = false;
+    let running = false;
+    let last = 0;
+    let awake = false;
+
+    canvas.className = 'liquid';
+    canvas.setAttribute('aria-hidden', 'true');
+    form.append(canvas);
+    form.classList.add('wet');
+    canvas.addEventListener('webglcontextlost', () => { dead = true; canvas.remove(); form.classList.remove('wet'); });
+
+    const boxOf = (el) => {
+      const a = form.getBoundingClientRect();
+      const r = el.getBoundingClientRect();
+      return { l: r.left - a.left + pad, t: r.top - a.top + pad, r: r.right - a.left + pad, b: r.bottom - a.top + pad };
+    };
+    // Кнопка под курсором поворачивается, поэтому её место берём без учёта поворота.
+    const seatOf = (el) => ({ l: el.offsetLeft + pad, t: el.offsetTop + pad, r: el.offsetLeft + el.offsetWidth + pad, b: el.offsetTop + el.offsetHeight + pad });
+    const aim = (tile, to) => ['l', 't', 'r', 'b'].forEach((side) => { tile[side].to = to[side]; });
+    const lay = (tile, to) => ['l', 't', 'r', 'b'].forEach((side) => put(tile[side], to[side]));
+    const level = (a, b) => Math.abs(a.t - b.t) < 4; // плитки стоят в одном ряду
+
+    function measure() {
+      if (dead || poured || !form.offsetWidth) return;
+      pad = Math.min(30, Math.floor(form.getBoundingClientRect().left));
+      size = [form.offsetWidth + pad * 2, form.offsetHeight + pad * 2];
+      const scale = Math.min(window.devicePixelRatio || 1, 2);
+      canvas.style.cssText = `left:${-pad}px;top:${-pad}px;width:${size[0]}px;height:${size[1]}px`;
+      canvas.width = Math.round(size[0] * scale);
+      canvas.height = Math.round(size[1] * scale);
+      gl.viewport(0, 0, canvas.width, canvas.height);
+      slots = [...inputs.map(boxOf), seatOf(button)];
+      tiles.forEach((tile, i) => { if (tile.on) { lay(tile, slots[i]); put(tile.round, 5); } });
+      if (drop.at >= 0 && drop.at < 3) { drop.fly = null; put(drop.x, caret(drop.at)); }
+      draw(); // смена размера стёрла холст, пустой кадр не показываем
+      wake();
+    }
+
+    /** Где кончается текст поля: там лежит капля. */
+    const ruler = document.createElement('canvas').getContext('2d');
+    function caret(i) {
+      const input = inputs[i];
+      const slot = slots[i];
+      if (!input.value) return slot.l + 34;
+      const css = getComputedStyle(input);
+      ruler.font = `${css.fontWeight} ${css.fontSize} ${css.fontFamily}`;
+      const long = ruler.measureText(input.value).width + (parseFloat(css.letterSpacing) || 0) * input.value.length;
+      return clamp(slot.l + parseFloat(css.paddingLeft) + long + 9 - input.scrollLeft, slot.l + 34, slot.r - 24);
+    }
+
+    const later = (ms, fn) => setTimeout(() => { if (!dead) { fn(); wake(); } }, ms);
+    const puddle = (i, on) => { puddles[i].w.to = on ? 16 : 0; puddles[i].h.to = on ? 3.2 : 0; };
+    /** Капля ушла из поля, на дне остаётся лужица. */
+    const leave = (i, w, h) => { puddles[i].w.x = w; puddles[i].h.x = h; puddle(i, true); };
+
+    /** В каком поле капля нужна сейчас. 3 — кнопка: все поля готовы. */
+    function wanted() {
+      const now = inputs.indexOf(document.activeElement);
+      if (now >= 0 && !tiles[now].full) return now;
+      const first = tiles.findIndex((tile, i) => i < 3 && !tile.full);
+      return first < 0 ? 3 : first;
+    }
+
+    function sit(i) {
+      drop.at = i;
+      put(drop.x, caret(i));
+      put(drop.w, 26);
+      put(drop.h, 13);
+      puddle(i, false);
+    }
+
+    /** Перескок: из лужицы или из залитой плитки по дуге в нужное поле. */
+    function go() {
+      if (dead || poured || drop.fly || !awake) return;
+      const to = wanted();
+      if (drop.at === to) return;
+      if (to < 3 && tiles[to].on) return; // поле ещё осушается, капля останется в нём сама
+      const end = to < 3 ? { x: caret(to), y: slots[to].b - 5.5 } : { x: slots[3].l + 26, y: (slots[3].t + slots[3].b) / 2 };
+      let from = null;
+      if (drop.at >= 0 && drop.at < 3) {
+        from = { x: drop.x.x, y: slots[drop.at].b - 8, flat: level(slots[drop.at], slots[to]) };
+        leave(drop.at, 24, 6);
+      } else {
+        let near = Infinity;
+        tiles.forEach((tile, i) => {
+          if (i > 2 || !tile.full) return;
+          const flat = level(slots[i], slots[to]);
+          const right = end.x > slots[i].r;
+          const x = flat ? (right ? slots[i].r - 5 : slots[i].l + 5) : clamp(end.x, slots[i].l + 16, slots[i].r - 16);
+          const y = flat ? (slots[i].t + slots[i].b) / 2 : (end.y > slots[i].b ? slots[i].b - 5 : slots[i].t + 5);
+          const far = Math.hypot(x - end.x, y - end.y);
+          if (far < near) { near = far; from = { x, y, flat }; }
+        });
+      }
+      drop.at = to;
+      if (!from) { if (to < 3) sit(to); return; }
+      if (to === 3 && !from.flat) end.y = slots[3].t + 16;
+      const far = Math.hypot(end.x - from.x, end.y - from.y);
+      drop.fly = { x0: from.x, y0: from.y, x1: end.x, y1: end.y, arc: from.flat ? 13 : 0, t: 0, time: clamp(0.2 + far / 900, 0.24, 0.52) };
+      put(drop.lean, 0);
+      wake();
+    }
+
+    function land() {
+      const { x0, x1, arc } = drop.fly;
+      const to = drop.at;
+      drop.fly = null;
+      if (to === 3) {
+        // Последняя капля впиталась в ткань кнопки, и та чуть вздрогнула.
+        if (button.animate) button.animate([{ transform: 'none' }, { transform: 'scale(1.03, 1.1)' }, { transform: 'scale(0.992, 0.965)' }, { transform: 'none' }], { duration: 460, easing: 'ease-out' });
+        return;
+      }
+      if (tiles[to].full) { drop.at = -1; go(); return; }
+      put(drop.x, x1);
+      drop.x.to = caret(to);
+      put(drop.w, 5); put(drop.h, 11);
+      drop.w.to = 26; drop.h.to = 13;
+      drop.w.v = 190; drop.h.v = -190;
+      drop.lean.v = arc ? Math.sign(x1 - x0) * -7 : 0;
+      puddle(to, false);
+      if (wanted() !== to) later(60, go);
+    }
+
+    /** Поле готово: капля разливается по дну и поднимается до края. */
+    function fill(i, quiet) {
+      const tile = tiles[i];
+      const slot = slots[i];
+      tile.full = true;
+      if (dead || !slot) return;
+      const own = drop.at === i && !drop.fly;
+      if (quiet) { tile.on = true; lay(tile, slot); puddle(i, false); if (own) drop.at = -1; go(); wake(); return; }
+      if (!tile.on) {
+        const x = own ? drop.x.x : slot.l + 34;
+        const w = own ? drop.w.x : 16;
+        lay(tile, { l: x - w / 2, r: x + w / 2, t: slot.b - (own ? drop.h.x : 4), b: slot.b });
+        put(tile.round, w / 2);
+        tile.on = true;
+        // Жидкость бежит от капли к дальнему краю и возвращается.
+        tile.tilt.v = (x < (slot.l + slot.r) / 2 ? -1 : 1) * 95;
+        tile.hump.v = 70;
+      }
+      tile.ebb = false;
+      tile.t.v = -330;
+      aim(tile, slot);
+      tile.round.to = 5;
+      put(puddles[i].w, 0); put(puddles[i].h, 0);
+      if (own) drop.at = -1;
+      later(290, go);
+      wake();
+    }
+
+    /** Поле снова не готово: жидкость стекает в каплю. */
+    function drain(i) {
+      const tile = tiles[i];
+      tile.full = false;
+      if (dead || !tile.on) return;
+      const x = caret(i);
+      aim(tile, { l: x - 13, r: x + 13, t: slots[i].b - 13, b: slots[i].b });
+      tile.round.to = 13;
+      tile.ebb = true;
+      wake();
+    }
+    function dried(i) {
+      tiles[i].on = false;
+      tiles[i].ebb = false;
+      const wide = tiles[i].r.x - tiles[i].l.x;
+      const tall = Math.max(3, tiles[i].b.x - tiles[i].t.x);
+      if (wanted() !== i) { leave(i, wide, tall); return; }
+      if (drop.at >= 0 && drop.at < 3 && !drop.fly) leave(drop.at, drop.w.x, drop.h.x);
+      drop.fly = null;
+      sit(i);
+      drop.w.x = wide; drop.h.x = tall; drop.h.v = 110;
+    }
+
+    function touch(i) {
+      drop.red.to = 0;
+      if (drop.at === i && !drop.fly) { drop.x.to = caret(i); drop.h.v -= 75; drop.w.v += 95; }
+      wake();
+    }
+
+    /** Ошибка: капля краснеет и подпрыгивает на месте. */
+    function alarm() {
+      drop.red.to = 1;
+      drop.h.v += 270; drop.w.v -= 170; drop.lean.v += 5;
+      wake();
+    }
+
+    /** Волна по плиткам, пока сервер отвечает. */
+    function churn(on) {
+      if (dead) return;
+      crest.on = on;
+      crest.top = (slots[0].b - slots[0].t) * 0.15;
+      crest.amp.to = on ? crest.top : 0;
+      if (on) { crest.s = -0.7; tiles[3].on = true; lay(tiles[3], slots[3]); put(tiles[3].round, 5); drop.fly = null; draw(); } else later(280, () => { if (!poured && !crest.on) tiles[3].on = false; });
+      wake();
+    }
+
+    /** Плитки стекаются в место ответа, потом зовём then. */
+    function gather(then) {
+      const to = seatOf(plate);
+      poured = true;
+      crest.on = false;
+      crest.amp.to = 0;
+      fuse.to = 30;
+      drop.at = -1;
+      drop.fly = null;
+      ripple.v = 120;
+      tiles.forEach((tile, i) => {
+        tile.on = true;
+        later(i * 40, () => {
+          ['l', 'r'].forEach((side) => { tile[side].k = 105; tile[side].c = 16.5; });
+          ['t', 'b'].forEach((side) => { tile[side].k = 120; tile[side].c = 16; });
+          aim(tile, to);
+          tile.round.to = 26;
+        });
+      });
+      later(430, () => tiles.forEach((tile) => { tile.round.k = 190; tile.round.c = 24; tile.round.to = 5; }));
+      later(720, then);
+    }
+
+    function step(dt) {
+      springs.forEach((s) => { s.v += ((s.to - s.x) * s.k - s.v * s.c) * dt; s.x += s.v * dt; });
+      drop.lean.to = drop.fly ? 0 : clamp(drop.x.v * -0.0011, -0.7, 0.7);
+      if (crest.on) { crest.s += dt * 4.4; if (crest.s > 5) crest.s = -1; } else if (crest.amp.x > 0.1) crest.s += dt * 4.4;
+      if (drop.fly) { drop.fly.t += dt; if (drop.fly.t >= drop.fly.time) land(); }
+      tiles.forEach((tile, i) => { if (tile.ebb && Math.abs(tile.l.x - tile.l.to) < 3 && Math.abs(tile.r.x - tile.r.to) < 3 && Math.abs(tile.t.x - tile.t.to) < 3) dried(i); });
+    }
+
+    function draw() {
+      const { box, soft, slosh, cap, look } = data;
+      const wave = crest.amp.x;
+      box.fill(0);
+      cap.fill(0);
+      const set = (i, l, t, r, b, round, k, place, amp, tilt, hump) => {
+        box.set([(l + r) / 2, (t + b) / 2, Math.max(0.5, (r - l) / 2), Math.max(0.5, (b - t) / 2)], i * 4);
+        soft.set([Math.min(round, (r - l) / 2, (b - t) / 2), k, place, amp], i * 4);
+        slosh.set([tilt, hump], i * 2);
+      };
+      tiles.forEach((tile, i) => {
+        if (!tile.on) return;
+        // Шейка нужна, пока плитки только касаются. Наложившись, они перестают раздувать друг друга.
+        let gap = 0;
+        for (let j = 0; j < i; j++) {
+          const other = tiles[j];
+          if (other.on) gap = Math.min(gap, Math.max(tile.l.x - other.r.x, other.l.x - tile.r.x, tile.t.x - other.b.x, other.t.x - tile.b.x));
+        }
+        set(i, tile.l.x, tile.t.x, tile.r.x, tile.b.x, tile.round.x, fuse.x * clamp(1 + gap / 36, 0, 1), i + 0.5, wave, tile.tilt.x, tile.hump.x);
+      });
+      for (let i = 0; i < 3 && wave > 0.2 && !poured; i++) {
+        const a = tiles[i];
+        const b = tiles[i + 1];
+        const near = (i + 1 - crest.s) * 1.9;
+        const swell = Math.exp(-near * near) * Math.min(1, wave / crest.top);
+        if (!level(slots[i], slots[i + 1]) || swell < 0.06) continue;
+        const half = (slots[i].b - slots[i].t) / 2 * Math.min(1, swell * 1.3);
+        const mid = (slots[i].t + slots[i].b) / 2 - swell * wave * 0.5;
+        set(4 + i, a.r.x - 9, mid - half + 2, b.l.x + 9, mid + half - 1, 9, 15, i + 1, 0, 0, 0);
+      }
+      puddles.forEach((p, i) => {
+        if (p.h.x < 0.4 || p.w.x < 1) return;
+        cap.set([slots[i].l + 34, slots[i].b, p.w.x, p.h.x], i * 4);
+        look.set([6, 0, 0], i * 3);
+      });
+      if (drop.fly) {
+        const f = drop.fly;
+        const u = Math.min(1, f.t / f.time);
+        cap.set([f.x0 + (f.x1 - f.x0) * u, f.y0 + (f.y1 - f.y0) * u * u - f.arc * 4 * u * (1 - u) + 5.5, 0, 11], 12);
+        look.set([14, 0, clamp(drop.red.x, 0, 1)], 9);
+      } else if (drop.at >= 0 && drop.at < 3) {
+        cap.set([drop.x.x, slots[drop.at].b, Math.max(3, drop.w.x), Math.max(2, drop.h.x)], 12);
+        look.set([12, drop.lean.x, clamp(drop.red.x, 0, 1)], 9);
+      }
+      gl.uniform2f(at.view, canvas.width, canvas.height);
+      gl.uniform1f(at.scale, canvas.width / size[0]);
+      gl.uniform1f(at.crest, crest.s);
+      gl.uniform2f(at.swell, ripple.x, last * 0.006);
+      gl.uniform4fv(at.box, box);
+      gl.uniform4fv(at.soft, soft);
+      gl.uniform2fv(at.slosh, slosh);
+      gl.uniform4fv(at.cap, cap);
+      gl.uniform3fv(at.look, look);
+      gl.clearColor(0, 0, 0, 0);
+      gl.clear(gl.COLOR_BUFFER_BIT);
+      gl.drawArrays(gl.TRIANGLES, 0, 3);
+    }
+
+    function frame(ts) {
+      if (dead) return;
+      let left = clamp((ts - last) / 1000, 0, 0.05);
+      last = ts;
+      while (left > 0) { step(Math.min(left, 0.004)); left -= 0.004; }
+      draw();
+      const moving = drop.fly || crest.on || crest.amp.x > 0.1 || tiles.some((tile) => tile.ebb) || springs.some((s) => Math.abs(s.to - s.x) > 0.02 || Math.abs(s.v) > 0.4);
+      if (moving) requestAnimationFrame(frame); else running = false;
+    }
+    function wake() {
+      if (running || dead || !slots.length) return;
+      running = true;
+      last = performance.now();
+      requestAnimationFrame(frame);
+    }
+
+    [0, 1, 2].forEach((i) => puddle(i, true));
+    measure();
+    // Поля и кнопка тоже под наблюдением: дозагрузился шрифт, и колонки сдвинулись без смены размера формы.
+    const watch = new ResizeObserver(measure);
+    [form, button, ...inputs].forEach((el) => watch.observe(el));
+
+    // Первая лужица просыпается, когда форма показалась на экране. Потом капля изредка вздрагивает.
+    let shown = false;
+    new IntersectionObserver((entries) => {
+      shown = entries[entries.length - 1].isIntersecting;
+      if (!shown || awake) return;
+      awake = true;
+      const to = wanted();
+      if (to > 2) return;
+      sit(to);
+      drop.w.x = 16; drop.h.x = 3.2; drop.h.v = 190;
+      wake();
+    }, { threshold: 0.4 }).observe(form);
+    setInterval(() => {
+      if (!shown || document.hidden || drop.fly || drop.at < 0 || drop.at > 2 || crest.on) return;
+      drop.h.v += 62; drop.w.v -= 80; drop.lean.v += Math.random() < 0.5 ? 3 : -3;
+      wake();
+    }, calm ? 5200 : 2600);
+
+    return { fill, drain, touch, alarm, go, churn, gather };
   }
-  function closeModal() {
-    modal.classList.remove('open');
-    document.removeEventListener('keydown', onKey);
-    if (lastFocus && lastFocus.focus) { try { lastFocus.focus(); } catch (_) {} }
-  }
 
-  Array.prototype.forEach.call(document.querySelectorAll('.js-contact-open'), function (el) {
-    el.addEventListener('click', openModal);
-  });
-  document.getElementById('contactModalClose').addEventListener('click', closeModal);
-  modal.addEventListener('click', function (e) { if (e.target === modal) closeModal(); });
+  /* ---------- Заявка ---------- */
 
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    err.textContent = '';
-    var name = (nameI.value || '').trim();
-    var email = (emailI.value || '').trim();
-    if (!name) { err.textContent = 'Укажите имя'; nameI.focus(); return; }
-    if (!EMAIL_RE.test(email)) { err.textContent = 'Укажите корректную почту'; emailI.focus(); return; }
-    if (!consentI.checked) { err.textContent = 'Нужно согласие на обработку данных'; return; }
+  const API = 'https://app.outreachos.pro/api/demo-lead';
+  const CONTACT = 'https://t.me/mironova_PolzaAgency';
+  const form = $('#beta');
+  const err = $('#err');
+  const send = $('#send');
+  const done = $('#done');
+  const pause = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
-    submitBtn.disabled = true;
-    submitBtn.textContent = 'Отправляем…';
-
-    var data = new URLSearchParams();
-    data.set('source', 'hero');
-    data.set('name', name);
-    data.set('email', email);
-    var company = (companyI.value || '').trim();
-    var phone = (phoneI.value || '').trim();
-    var telegram = (tgI.value || '').trim();
-    var message = (msgI.value || '').trim();
-    if (company) data.set('company', company);
-    if (phone) data.set('phone', phone);
-    if (telegram) data.set('telegram', telegram);
-    if (message) data.set('message', message);
-    var attribution = leadAttribution();
-    Object.keys(attribution).forEach(function (k) { data.set(k, attribution[k]); });
-    // Язык, на котором человек видел страницу (i18n.js ставит его в <html lang>): в Telegram
-    // он виден как «🌐 Язык страницы», чтобы ответить на нём. /api/demo-lead хранит только en и ru.
-    var pageLang = (document.documentElement.lang || '').toLowerCase();
-    if (pageLang === 'en' || pageLang === 'ru') data.set('lang', pageLang);
-
-    var done = false;
-    function finish() { if (done) return; done = true; form.style.display = 'none'; success.style.display = 'block'; }
-    // Best-effort capture; show success regardless within 3s (even if the POST hangs).
-    setTimeout(finish, 3000);
+  const handleOf = (raw) => {
+    const text = raw.trim().replace(/^(?:https?:\/\/)?(?:www\.)?(?:t|telegram)\.me\//i, '').replace(/[/?#].*$/, '').trim();
+    if (/^@?[a-z0-9_]{4,32}$/i.test(text) && /[a-z]/i.test(text)) return '@' + text.replace(/^@/, '');
+    return /^\+?[\d\s()-]{10,22}$/.test(raw.trim()) ? raw.trim() : '';
+  };
+  /** «example.ru, делаем станки» → example.ru; без адреса — пусто. */
+  const siteOf = (raw) => {
+    const word = (raw.trim().split(/\s+/)[0] || '').replace(/[,;.]+$/, '');
     try {
-      fetch(API, {
-        method: 'POST',
-        mode: 'no-cors',
-        headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8' },
-        body: data.toString(),
-        keepalive: true,
-      }).then(finish, finish);
-    } catch (_) { finish(); }
+      const host = new URL(/^https?:\/\//i.test(word) ? word : 'https://' + word).hostname;
+      return /\.(?:[a-z]{2,}|xn--[a-z0-9-]+)$/i.test(host) ? word.replace(/^https?:\/\//i, '').replace(/\/.*$/, '') : '';
+    } catch (e) { return ''; }
+  };
+
+  /** Что не так с полем. Пусто — поле готово. */
+  const CHECK = {
+    telegram: (v) => (handleOf(v) ? '' : v ? 'Нужен @username или телефон' : 'Укажи Telegram'),
+    email: (v) => (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) ? '' : v ? 'Проверь почту' : 'Укажи почту'),
+    website: (v) => (v.length < 3 ? 'Напиши сайт или пару слов' : ''),
+  };
+  const cells = $$('.cell', form).map((el) => { const label = $('span', el); return { el, label, name: label.innerHTML, input: $('input', el), full: false, timer: 0 }; });
+  const wrongIn = (cell) => CHECK[cell.input.name](cell.input.value.trim());
+
+  // Жидкость готовим, когда первый экран уже показан: сборка шейдера не должна его задержать.
+  let water = null;
+  setTimeout(() => {
+    if (form.matches('.busy, .poured')) return;
+    try { water = pour(form, cells.map((cell) => cell.input), send, done); } catch (e) { form.classList.remove('wet'); }
+    if (water) cells.forEach((cell, i) => { if (cell.full) water.fill(i, true); });
+  }, 1600);
+
+  function settle(cell, quiet) {
+    clearTimeout(cell.timer);
+    const full = !wrongIn(cell);
+    if (full === cell.full) return;
+    cell.full = full;
+    cell.el.classList.toggle('full', full);
+    if (water) water[full ? 'fill' : 'drain'](cells.indexOf(cell), quiet);
+  }
+  function clearError(cell) {
+    err.textContent = '';
+    if (!cell.el.classList.contains('wrong')) return;
+    cell.el.classList.remove('wrong');
+    cell.label.innerHTML = cell.name;
+    cell.input.removeAttribute('aria-invalid');
+  }
+  cells.forEach((cell, i) => {
+    cell.input.addEventListener('input', () => {
+      clearError(cell);
+      if (water) water.touch(i);
+      clearTimeout(cell.timer);
+      // Поле белеет, когда человек перестал печатать. Сломанное поле темнеет сразу.
+      if (cell.full || wrongIn(cell)) settle(cell); else cell.timer = setTimeout(settle, 450, cell);
+    });
+    cell.input.addEventListener('blur', () => { settle(cell); if (water) water.go(); });
+    cell.input.addEventListener('focus', () => { if (water) water.go(); });
+    settle(cell, true);
+  });
+  window.addEventListener('pageshow', () => cells.forEach((cell) => settle(cell, true)));
+
+  /** Ошибка встаёт на место подписи поля: рядом с ним и без сдвига страницы. */
+  function fail(cell, text) {
+    cell.el.classList.add('wrong');
+    cell.label.textContent = text;
+    cell.input.setAttribute('aria-invalid', 'true');
+    cell.input.focus();
+    if (water) water.alarm();
+  }
+
+  function finish(who) {
+    $('#who').textContent = who.startsWith('@') ? who : '';
+    form.classList.add('poured');
+    cells.forEach((cell) => { cell.input.disabled = true; });
+    send.disabled = true;
+    let shown = false;
+    const show = () => {
+      if (shown) return;
+      shown = true;
+      form.classList.add('sent');
+      done.focus({ preventScroll: true });
+      setTimeout(() => {
+        // Поля убраны, но место под ними остаётся: иначе страница прыгнет под взглядом.
+        form.style.minHeight = `${form.offsetHeight}px`;
+        form.classList.add('over');
+        if (done.getBoundingClientRect().top < 0) done.scrollIntoView({ block: 'center' });
+      }, water ? 300 : 0);
+    };
+    // Капля — украшение. Если она сломалась по дороге, ответ всё равно появится.
+    try { if (water) water.gather(show); } catch (e) { show(); }
+    setTimeout(show, water ? 1300 : 0);
+    if (window.ym) window.ym(110060586, 'reachGoal', 'beta_lead');
+  }
+
+  function busy(on) {
+    if (on) send.setAttribute('aria-busy', 'true'); else send.removeAttribute('aria-busy');
+    form.classList.toggle('busy', on);
+    cells.forEach((cell) => { cell.input.readOnly = on; });
+    if (water) water.churn(on);
+  }
+
+  form.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    if (send.getAttribute('aria-busy') === 'true') return;
+    err.textContent = '';
+    cells.forEach((cell) => settle(cell));
+    const bad = cells.find((cell) => !cell.full);
+    if (bad) { fail(bad, wrongIn(bad)); return; }
+
+    const telegram = handleOf(form.elements.telegram.value);
+    const about = form.elements.website.value.trim();
+    const site = siteOf(about);
+    const data = new URLSearchParams({
+      source: 'beta', lang: 'ru', name: telegram, telegram, email: form.elements.email.value.trim(),
+      message: `Заявка на бета-тест OutreachOS.\nСайт или продукт: ${about}`,
+    });
+    if (site) data.set('company', site);
+    Object.entries(leadAttribution()).forEach(([k, v]) => data.set(k, v));
+
+    busy(true);
+    const stop = new AbortController();
+    const timer = setTimeout(() => stop.abort(), 15000);
+    try {
+      const [res] = await Promise.all([fetch(API, { method: 'POST', mode: 'cors', body: data, signal: stop.signal, keepalive: true }), pause(900)]);
+      if (res.status !== 429 && !res.ok) throw new Error(String(res.status));
+      if (res.status === 429) { busy(false); err.textContent = 'Слишком много заявок подряд. Подожди минуту и отправь ещё раз.'; return; }
+      finish(telegram);
+    } catch (e) {
+      busy(false);
+      err.innerHTML = `Не отправилось. Попробуй ещё раз или <a href="${CONTACT}" target="_blank" rel="noopener">напиши нам в&nbsp;Telegram</a>.`;
+    } finally {
+      clearTimeout(timer);
+    }
+  });
+
+  // Кнопка первого экрана ведёт к форме. С мышью курсор сразу стоит в первом поле.
+  $('.copy .btn').addEventListener('click', () => {
+    if (window.matchMedia('(hover: hover)').matches) setTimeout(() => cells[0].input.focus({ preventScroll: true }), calm ? 0 : 700);
   });
 })();
 </script>
-
-<script src="translations.generated.js"></script>
-<script src="i18n.js"></script>
-
 </body>
 </html>
