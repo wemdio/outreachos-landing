@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Бета-тест OutreachOS: до 100 000 бесплатных отправок</title>
-<meta name="description" content="Дай ссылку на свой сайт: OutreachOS предложит отраслевые гипотезы и подскажет, с чего начать разговор. Участникам закрытой беты до 100 000 бесплатных отправок.">
+<title>Сервис холодных email-рассылок для B2B — бета-тест OutreachOS</title>
+<meta name="description" content="OutreachOS помогает продавать компаниям: находит подходящие, пишет им письма и отправляет с твоей почты. В закрытой бете до 100 000 бесплатных отправок.">
 <link rel="canonical" href="https://outreachos.pro/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="OutreachOS">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:url" content="https://outreachos.pro/">
-<meta property="og:title" content="Попади в бета-тестирование OutreachOS">
-<meta property="og:description" content="И получи до 100 000 бесплатных отправок. Дай ссылку на свой сайт, выбери гипотезу и запусти кампанию со своих почтовых ящиков.">
+<meta property="og:title" content="OutreachOS — сервис холодных писем для B2B">
+<meta property="og:description" content="Попади в бета-тест и получи до 100 000 бесплатных отправок. Дай ссылку на свой сайт, выбери гипотезу и запусти кампанию со своих почтовых ящиков.">
 <meta property="og:image" content="https://outreachos.pro/og-beta.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
@@ -52,6 +52,20 @@
       "url": "https://outreachos.pro/",
       "name": "OutreachOS",
       "inLanguage": "ru-RU",
+      "publisher": { "@id": "https://outreachos.pro/#org" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://outreachos.pro/#app",
+      "name": "OutreachOS",
+      "url": "https://outreachos.pro/",
+      "description": "Сервис холодных email-рассылок для B2B. Находит компании, собирает их почты, пишет письма и отправляет их с почтовых ящиков пользователя. Сейчас идёт закрытый бета-тест.",
+      "disambiguatingDescription": "Сервис команды Polza Agency на outreachos.pro. Не связан с зарубежными продуктами OutreachOS для LinkedIn.",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "inLanguage": "ru-RU",
+      "audience": { "@type": "BusinessAudience", "audienceType": "Компании, которые продают другим компаниям" },
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "RUB", "description": "Закрытый бета-тест: 10 000 бесплатных отправок на старте, до 100 000 всего" },
       "publisher": { "@id": "https://outreachos.pro/#org" }
     }
   ]
@@ -177,11 +191,12 @@ ol { list-style: none; }
 
 /* ---------- Первый экран ---------- */
 .hero { --u: clamp(2.3px, min(0.155vw, 0.28vh), 4px); position: relative; display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: clamp(44px, 6.6vw, 132px); min-height: min(100vh, 43vw, 960px); min-height: min(100svh, 43vw, 960px); padding: 0 var(--pad) 40px; }
-.login { position: absolute; z-index: 4; top: 32px; right: var(--pad); color: var(--mute); font-size: 17px; text-decoration: none; }
-.login:hover { color: var(--paper); }
+.nav { position: absolute; z-index: 4; top: 32px; right: var(--pad); display: flex; gap: 28px; font-size: 17px; }
+.nav a { color: var(--mute); text-decoration: none; }
+.nav a:hover { color: var(--paper); }
 .copy { align-self: center; padding: clamp(60px, 9.4vh, 96px) 0 40px; }
 h1 { font-size: clamp(46px, 4.3vw, 92px); line-height: 0.93; }
-h1 span { display: block; color: #77777b; text-wrap: wrap; }
+h1 span { display: block; color: #9a9aa0; }
 h1 b { font-weight: inherit; }
 h1 .keep { white-space: nowrap; }
 .copy .lead { max-width: 37em; margin-top: 28px; }
@@ -292,7 +307,9 @@ h1 .keep { white-space: nowrap; }
 .err { grid-column: 1 / -1; color: #ff7a6e; font-size: 16px; line-height: 1.4; }
 .err:empty { display: none; }
 
-footer { padding: 26px var(--pad) 32px; border-top: 1px solid #1f2023; color: var(--faint); font-size: 15px; }
+footer { display: flex; flex-wrap: wrap; gap: 8px 28px; padding: 26px var(--pad) 32px; border-top: 1px solid #1f2023; color: var(--faint); font-size: 15px; }
+footer a { text-decoration-color: #4a4a50; text-underline-offset: 3px; }
+footer a:hover { color: var(--paper); }
 
 /* ---------- Узкие экраны ---------- */
 @media (max-width: 1240px) {
@@ -311,7 +328,7 @@ footer { padding: 26px var(--pad) 32px; border-top: 1px solid #1f2023; color: va
 @media (max-width: 720px) {
   body { font-size: 17px; }
   .hero { --u: 1.18px; display: flex; flex-direction: column; min-height: 0; padding: 0 var(--pad); }
-  .login { top: 30px; }
+  .nav { top: 30px; gap: 22px; }
   .labels { display: contents; }
   .tag .face { padding-top: calc(15 * var(--u)); }
   .tag .patch { width: calc(48 * var(--u)); height: calc(48 * var(--u)); }
@@ -348,7 +365,7 @@ footer { padding: 26px var(--pad) 32px; border-top: 1px solid #1f2023; color: va
 <main>
   <section class="hero">
     <i class="stitch" aria-hidden="true"></i>
-    <a class="login" href="https://app.outreachos.pro/login">Войти</a>
+    <nav class="nav"><a href="/vozmozhnosti/">Возможности</a><a href="https://app.outreachos.pro/login">Войти</a></nav>
     <div class="labels">
       <span id="tag" class="tag" role="img" aria-label="outreachOS"></span>
       <div class="hang" id="sum">
@@ -363,8 +380,8 @@ footer { padding: 26px var(--pad) 32px; border-top: 1px solid #1f2023; color: va
       </div>
     </div>
     <div class="copy">
-      <h1><span>Попади в&nbsp;<b class="keep">бета-тестирование</b> OutreachOS</span> и&nbsp;получи до&nbsp;<b class="nb">100&nbsp;000</b> <b class="keep">бесплатных отправок</b></h1>
-      <p class="lead">Кого из потенциальных клиентов стоит искать прямо сейчас? Дай ссылку на&nbsp;свой сайт&nbsp;— OutreachOS предложит отраслевые гипотезы и&nbsp;подскажет, с&nbsp;чего начать разговор. Выбери гипотезу и&nbsp;запусти кампанию со&nbsp;своих почтовых ящиков.</p>
+      <h1><span>Сервис холодных писем для&nbsp;B2B</span> Попади в&nbsp;<b class="keep">бета-тест</b> и&nbsp;получи до&nbsp;<b class="nb">100&nbsp;000</b> <b class="keep">бесплатных отправок</b></h1>
+      <p class="lead">Продаёшь другим компаниям? Дай ссылку на&nbsp;свой сайт&nbsp;— OutreachOS предложит отраслевые гипотезы, соберёт базу компаний и&nbsp;напишет письма. Выбери гипотезу и&nbsp;запусти кампанию со&nbsp;своих почтовых ящиков.</p>
       <a class="btn cloth" href="#beta">Подать заявку на тест</a>
       <p class="by">OutreachOS делает команда <a href="https://polzaagency.ru/?utm_source=outreachos.pro&amp;utm_medium=hero&amp;utm_campaign=beta" target="_blank" rel="noopener">Polza Agency</a>. Мы&nbsp;ведём B2B-аутрич под&nbsp;ключ. В&nbsp;нашем портфолио 450+&nbsp;компаний и&nbsp;90&nbsp;кейсов.</p>
     </div>
@@ -408,7 +425,7 @@ footer { padding: 26px var(--pad) 32px; border-top: 1px solid #1f2023; color: va
   </section>
 </main>
 
-<footer>©&nbsp;2026 OutreachOS</footer>
+<footer><span>©&nbsp;2026 OutreachOS</span><a href="/vozmozhnosti/">Что умеет OutreachOS</a></footer>
 
 <script>
 (function () {
@@ -462,7 +479,7 @@ footer { padding: 26px var(--pad) 32px; border-top: 1px solid #1f2023; color: va
     { id: 'chrome', bg: null }, { id: 'particles', bg: '#0B0B0E' }, { id: 'blueprint', bg: '#0B162C' },
     { id: 'ascii', bg: null }, { id: 'dotmatrix', bg: '#0B0B0E' }, { id: 'glitch', bg: null },
   ];
-  const PHRASES = ['SEND WITH CARE', 'WARM UP FIRST', 'WASH LIST BEFORE USE', 'MADE FOR REPLIES'];
+  const PHRASES = ['MADE FOR B2B', 'SEND WITH CARE', 'WARM UP FIRST', 'WASH LIST BEFORE USE', 'MADE FOR REPLIES'];
   const SIZE = 48;
   const PARTICLES = Array.from({ length: 190 }, (_, i) => {
     const a = (i * 2.39996) % (Math.PI * 2);

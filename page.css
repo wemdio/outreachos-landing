@@ -1,0 +1,128 @@
+/* Общий вид внутренних страниц: /vozmozhnosti/ и следующих. Главная живёт отдельно, одним файлом index.html. */
+
+/* ---------- Шрифты и цвета: те же, что на главной ---------- */
+@font-face { font-family: "Alumni Sans"; src: url(/fonts/alumni-sans-latin.woff2) format("woff2"); font-weight: 600 700; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Alumni Sans"; src: url(/fonts/alumni-sans-cyrillic.woff2) format("woff2"); font-weight: 600 700; font-display: swap; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: "Alumni Wait"; src: local("Arial Bold"), local("Arial-BoldMT"), local("Roboto Bold"), local("Roboto-Bold"), local("Helvetica Bold"), local("Helvetica-Bold"); font-weight: 600 700; size-adjust: 65.5%; ascent-override: 137%; descent-override: 46%; line-gap-override: 0%; }
+@font-face { font-family: Inter; src: url(/fonts/inter-latin.woff2) format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: Inter; src: url(/fonts/inter-cyrillic.woff2) format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116; }
+@font-face { font-family: Inter; src: url(/fonts/inter-latin-ext.woff2) format("woff2"); font-weight: 100 900; font-display: swap; unicode-range: U+0100-02BA, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113; }
+@font-face { font-family: "JetBrains Mono"; src: url(/fonts/jetbrainsmono-700-latin.woff2) format("woff2"); font-weight: 700; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+2000-206F; }
+
+:root {
+  --ink: #0a0a0a;
+  --paper: #fafafa;
+  --soft: #c9c9cb;
+  --mute: #a1a1a3;
+  --faint: #84848c;
+  --line: #232427;
+  --cream: #f1f0ec;
+  --head: "Alumni Sans", "Alumni Wait", Inter, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+  --pad: clamp(20px, 4.4vw, 84px);
+  --side: clamp(230px, 24vw, 480px);
+  --gap: clamp(28px, 3.4vw, 72px);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--ink); color: var(--paper); color-scheme: dark; -webkit-text-size-adjust: 100%; }
+body { margin: 0; overflow-x: hidden; font-family: Inter, system-ui, sans-serif; font-size: 18px; line-height: 1.5; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+h1, h2, h3, p, ul, figure { margin: 0; padding: 0; }
+ul { list-style: none; }
+h1, h2 { margin-left: -0.025em; font-family: var(--head); font-weight: 700; letter-spacing: -0.006em; text-wrap: balance; }
+h1 { font-size: clamp(46px, 4.3vw, 92px); line-height: 0.93; }
+h2 { font-size: clamp(32px, 2.35vw, 46px); line-height: 0.98; }
+h3 { font-size: 18px; font-weight: 600; line-height: 1.4; }
+p { text-wrap: pretty; }
+a { color: inherit; text-decoration-color: #5b5b61; text-underline-offset: 3px; }
+a:hover { text-decoration-color: currentColor; }
+.nb { white-space: nowrap; }
+:focus-visible { outline: 2px solid rgba(250, 250, 250, 0.7); outline-offset: 4px; }
+
+/* ---------- Ткань, шов, кнопка: рисунок нитей готовит page.js ---------- */
+.cloth { position: relative; color: #232427; background-color: var(--cream); }
+.cloth::after { content: ""; position: absolute; inset: 0; border-radius: inherit; background-image: var(--weave); background-size: var(--weave-size); pointer-events: none; }
+.stitch { position: absolute; z-index: 3; inset: 3px 0 auto 0; height: 8px; pointer-events: none; }
+.stitch::before, .stitch::after { content: ""; position: absolute; left: 0; right: 0; height: 2px; background: repeating-linear-gradient(90deg, rgba(250, 250, 250, 0.34) 0 9px, transparent 9px 15px); }
+.stitch::before { top: 0; }
+.stitch::after { top: 6px; }
+.btn { position: relative; display: inline-flex; align-items: center; justify-content: center; padding: 16px 32px 18px; border-radius: 5px; background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.35), rgba(0, 0, 0, 0.06)); box-shadow: 0 14px 26px -10px rgba(0, 0, 0, 0.9); color: #161616; font: 700 28px/1 var(--head); text-decoration: none; transition: transform 200ms cubic-bezier(0.22, 1, 0.36, 1); }
+.btn::before { content: ""; position: absolute; inset: 7px; border: 2px dashed rgba(22, 22, 22, 0.42); border-radius: 3px; }
+@media (hover: hover) { .btn:hover { transform: translateY(-2px) rotate(-0.7deg); } }
+.btn:active { transform: translateY(1px); }
+
+/* ---------- Бирка. --u — один пиксель бирки кабинета, там она шириной 108 px ---------- */
+.tag { --u: clamp(1.18px, 0.112vw, 2.3px); position: relative; z-index: 2; display: block; width: calc(108 * var(--u)); min-height: calc(150 * var(--u)); color: var(--paper); text-decoration: none; }
+/* Без JavaScript бирки нет: остаётся имя сервиса обычной ссылкой. */
+.tag:not(:has(.face)) { padding-top: 30px; font-size: 20px; font-weight: 800; letter-spacing: -0.02em; }
+.tag .back { position: absolute; inset: 0 0 calc(5 * var(--u)) 0; border-radius: 0 0 calc(5 * var(--u)) calc(5 * var(--u)); background: #d9d6cc; transform: translate(calc(3 * var(--u)), calc(2 * var(--u))) rotate(1.3deg); box-shadow: 0 6px 14px rgba(0, 0, 0, 0.45); transition: transform 260ms cubic-bezier(0.22, 1, 0.36, 1); }
+.tag .face { display: flex; flex-direction: column; align-items: center; padding: calc(12 * var(--u)) calc(10 * var(--u)) calc(6 * var(--u)); border-radius: 0 0 calc(5 * var(--u)) calc(5 * var(--u)); background-image: linear-gradient(180deg, rgba(0, 0, 0, 0.24) 0%, rgba(0, 0, 0, 0.05) 10%, rgba(255, 255, 255, 0.3) 34%, rgba(0, 0, 0, 0.05) 100%); box-shadow: 0 10px 22px -6px rgba(0, 0, 0, 0.6), 0 2px 5px rgba(0, 0, 0, 0.3); }
+.tag .patch { display: block; overflow: hidden; width: calc(62 * var(--u)); height: calc(62 * var(--u)); border-radius: calc(6 * var(--u)); }
+.tag .patch canvas { display: block; width: 100%; height: 100%; }
+.tag .name { margin-top: calc(6 * var(--u)); font-size: calc(13 * var(--u)); font-weight: 800; letter-spacing: -0.02em; line-height: 1; }
+.tag .rule { width: 100%; height: max(1px, calc(0.8 * var(--u))); margin: calc(6 * var(--u)) 0; background: rgba(35, 36, 39, 0.75); }
+.tag .care { display: flex; justify-content: space-between; width: 100%; padding: 0 calc(2 * var(--u)); }
+.tag .care svg { width: calc(12 * var(--u)); height: calc(12 * var(--u)); }
+.tag .phrase { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 2.6em; font: 700 calc(9 * var(--u))/1.3 var(--mono); letter-spacing: 0.06em; text-align: center; }
+.tag .fray { display: block; width: 100%; height: calc(5 * var(--u)); overflow: visible; opacity: 0.75; }
+@media (hover: hover) { .tag:hover .back { transform: translate(calc(5 * var(--u)), calc(4 * var(--u))) rotate(2.4deg); } }
+
+/* ---------- Верх страницы ---------- */
+.top { position: relative; display: grid; grid-template-columns: var(--side) minmax(0, 1fr); column-gap: var(--gap); align-items: start; padding: 0 var(--pad) clamp(56px, 5vw, 96px); }
+.nav { position: absolute; z-index: 4; top: 32px; right: var(--pad); display: flex; gap: 28px; font-size: 17px; }
+.nav a { color: var(--mute); text-decoration: none; }
+.nav a:hover, .nav [aria-current] { color: var(--paper); }
+.intro { padding-top: clamp(104px, 8.4vw, 172px); }
+.intro p { max-width: 39em; margin-top: 26px; color: var(--soft); font-size: clamp(18px, 1.12vw, 22px); }
+
+/* ---------- Строки: слева о чём, посередине как, справа предел ---------- */
+.rows { padding: 0 var(--pad); }
+.row { display: grid; grid-template-columns: var(--side) minmax(0, 37em) minmax(170px, 1fr); column-gap: var(--gap); padding: clamp(34px, 2.9vw, 58px) 0; border-top: 1px solid var(--line); }
+.row > div > p { color: var(--soft); font-size: clamp(17px, 1.03vw, 20px); line-height: 1.55; }
+.row p + p { margin-top: 0.9em; }
+.fact { justify-self: start; padding-left: clamp(0px, 2vw, 60px); color: var(--mute); font-size: 16px; line-height: 1.4; }
+.fact b { display: block; margin-bottom: 6px; color: var(--paper); font: 700 clamp(34px, 2.5vw, 50px)/0.95 var(--head); white-space: nowrap; }
+.wide { grid-column: 2 / -1; }
+
+.shot { grid-column: 2 / -1; margin-top: clamp(30px, 2.6vw, 48px); }
+.shot img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 6px; }
+.shot figcaption { margin-top: 12px; color: var(--faint); font-size: 15px; }
+
+/* Погашенный светодиод из кабинета: этого пока нет. */
+.off { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px var(--gap); max-width: 60em; }
+.off li { display: grid; grid-template-columns: 12px auto; gap: 14px; align-items: baseline; }
+.off li::before { content: ""; width: 12px; height: 12px; border-radius: 50%; background: #0f0f0f; box-shadow: inset 0 0 0 1px #56565c; }
+.off + p { margin-top: 26px; color: var(--soft); }
+
+.asks { columns: 2; column-gap: var(--gap); }
+.asks div { break-inside: avoid; padding-bottom: clamp(26px, 2.3vw, 42px); }
+.asks p { margin-top: 6px; color: var(--soft); font-size: 17px; line-height: 1.55; }
+
+.start { display: flex; flex-wrap: wrap; align-items: center; gap: 22px 34px; }
+.start p { max-width: 26em; color: var(--soft); }
+
+footer { display: flex; flex-wrap: wrap; gap: 8px 28px; margin-top: clamp(40px, 5vw, 96px); padding: 26px var(--pad) 32px; border-top: 1px solid #1f2023; color: var(--faint); font-size: 15px; }
+
+/* ---------- Узкие экраны ---------- */
+@media (max-width: 1180px) {
+  .row { grid-template-columns: var(--side) minmax(0, 1fr); }
+  .fact { grid-column: 2; margin-top: 24px; padding-left: 0; }
+}
+
+@media (max-width: 760px) {
+  body { font-size: 17px; }
+  .top { display: block; padding-bottom: 44px; }
+  .nav { top: 30px; gap: 22px; }
+  .intro { padding-top: 26px; }
+  .intro p { margin-top: 18px; font-size: 17px; }
+  h1 { font-size: min(13.4vw, 60px); line-height: 0.9; }
+  .row { display: block; padding: 32px 0 34px; }
+  .row h2 { margin-bottom: 14px; font-size: 34px; }
+  .fact { margin-top: 20px; }
+  .fact b { font-size: 38px; }
+  .shot { margin-top: 26px; }
+  .off { gap: 12px; }
+  .asks { columns: 1; }
+  .asks div:last-child { padding-bottom: 0; }
+  .start .btn { width: 100%; padding: 19px 20px 21px; font-size: 31px; }
+}
