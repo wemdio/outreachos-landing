@@ -131,7 +131,7 @@ a { color: inherit; }
 ol { list-style: none; }
 .nb { white-space: nowrap; }
 .lead, .by { text-wrap: pretty; }
-.lead { color: var(--soft); font-size: clamp(17px, 1.13vw, 22px); line-height: 1.5; }
+.lead { color: var(--soft); font-size: clamp(17px, 1.03vw, 21px); line-height: 1.5; }
 :focus-visible { outline: 2px solid rgba(250, 250, 250, 0.7); outline-offset: 4px; }
 
 /* ---------- Ткань, шов, нитка ---------- */
@@ -176,24 +176,24 @@ ol { list-style: none; }
 @media (hover: hover) { .tag:hover .back { transform: translate(calc(5 * var(--u)), calc(4 * var(--u))) rotate(2.4deg); } }
 
 /* ---------- Первый экран ---------- */
-.hero { --u: clamp(2.3px, min(0.2vw, 0.362vh), 5px); position: relative; display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: clamp(44px, 6.6vw, 132px); min-height: 100vh; min-height: 100svh; padding: 0 var(--pad) 40px; }
+.hero { --u: clamp(2.3px, min(0.155vw, 0.28vh), 4px); position: relative; display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: clamp(44px, 6.6vw, 132px); min-height: min(100vh, 43vw, 960px); min-height: min(100svh, 43vw, 960px); padding: 0 var(--pad) 40px; }
 .login { position: absolute; z-index: 4; top: 32px; right: var(--pad); color: var(--mute); font-size: 17px; text-decoration: none; }
 .login:hover { color: var(--paper); }
 .copy { align-self: center; padding: clamp(60px, 9.4vh, 96px) 0 40px; }
-h1 { font-size: clamp(54px, 6.3vw, 134px); line-height: 0.88; }
+h1 { font-size: clamp(46px, 4.3vw, 92px); line-height: 0.93; }
 h1 span { display: block; color: #77777b; text-wrap: wrap; }
 h1 b { font-weight: inherit; }
 h1 .keep { white-space: nowrap; }
-.copy .lead { max-width: 37em; margin-top: 34px; }
-.copy .btn { margin-top: 40px; }
-.by { max-width: 40em; margin-top: 34px; color: var(--faint); font-size: 16px; }
+.copy .lead { max-width: 37em; margin-top: 28px; }
+.copy .btn { margin-top: 34px; padding: 16px 32px 18px; font-size: 28px; }
+.by { max-width: 40em; margin-top: 30px; color: var(--faint); font-size: 16px; }
 .labels { position: relative; margin-top: -6px; }
 .labels .hang { --len: calc(16 * var(--u)); width: max(calc(94 * var(--u)), 268px); margin: calc(-9 * var(--u)) 0 0 calc(-7 * var(--u)); }
-.labels .hang .cloth { padding: 48px 28px 28px; }
+.labels .hang .cloth { padding: 42px 26px 24px; }
 .sum { display: grid; gap: 18px; }
 .sum div + div { padding-top: 18px; border-top: 1.5px dashed rgba(241, 240, 236, 0.32); }
-.sum dt { font: 700 clamp(44px, min(3.5vw, 6.6vh), 70px)/0.9 var(--head); letter-spacing: -0.01em; white-space: nowrap; }
-.sum dd { margin-top: 7px; color: #c9c7bf; font-size: clamp(15px, 0.95vw, 18px); line-height: 1.3; text-wrap: balance; }
+.sum dt { font: 700 clamp(40px, min(2.6vw, 4.9vh), 54px)/0.9 var(--head); letter-spacing: -0.01em; white-space: nowrap; }
+.sum dd { margin-top: 7px; color: #c9c7bf; font-size: clamp(15px, 0.82vw, 17px); line-height: 1.3; text-wrap: balance; }
 
 /* ---------- Точки: светодиодное поле. Точка — компания, яркость — насколько ясен повод ---------- */
 .find { padding: clamp(84px, 6.4vw, 120px) var(--pad) 0; }
@@ -320,7 +320,7 @@ footer { padding: 26px var(--pad) 32px; border-top: 1px solid #1f2023; color: va
   h1 { font-size: min(11.7vw, 56px); line-height: 0.9; }
   h2 { font-size: min(9.6vw, 48px); }
   .copy .lead { margin-top: 16px; font-size: 16px; line-height: 1.47; }
-  .copy .btn { display: flex; margin-top: 20px; padding: 19px 20px 21px; }
+  .copy .btn { display: flex; margin-top: 20px; padding: 19px 20px 21px; font-size: 31px; }
   .by { margin-top: 26px; font-size: 15px; }
   .labels .hang { --len: 58px; order: 2; width: 100%; margin: 0; }
   .labels .hang .cloth { padding: 50px 28px 30px; }
