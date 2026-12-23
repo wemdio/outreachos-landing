@@ -191,6 +191,8 @@ ol { list-style: none; }
 
 /* ---------- Первый экран ---------- */
 .hero { --u: clamp(2.3px, min(0.155vw, 0.28vh), 4px); position: relative; display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: clamp(44px, 6.6vw, 132px); min-height: min(100vh, 43vw, 960px); min-height: min(100svh, 43vw, 960px); padding: 0 var(--pad) 40px; }
+/* Бирка с числами на телефоне качается за край экрана: вбок страница ехать не должна. */
+.hero { overflow-x: clip; }
 .nav { position: absolute; z-index: 4; top: 32px; right: var(--pad); display: flex; gap: 28px; font-size: 17px; }
 .nav a { color: var(--mute); text-decoration: none; }
 .nav a:hover { color: var(--paper); }
