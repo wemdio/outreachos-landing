@@ -485,13 +485,20 @@ footer a:hover { color: var(--paper); }
   /* Экраны один раз проходят по кругу сами. Движение мыши отсчитывает время заново, выбор посетителя останавливает показ. */
   (() => {
     const box = document.querySelector('.can'), ways = [...box.querySelectorAll('.ways input')];
-    if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    let timer, seen = false, left = ways.length;
+    let timer, seen = false, left = matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : ways.length;
     const wait = () => { clearTimeout(timer); if (seen && left) timer = setTimeout(next, 5000); };
     const next = () => { left -= 1; ways[(ways.findIndex((way) => way.checked) + 1) % ways.length].checked = true; wait(); };
+    const stop = () => { left = 0; wait(); };
     new IntersectionObserver(([entry]) => { seen = entry.isIntersecting; wait(); }, { threshold: 0.7 }).observe(box.querySelector('.screen'));
     box.addEventListener('pointermove', wait);
-    box.addEventListener('change', () => { left = 0; wait(); });
+    box.addEventListener('change', stop);
+    /* Нажатие на экран: без этого браузер переводит внимание на слово и на телефоне сдвигает к нему страницу. */
+    box.querySelector('.screen').addEventListener('click', (event) => {
+      if (!event.target.htmlFor) return;
+      event.preventDefault();
+      document.getElementById(event.target.htmlFor).checked = true;
+      stop();
+    });
   })();
   </script>
   <section class="beta">
